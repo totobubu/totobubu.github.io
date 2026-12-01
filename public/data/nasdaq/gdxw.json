@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NASDAQ",
         "currency": "USD",
-        "Update": "2026-11-28 10:58:51 KST",
-        "regularMarketPrice": 30.729,
+        "Update": "2026-12-01 18:09:27 KST",
+        "regularMarketPrice": 30.08,
         "englishName": "Roundhill Gold Miners Weeklypay ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 41782,
-        "AvgVolume": 61423,
+        "Volume": 26579,
+        "AvgVolume": 60804,
         "sharesOutstanding": null,
         "52Week": "25.62 - 77.19",
         "Yield": null,
@@ -28,16 +28,16 @@
         },
         "changes": {
             "regularMarketPrice": {
-                "value": 28.28,
-                "change": "up"
+                "value": 30.729,
+                "change": "down"
             },
             "Volume": {
-                "value": 65527,
+                "value": 41782,
                 "change": "down"
             },
             "AvgVolume": {
-                "value": 60970,
-                "change": "up"
+                "value": 61423,
+                "change": "down"
             }
         }
     },
@@ -2350,7 +2350,8 @@
         },
         {
             "date": "2026-11-30",
-            "expected": true
+            "expected": true,
+            "amount": 0.093
         },
         {
             "date": "2026-12-07",
@@ -2450,6 +2451,10 @@
         },
         {
             "date": "2027-05-24",
+            "forecasted": true
+        },
+        {
+            "date": "2027-05-31",
             "forecasted": true
         }
     ]

@@ -9,16 +9,16 @@
         "underlying": "TLT",
         "market": "BATS",
         "currency": "USD",
-        "Update": "2026-11-28 10:58:51 KST",
-        "regularMarketPrice": 39.42,
+        "Update": "2026-12-01 18:09:27 KST",
+        "regularMarketPrice": 39.2848,
         "englishName": "Roundhill Treasury Bond WeeklyPay ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 1701,
-        "AvgVolume": 1847,
+        "Volume": 3000,
+        "AvgVolume": 1857,
         "sharesOutstanding": null,
-        "52Week": "37.57 - 50.05",
+        "52Week": "37.57 - 49.29",
         "Yield": null,
         "dividendRate": null,
         "payoutRatio": null,
@@ -28,15 +28,15 @@
         },
         "changes": {
             "regularMarketPrice": {
-                "value": 39.872,
+                "value": 39.42,
                 "change": "down"
             },
             "Volume": {
-                "value": 1114,
+                "value": 1701,
                 "change": "up"
             },
             "AvgVolume": {
-                "value": 1825,
+                "value": 1847,
                 "change": "up"
             }
         }
@@ -2259,7 +2259,8 @@
         },
         {
             "date": "2026-11-30",
-            "expected": true
+            "expected": true,
+            "amount": 0.134
         },
         {
             "date": "2026-12-07",
@@ -2359,6 +2360,10 @@
         },
         {
             "date": "2027-05-24",
+            "forecasted": true
+        },
+        {
+            "date": "2027-05-31",
             "forecasted": true
         }
     ]

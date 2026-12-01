@@ -9,14 +9,14 @@
         "underlying": "AMZN",
         "market": "NASDAQ",
         "currency": "USD",
-        "Update": "2026-11-28 10:58:51 KST",
-        "regularMarketPrice": 32.8,
+        "Update": "2026-12-01 18:09:27 KST",
+        "regularMarketPrice": 33.42,
         "englishName": "Roundhill AMZN WeeklyPay ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 17851,
-        "AvgVolume": 18484,
+        "Volume": 8549,
+        "AvgVolume": 18439,
         "sharesOutstanding": null,
         "52Week": "30.275 - 45.62",
         "Yield": null,
@@ -28,16 +28,16 @@
         },
         "changes": {
             "regularMarketPrice": {
-                "value": 31.31,
+                "value": 32.8,
                 "change": "up"
             },
             "Volume": {
-                "value": 27651,
+                "value": 17851,
                 "change": "down"
             },
             "AvgVolume": {
-                "value": 18409,
-                "change": "up"
+                "value": 18484,
+                "change": "down"
             }
         }
     },
@@ -3170,7 +3170,8 @@
         },
         {
             "date": "2026-11-30",
-            "expected": true
+            "expected": true,
+            "amount": 0.153
         },
         {
             "date": "2026-12-07",
@@ -3270,6 +3271,10 @@
         },
         {
             "date": "2027-05-24",
+            "forecasted": true
+        },
+        {
+            "date": "2027-05-31",
             "forecasted": true
         }
     ]

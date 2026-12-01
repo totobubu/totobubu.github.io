@@ -9,16 +9,16 @@
         "underlying": "COIN",
         "market": "NASDAQ",
         "currency": "USD",
-        "Update": "2026-11-28 10:58:51 KST",
-        "regularMarketPrice": 4.08,
+        "Update": "2026-12-01 18:09:27 KST",
+        "regularMarketPrice": 3.92,
         "englishName": "Roundhill COIN WeeklyPay ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 415026,
-        "AvgVolume": 243244,
+        "Volume": 158691,
+        "AvgVolume": 246304,
         "sharesOutstanding": null,
-        "52Week": "3.52 - 27.45",
+        "52Week": "3.52 - 27.364",
         "Yield": null,
         "dividendRate": null,
         "payoutRatio": null,
@@ -28,15 +28,15 @@
         },
         "changes": {
             "regularMarketPrice": {
-                "value": 3.92,
-                "change": "up"
+                "value": 4.08,
+                "change": "down"
             },
             "Volume": {
-                "value": 272950,
-                "change": "up"
+                "value": 415026,
+                "change": "down"
             },
             "AvgVolume": {
-                "value": 241429,
+                "value": 243244,
                 "change": "up"
             }
         }
@@ -3910,7 +3910,8 @@
         },
         {
             "date": "2026-11-30",
-            "expected": true
+            "expected": true,
+            "amount": 0.02
         },
         {
             "date": "2026-12-07",
@@ -4010,6 +4011,10 @@
         },
         {
             "date": "2027-05-24",
+            "forecasted": true
+        },
+        {
+            "date": "2027-05-31",
             "forecasted": true
         }
     ]
