@@ -6066,7 +6066,7 @@
             "dataPaths": ["data/nyse/dads.json"],
             "frequency": "분기",
             "group": "MSD",
-            "periods": []
+            "periods": ["1Y"]
         },
         {
             "symbol": "DAL",
@@ -19712,7 +19712,7 @@
             "dataPaths": ["data/bats/msst.json"],
             "frequency": "매주",
             "group": "화",
-            "periods": ["6M"]
+            "periods": ["6M", "1Y"]
         },
         {
             "symbol": "MST",
@@ -20900,7 +20900,7 @@
             "dataPaths": ["data/bats/nvit.json"],
             "frequency": "매주",
             "group": "화",
-            "periods": ["6M"]
+            "periods": ["6M", "1Y"]
         },
         {
             "symbol": "NVOX",
@@ -28472,7 +28472,7 @@
             "dataPaths": ["data/bats/test.json"],
             "frequency": "매주",
             "group": "화",
-            "periods": ["6M"]
+            "periods": ["6M", "1Y"]
         },
         {
             "symbol": "TEXU",

@@ -12,37 +12,12 @@
         "underlying": null,
         "market": "NASDAQ",
         "currency": "USD",
-        "Update": "2026-12-01 18:09:27 KST",
-        "regularMarketPrice": 33.69,
-        "englishName": "Defiance NASDAQ 100 Lightningspread Income ETF",
-        "earningsDate": null,
-        "enterpriseValue": null,
-        "marketCap": null,
-        "Volume": 47618,
-        "AvgVolume": 40280,
-        "sharesOutstanding": null,
-        "52Week": "31.07 - 49.57",
-        "Yield": null,
-        "dividendRate": null,
-        "payoutRatio": null,
+        "Update": "2026-12-03 00:31:34 KST",
         "isin": "US88636V8845",
         "events": {
             "splits": []
         },
-        "changes": {
-            "regularMarketPrice": {
-                "value": 33.2271,
-                "change": "up"
-            },
-            "Volume": {
-                "value": 20131,
-                "change": "up"
-            },
-            "AvgVolume": {
-                "value": 40574,
-                "change": "down"
-            }
-        }
+        "changes": {}
     },
     "backtestData": [
         {
@@ -2741,7 +2716,8 @@
             "high": 33.799999,
             "low": 33.419998,
             "close": 33.689999,
-            "volume": 47700
+            "volume": 47700,
+            "yield": 0.4549596171
         },
         {
             "date": "2026-12-02",
@@ -2845,6 +2821,10 @@
         },
         {
             "date": "2027-05-25",
+            "forecasted": true
+        },
+        {
+            "date": "2027-06-02",
             "forecasted": true
         }
     ]
