@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NASDAQ",
         "currency": "USD",
-        "Update": "2026-12-05 10:28:05 KST",
-        "regularMarketPrice": 19.62,
+        "Update": "2026-12-08 15:37:15 KST",
+        "regularMarketPrice": 18.0604,
         "englishName": null,
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 132261,
-        "AvgVolume": 57909,
+        "Volume": 21835,
+        "AvgVolume": 59131,
         "sharesOutstanding": null,
         "52Week": "17.53 - 102.76",
         "Yield": null,
@@ -28,16 +28,16 @@
         },
         "changes": {
             "regularMarketPrice": {
-                "value": 21.9,
+                "value": 19.62,
                 "change": "down"
             },
             "Volume": {
-                "value": 40991,
-                "change": "up"
+                "value": 132261,
+                "change": "down"
             },
             "AvgVolume": {
-                "value": 58629,
-                "change": "down"
+                "value": 57909,
+                "change": "up"
             }
         }
     },
@@ -2468,7 +2468,8 @@
         },
         {
             "date": "2026-12-07",
-            "expected": true
+            "expected": true,
+            "amount": 0.451
         },
         {
             "date": "2026-12-14",
@@ -2568,6 +2569,10 @@
         },
         {
             "date": "2027-05-31",
+            "forecasted": true
+        },
+        {
+            "date": "2027-06-07",
             "forecasted": true
         }
     ]
