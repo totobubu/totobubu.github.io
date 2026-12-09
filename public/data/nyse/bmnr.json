@@ -9,16 +9,16 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-08 15:37:15 KST",
-        "regularMarketPrice": 11.84,
+        "Update": "2026-12-09 13:09:15 KST",
+        "regularMarketPrice": 11.65,
         "englishName": "Bitmine Immersion Technologies, Inc.",
         "earningsDate": null,
-        "enterpriseValue": 7145403904,
-        "marketCap": 7417180160,
-        "Volume": 40703049,
-        "AvgVolume": 35259693,
+        "enterpriseValue": 7026378240,
+        "marketCap": 7298153984,
+        "Volume": 44657057,
+        "AvgVolume": 35470925,
         "sharesOutstanding": 626451021,
-        "52Week": "11.73 - 42.085",
+        "52Week": "11.03 - 42.085",
         "Yield": null,
         "dividendRate": 0.01,
         "payoutRatio": 0,
@@ -26,7 +26,28 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 11.84,
+                "change": "down"
+            },
+            "enterpriseValue": {
+                "value": 7145403904,
+                "change": "down"
+            },
+            "marketCap": {
+                "value": 7417180160,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 40703049,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 35259693,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -3372,6 +3393,11 @@
             "low": 11.8,
             "close": 11.84,
             "volume": 40862200
+        },
+        {
+            "date": "2026-12-08",
+            "amount": 0.01,
+            "marketCap": 7298153984
         }
     ]
 }

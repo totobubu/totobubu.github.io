@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-08 15:37:15 KST",
-        "regularMarketPrice": 195.27,
+        "Update": "2026-12-09 13:09:15 KST",
+        "regularMarketPrice": 188.74,
         "englishName": "Bloom Energy Corporation",
         "earningsDate": "2026-10-22",
-        "enterpriseValue": 58063007744,
-        "marketCap": 57732886528,
-        "Volume": 14783699,
-        "AvgVolume": 17440247,
+        "enterpriseValue": 56132370432,
+        "marketCap": 55802249216,
+        "Volume": 12212679,
+        "AvgVolume": 17242184,
         "sharesOutstanding": 295656689,
         "52Week": "75.7 - 351.28",
         "Yield": null,
@@ -26,7 +26,28 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 195.27,
+                "change": "down"
+            },
+            "enterpriseValue": {
+                "value": 58063007744,
+                "change": "down"
+            },
+            "marketCap": {
+                "value": 57732886528,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 14783699,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 17440247,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -18894,7 +18915,8 @@
             "high": 202,
             "low": 189.639999,
             "close": 195.270004,
-            "volume": 14839000
+            "volume": 14839000,
+            "marketCap": 55802249216
         }
     ]
 }

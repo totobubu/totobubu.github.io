@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-08 15:37:15 KST",
-        "regularMarketPrice": 344,
+        "Update": "2026-12-09 13:09:15 KST",
+        "regularMarketPrice": 341.69,
         "englishName": "Charles River Laboratories International, Inc.",
         "earningsDate": "2026-11-04",
-        "enterpriseValue": 19183413248,
-        "marketCap": 16483608576,
-        "Volume": 1916872,
-        "AvgVolume": 1032047,
+        "enterpriseValue": 19072722944,
+        "marketCap": 16372919296,
+        "Volume": 2502442,
+        "AvgVolume": 1073842,
         "sharesOutstanding": 47917467,
         "52Week": "146.2 - 379.63",
         "Yield": null,
@@ -26,7 +26,28 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 344,
+                "change": "down"
+            },
+            "enterpriseValue": {
+                "value": 19183413248,
+                "change": "down"
+            },
+            "marketCap": {
+                "value": 16483608576,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 1916872,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 1032047,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -59829,7 +59850,8 @@
             "high": 353.109985,
             "low": 342.440002,
             "close": 344,
-            "volume": 1916900
+            "volume": 1916900,
+            "marketCap": 16372919296
         }
     ]
 }

@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-08 15:37:15 KST",
-        "regularMarketPrice": 62.65,
+        "Update": "2026-12-09 13:09:15 KST",
+        "regularMarketPrice": 61.53,
         "englishName": "Centene Corporation",
         "earningsDate": "2027-02-09",
-        "enterpriseValue": 23072010240,
-        "marketCap": 31016011776,
-        "Volume": 6337370,
-        "AvgVolume": 5135147,
+        "enterpriseValue": 22517534720,
+        "marketCap": 30461534208,
+        "Volume": 6324221,
+        "AvgVolume": 5184739,
         "sharesOutstanding": 495068000,
         "52Week": "31.63 - 78.08",
         "Yield": null,
@@ -47,7 +47,28 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 62.65,
+                "change": "down"
+            },
+            "enterpriseValue": {
+                "value": 23072010240,
+                "change": "down"
+            },
+            "marketCap": {
+                "value": 31016011776,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 6337370,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 5135147,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -56540,7 +56561,8 @@
             "high": 66,
             "low": 62.400002,
             "close": 62.650002,
-            "volume": 6337900
+            "volume": 6337900,
+            "marketCap": 30461534208
         }
     ]
 }

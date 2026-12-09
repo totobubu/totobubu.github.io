@@ -9,24 +9,49 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-08 15:37:15 KST",
-        "regularMarketPrice": 86.44,
+        "Update": "2026-12-09 13:09:15 KST",
+        "regularMarketPrice": 86.95,
         "englishName": "Alibaba Group Holding Limited",
         "earningsDate": "2026-11-19",
-        "enterpriseValue": 110379237376,
-        "marketCap": 215194124288,
-        "Volume": 6888220,
-        "AvgVolume": 10075982,
+        "enterpriseValue": 111598583808,
+        "marketCap": 216463769600,
+        "Volume": 5678009,
+        "AvgVolume": 10083226,
         "sharesOutstanding": 2489520139,
         "52Week": "80.96 - 181.1",
-        "Yield": 0.083781,
+        "Yield": 0.083289,
         "dividendRate": 1.05,
         "payoutRatio": 0.1583,
         "isin": "US01609W1027",
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 86.44,
+                "change": "up"
+            },
+            "enterpriseValue": {
+                "value": 110379237376,
+                "change": "up"
+            },
+            "marketCap": {
+                "value": 215194124288,
+                "change": "up"
+            },
+            "Volume": {
+                "value": 6888220,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 10075982,
+                "change": "up"
+            },
+            "Yield": {
+                "value": 0.083781,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -27527,7 +27552,8 @@
             "high": 87.739998,
             "low": 86.339996,
             "close": 86.440002,
-            "volume": 7346100
+            "volume": 7346100,
+            "marketCap": 216463769600
         }
     ]
 }

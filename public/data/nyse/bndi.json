@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-08 15:37:15 KST",
-        "regularMarketPrice": 45.14,
+        "Update": "2026-12-09 13:09:15 KST",
+        "regularMarketPrice": 45.1456,
         "englishName": "Neos Enhanced Income Aggregate Bond ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 1217566,
-        "AvgVolume": 36060,
+        "Volume": 30708,
+        "AvgVolume": 54417,
         "sharesOutstanding": null,
         "52Week": "44.73 - 48.13",
         "Yield": null,
@@ -26,7 +26,20 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 45.14,
+                "change": "up"
+            },
+            "Volume": {
+                "value": 1217566,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 36060,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -8807,6 +8820,10 @@
         },
         {
             "date": "2027-05-07",
+            "forecasted": true
+        },
+        {
+            "date": "2027-06-09",
             "forecasted": true
         }
     ]

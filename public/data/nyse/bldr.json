@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-08 15:37:15 KST",
-        "regularMarketPrice": 56.88,
+        "Update": "2026-12-09 13:09:15 KST",
+        "regularMarketPrice": 55.58,
         "englishName": "Builders FirstSource, Inc.",
         "earningsDate": "2026-10-29",
-        "enterpriseValue": 11346074624,
-        "marketCap": 6120647680,
-        "Volume": 1292598,
-        "AvgVolume": 2806580,
+        "enterpriseValue": 11206185984,
+        "marketCap": 5980759552,
+        "Volume": 1203324,
+        "AvgVolume": 2758265,
         "sharesOutstanding": 107606319,
         "52Week": "49.67 - 131.5",
         "Yield": null,
@@ -26,7 +26,28 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 56.88,
+                "change": "down"
+            },
+            "enterpriseValue": {
+                "value": 11346074624,
+                "change": "down"
+            },
+            "marketCap": {
+                "value": 6120647680,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 1292598,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 2806580,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -48513,7 +48534,8 @@
             "high": 60.110001,
             "low": 56.720001,
             "close": 56.880001,
-            "volume": 1293900
+            "volume": 1293900,
+            "marketCap": 5980759552
         }
     ]
 }

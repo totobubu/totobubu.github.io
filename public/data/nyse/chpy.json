@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-08 15:37:15 KST",
-        "regularMarketPrice": 46.35,
+        "Update": "2026-12-09 13:09:15 KST",
+        "regularMarketPrice": 46.31,
         "englishName": "YieldMax Semiconductor Portfolio Option Income ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 509687,
-        "AvgVolume": 764730,
+        "Volume": 368506,
+        "AvgVolume": 764787,
         "sharesOutstanding": null,
         "52Week": "42.2 - 89.86",
         "Yield": null,
@@ -26,7 +26,20 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 46.35,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 509687,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 764730,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -3751,6 +3764,10 @@
         },
         {
             "date": "2027-06-02",
+            "forecasted": true
+        },
+        {
+            "date": "2027-06-09",
             "forecasted": true
         }
     ]

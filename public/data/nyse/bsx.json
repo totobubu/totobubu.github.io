@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-08 15:37:15 KST",
-        "regularMarketPrice": 44.2,
+        "Update": "2026-12-09 13:09:15 KST",
+        "regularMarketPrice": 44.07,
         "englishName": "Boston Scientific Corporation",
         "earningsDate": "2026-10-28",
-        "enterpriseValue": 75653718016,
-        "marketCap": 64066719744,
-        "Volume": 12487204,
-        "AvgVolume": 18442228,
+        "enterpriseValue": 75465285632,
+        "marketCap": 63878287360,
+        "Volume": 13734003,
+        "AvgVolume": 18110353,
         "sharesOutstanding": 1449473222,
         "52Week": "39.57 - 100.9",
         "Yield": null,
@@ -37,7 +37,28 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 44.2,
+                "change": "down"
+            },
+            "enterpriseValue": {
+                "value": 75653718016,
+                "change": "down"
+            },
+            "marketCap": {
+                "value": 64066719744,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 12487204,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 18442228,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -78257,7 +78278,8 @@
             "high": 45.450001,
             "low": 43.689999,
             "close": 44.200001,
-            "volume": 12489400
+            "volume": 12489400,
+            "marketCap": 63878287360
         }
     ]
 }

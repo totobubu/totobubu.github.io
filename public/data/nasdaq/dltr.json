@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NASDAQ",
         "currency": "USD",
-        "Update": "2026-12-08 15:37:15 KST",
-        "regularMarketPrice": 150.17,
+        "Update": "2026-12-09 13:09:15 KST",
+        "regularMarketPrice": 149.9,
         "englishName": "Dollar Tree, Inc.",
         "earningsDate": "2026-11-24",
-        "enterpriseValue": 34697834496,
-        "marketCap": 27919534080,
-        "Volume": 2217172,
-        "AvgVolume": 2488949,
+        "enterpriseValue": 34647633920,
+        "marketCap": 27869335552,
+        "Volume": 1961392,
+        "AvgVolume": 2471081,
         "sharesOutstanding": 185919516,
         "52Week": "85.88 - 156.99",
         "Yield": null,
@@ -57,7 +57,28 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 150.17,
+                "change": "down"
+            },
+            "enterpriseValue": {
+                "value": 34697834496,
+                "change": "down"
+            },
+            "marketCap": {
+                "value": 27919534080,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 2217172,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 2488949,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -71910,7 +71931,8 @@
             "high": 155.869995,
             "low": 149.279999,
             "close": 150.169998,
-            "volume": 2217200
+            "volume": 2217200,
+            "marketCap": 27869335552
         }
     ]
 }

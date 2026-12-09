@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NASDAQ",
         "currency": "USD",
-        "Update": "2026-12-08 15:37:15 KST",
-        "regularMarketPrice": 13.4353,
+        "Update": "2026-12-09 13:09:15 KST",
+        "regularMarketPrice": 13.5151,
         "englishName": "Roundhill BABA WeeklyPay ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 538,
-        "AvgVolume": 4149,
+        "Volume": 540,
+        "AvgVolume": 4147,
         "sharesOutstanding": null,
         "52Week": "12.69 - 48.68",
         "Yield": null,
@@ -26,7 +26,20 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 13.4353,
+                "change": "up"
+            },
+            "Volume": {
+                "value": 538,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 4149,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -2429,7 +2442,8 @@
             "high": 13.64,
             "low": 13.435,
             "close": 13.435,
-            "volume": 500
+            "volume": 500,
+            "yield": 0.8609109238
         },
         {
             "date": "2026-12-14",

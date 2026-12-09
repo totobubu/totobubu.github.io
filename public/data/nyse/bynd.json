@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-08 15:37:15 KST",
-        "regularMarketPrice": 7.42,
+        "Update": "2026-12-09 13:09:15 KST",
+        "regularMarketPrice": 7.1,
         "englishName": "Beyond Meat, Inc.",
         "earningsDate": "2026-11-04",
-        "enterpriseValue": 358939552,
-        "marketCap": 139167552,
-        "Volume": 4017998,
-        "AvgVolume": 1374392,
+        "enterpriseValue": 352937696,
+        "marketCap": 133165712,
+        "Volume": 1672195,
+        "AvgVolume": 1422863,
         "sharesOutstanding": 18755734,
         "52Week": "3.5 - 42.0",
         "Yield": null,
@@ -32,7 +32,28 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 7.42,
+                "change": "down"
+            },
+            "enterpriseValue": {
+                "value": 358939552,
+                "change": "down"
+            },
+            "marketCap": {
+                "value": 139167552,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 4017998,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 1374392,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -17159,7 +17180,8 @@
             "high": 8.5,
             "low": 7.2,
             "close": 7.42,
-            "volume": 4018300
+            "volume": 4018300,
+            "marketCap": 133165712
         }
     ]
 }
