@@ -9,37 +9,12 @@
         "underlying": "CRCL",
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-09 13:09:15 KST",
-        "regularMarketPrice": 6.8916,
-        "englishName": "YieldMax CRCL Option Income Strategy ETF",
-        "earningsDate": null,
-        "enterpriseValue": null,
-        "marketCap": null,
-        "Volume": 22811,
-        "AvgVolume": 101839,
-        "sharesOutstanding": null,
-        "52Week": "6.56 - 32.83",
-        "Yield": null,
-        "dividendRate": null,
-        "payoutRatio": null,
+        "Update": "2026-12-10 17:06:46 KST",
         "isin": "US88636W8661",
         "events": {
             "splits": []
         },
-        "changes": {
-            "regularMarketPrice": {
-                "value": 6.78,
-                "change": "up"
-            },
-            "Volume": {
-                "value": 52209,
-                "change": "down"
-            },
-            "AvgVolume": {
-                "value": 103955,
-                "change": "down"
-            }
-        }
+        "changes": {}
     },
     "backtestData": [
         {
@@ -2591,7 +2566,9 @@
             "high": 7.0599,
             "low": 6.73,
             "close": 6.76,
-            "volume": 120867
+            "volume": 120867,
+            "amount": 0.1,
+            "yield": 2.3253295129
         },
         {
             "date": "2026-12-04",
@@ -2719,6 +2696,10 @@
         },
         {
             "date": "2027-06-03",
+            "forecasted": true
+        },
+        {
+            "date": "2027-06-10",
             "forecasted": true
         }
     ]

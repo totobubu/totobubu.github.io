@@ -9,19 +9,7 @@
         "underlying": "TSLA",
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-09 13:09:15 KST",
-        "regularMarketPrice": 16.7119,
-        "englishName": null,
-        "earningsDate": null,
-        "enterpriseValue": null,
-        "marketCap": null,
-        "Volume": 6200,
-        "AvgVolume": 14082,
-        "sharesOutstanding": null,
-        "52Week": "14.51 - 28.34",
-        "Yield": null,
-        "dividendRate": null,
-        "payoutRatio": null,
+        "Update": "2026-12-10 17:06:46 KST",
         "isin": "US88636J5193",
         "events": {
             "frequencyChanges": [
@@ -39,20 +27,7 @@
                 }
             ]
         },
-        "changes": {
-            "regularMarketPrice": {
-                "value": 16.69,
-                "change": "up"
-            },
-            "Volume": {
-                "value": 30423,
-                "change": "down"
-            },
-            "AvgVolume": {
-                "value": 13806,
-                "change": "up"
-            }
-        }
+        "changes": {}
     },
     "backtestData": [
         {
@@ -5691,7 +5666,9 @@
             "high": 14.8516,
             "low": 14.51,
             "close": 14.79,
-            "volume": 17287
+            "volume": 17287,
+            "amount": 0.144,
+            "yield": 0.8352988583
         },
         {
             "date": "2026-12-04",
@@ -5819,6 +5796,10 @@
         },
         {
             "date": "2027-06-03",
+            "forecasted": true
+        },
+        {
+            "date": "2027-06-10",
             "forecasted": true
         }
     ]

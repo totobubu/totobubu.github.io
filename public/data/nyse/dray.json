@@ -9,19 +9,7 @@
         "underlying": "DKNG",
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-09 13:09:15 KST",
-        "regularMarketPrice": 9.1597,
-        "englishName": "YieldMax DKNG Option Income Strategy ETF",
-        "earningsDate": null,
-        "enterpriseValue": null,
-        "marketCap": null,
-        "Volume": 2014,
-        "AvgVolume": 10098,
-        "sharesOutstanding": null,
-        "52Week": "8.28 - 35.2",
-        "Yield": null,
-        "dividendRate": null,
-        "payoutRatio": null,
+        "Update": "2026-12-10 17:06:46 KST",
         "isin": "US88636R3057",
         "events": {
             "frequencyChanges": [
@@ -33,20 +21,7 @@
             ],
             "splits": []
         },
-        "changes": {
-            "regularMarketPrice": {
-                "value": 9.1233,
-                "change": "up"
-            },
-            "Volume": {
-                "value": 947,
-                "change": "up"
-            },
-            "AvgVolume": {
-                "value": 10134,
-                "change": "down"
-            }
-        }
+        "changes": {}
     },
     "backtestData": [
         {
@@ -3026,7 +3001,9 @@
             "high": 9.37,
             "low": 8.87,
             "close": 9.26,
-            "volume": 45405
+            "volume": 45405,
+            "amount": 0.071,
+            "yield": 1.1906087937
         },
         {
             "date": "2026-12-04",
@@ -3154,6 +3131,10 @@
         },
         {
             "date": "2027-06-03",
+            "forecasted": true
+        },
+        {
+            "date": "2027-06-10",
             "forecasted": true
         }
     ]
