@@ -54,16 +54,16 @@
                 "amount": 0.53
             },
             {
-                "ticker": "LMT",
-                "frequency": "분기",
-                "group": "MAN",
-                "amount": 3.6
-            },
-            {
                 "ticker": "MCK",
                 "frequency": "분기",
                 "group": "FAN",
                 "amount": 0.94
+            },
+            {
+                "ticker": "LMT",
+                "frequency": "분기",
+                "group": "MAN",
+                "amount": 3.6
             },
             {
                 "ticker": "MCD",
@@ -480,67 +480,73 @@
                 "amount": 1.014
             }
         ],
-        "2026-12-11": [
+        "2026-12-10": [
             {
-                "ticker": "ALB",
-                "frequency": "분기",
-                "group": "MJS",
-                "isForecast": true,
-                "isExpected": true
-            },
-            {
-                "ticker": "ADP",
+                "ticker": "BDX",
                 "frequency": "분기",
                 "group": "JSD",
-                "isForecast": true,
-                "isExpected": true
+                "amount": 1.06
             },
             {
-                "ticker": "BKNG",
+                "ticker": "BR",
                 "frequency": "분기",
-                "group": "MJS",
-                "isForecast": true,
-                "isExpected": true
-            },
-            {
-                "ticker": "CB",
-                "frequency": "분기",
-                "group": "MJS",
-                "isForecast": true,
-                "isExpected": true
-            },
-            {
-                "ticker": "CTRA",
-                "frequency": "분기",
-                "group": "MAN",
-                "isForecast": true,
-                "isExpected": true
-            },
-            {
-                "ticker": "DOC",
-                "frequency": "분기",
-                "group": "FMA",
-                "isForecast": true,
-                "isExpected": true
-            },
-            {
-                "ticker": "FIS",
-                "frequency": "분기",
-                "group": "MSD",
-                "isForecast": true,
-                "isExpected": true
+                "group": "JSD",
+                "amount": 1.09
             },
             {
                 "ticker": "GPN",
                 "frequency": "분기",
                 "group": "MAN",
-                "isForecast": true,
-                "isExpected": true
+                "amount": 0.25
             },
             {
-                "ticker": "GRMN",
+                "ticker": "OXY",
+                "frequency": "분기",
+                "group": "MJS",
+                "amount": 0.28
+            },
+            {
+                "ticker": "PEG",
+                "frequency": "분기",
+                "group": "MSD",
+                "amount": 0.67
+            },
+            {
+                "ticker": "PPL",
                 "frequency": "분기",
                 "group": "JSD",
+                "amount": 0.285
+            },
+            {
+                "ticker": "SPG",
+                "frequency": "분기",
+                "group": "FAN",
+                "amount": 2.3
+            },
+            {
+                "ticker": "SRE",
+                "frequency": "분기",
+                "group": "MSD",
+                "amount": 0.658
+            },
+            {
+                "ticker": "TSM",
+                "frequency": "분기",
+                "group": "JSD",
+                "amount": 1.06
+            },
+            {
+                "ticker": "TRV",
+                "frequency": "분기",
+                "group": "MJD",
+                "amount": 1.25
+            }
+        ],
+        "2026-12-11": [
+            {
+                "ticker": "DOC",
+                "frequency": "분기",
+                "group": "FMA",
                 "isForecast": true,
                 "isExpected": true
             },
@@ -551,30 +557,9 @@
                 "isExpected": true
             },
             {
-                "ticker": "REG",
-                "frequency": "분기",
-                "group": "FMA",
-                "isForecast": true,
-                "isExpected": true
-            },
-            {
                 "ticker": "SEMY",
                 "frequency": "매주",
                 "group": "금",
-                "isExpected": true
-            },
-            {
-                "ticker": "TXT",
-                "frequency": "분기",
-                "group": "MJS",
-                "isForecast": true,
-                "isExpected": true
-            },
-            {
-                "ticker": "WMB",
-                "frequency": "분기",
-                "group": "MAD",
-                "isForecast": true,
                 "isExpected": true
             }
         ],
@@ -804,13 +789,6 @@
                 "group": "MJD",
                 "isForecast": true,
                 "isExpected": true
-            },
-            {
-                "ticker": "TSM",
-                "frequency": "분기",
-                "group": "JSD",
-                "isForecast": true,
-                "isExpected": true
             }
         ],
         "2026-12-17": [
@@ -1014,13 +992,6 @@
                 "ticker": "RL",
                 "frequency": "분기",
                 "group": "JSD",
-                "isForecast": true,
-                "isExpected": true
-            },
-            {
-                "ticker": "SRE",
-                "frequency": "분기",
-                "group": "MSD",
                 "isForecast": true,
                 "isExpected": true
             },
@@ -1810,16 +1781,16 @@
                 "amount": 0.102
             },
             {
-                "ticker": "IBDY",
-                "frequency": "매월",
-                "group": "ASD",
-                "amount": 0.106
-            },
-            {
                 "ticker": "HYG",
                 "frequency": "매월",
                 "group": "MJD",
                 "amount": 0.395
+            },
+            {
+                "ticker": "IBDY",
+                "frequency": "매월",
+                "group": "ASD",
+                "amount": 0.106
             },
             {
                 "ticker": "IBHF",
@@ -1996,16 +1967,16 @@
                 "amount": 0.175
             },
             {
-                "ticker": "JMTG",
-                "frequency": "매월",
-                "group": "ASD",
-                "amount": 0.188
-            },
-            {
                 "ticker": "JMST",
                 "frequency": "매월",
                 "group": "FND",
                 "amount": 0.119
+            },
+            {
+                "ticker": "JMTG",
+                "frequency": "매월",
+                "group": "ASD",
+                "amount": 0.188
             },
             {
                 "ticker": "JMUB",
@@ -2032,16 +2003,16 @@
                 "amount": 0.191
             },
             {
-                "ticker": "JNK",
-                "frequency": "매월",
-                "group": "FMD",
-                "amount": 0.553
-            },
-            {
                 "ticker": "JPIB",
                 "frequency": "매월",
                 "group": "OND",
                 "amount": 0.127
+            },
+            {
+                "ticker": "JNK",
+                "frequency": "매월",
+                "group": "FMD",
+                "amount": 0.553
             },
             {
                 "ticker": "JSCP",
@@ -2224,16 +2195,16 @@
                 "amount": 0.077
             },
             {
-                "ticker": "SCUS",
-                "frequency": "매월",
-                "group": "OND",
-                "amount": 0.083
-            },
-            {
                 "ticker": "SCMB",
                 "frequency": "매월",
                 "group": "FND",
                 "amount": 0.078
+            },
+            {
+                "ticker": "SCUS",
+                "frequency": "매월",
+                "group": "OND",
+                "amount": 0.083
             },
             {
                 "ticker": "SCYB",
@@ -2380,16 +2351,16 @@
                 "amount": 0.103
             },
             {
-                "ticker": "SPTS",
-                "frequency": "매월",
-                "group": "FMD",
-                "amount": 0.094
-            },
-            {
                 "ticker": "SPMB",
                 "frequency": "매월",
                 "group": "MAD",
                 "amount": 0.073
+            },
+            {
+                "ticker": "SPTS",
+                "frequency": "매월",
+                "group": "FMD",
+                "amount": 0.094
             },
             {
                 "ticker": "SPYT",
@@ -2428,16 +2399,16 @@
                 "amount": 0.185
             },
             {
-                "ticker": "SUSB",
-                "frequency": "매월",
-                "group": "SOD",
-                "amount": 0.1
-            },
-            {
                 "ticker": "TAFI",
                 "frequency": "매월",
                 "group": "FND",
                 "amount": 0.069
+            },
+            {
+                "ticker": "SUSB",
+                "frequency": "매월",
+                "group": "SOD",
+                "amount": 0.1
             },
             {
                 "ticker": "SUSC",
@@ -2500,16 +2471,16 @@
                 "amount": 0.749
             },
             {
-                "ticker": "TLT",
-                "frequency": "매월",
-                "group": "SOD",
-                "amount": 0.325
-            },
-            {
                 "ticker": "TOTL",
                 "frequency": "매월",
                 "group": "MJD",
                 "amount": 0.18
+            },
+            {
+                "ticker": "TLT",
+                "frequency": "매월",
+                "group": "SOD",
+                "amount": 0.325
             },
             {
                 "ticker": "TSPY",
@@ -3774,331 +3745,448 @@
         ],
         "2026-12-10": [
             {
-                "ticker": "ABNY",
-                "frequency": "매주",
-                "group": "목",
-                "isExpected": true
+                "ticker": "AAPU",
+                "frequency": "분기",
+                "group": "MSD",
+                "amount": 6.93
             },
             {
                 "ticker": "AIYY",
                 "frequency": "매주",
                 "group": "목",
-                "isExpected": true
+                "amount": 0.033
             },
             {
                 "ticker": "AMDY",
                 "frequency": "매주",
                 "group": "목",
-                "isExpected": true
+                "amount": 0.405
+            },
+            {
+                "ticker": "AMZU",
+                "frequency": "분기",
+                "group": "MSD",
+                "amount": 0.183
             },
             {
                 "ticker": "AMZY",
                 "frequency": "매주",
                 "group": "목",
-                "isExpected": true
+                "amount": 0.071
             },
             {
                 "ticker": "APLY",
                 "frequency": "매주",
                 "group": "목",
-                "isExpected": true
-            },
-            {
-                "ticker": "BABO",
-                "frequency": "매주",
-                "group": "목",
-                "isExpected": true
+                "amount": 0.052
             },
             {
                 "ticker": "BRKC",
                 "frequency": "매주",
                 "group": "목",
-                "isExpected": true
+                "amount": 0.145
             },
             {
                 "ticker": "CONY",
                 "frequency": "매주",
                 "group": "목",
-                "isExpected": true
+                "amount": 0.119
             },
             {
                 "ticker": "CRCO",
                 "frequency": "매주",
                 "group": "목",
-                "isExpected": true
+                "amount": 0.094
             },
             {
                 "ticker": "CRSH",
                 "frequency": "매주",
                 "group": "목",
-                "isExpected": true
+                "amount": 0.162
             },
             {
                 "ticker": "CVNY",
                 "frequency": "매주",
                 "group": "목",
-                "isExpected": true
+                "amount": 0.239
             },
             {
                 "ticker": "DIPS",
                 "frequency": "매주",
                 "group": "목",
-                "isExpected": true
-            },
-            {
-                "ticker": "DISO",
-                "frequency": "매주",
-                "group": "목",
-                "isExpected": true
+                "amount": 0.778
             },
             {
                 "ticker": "DRAY",
                 "frequency": "매주",
                 "group": "목",
-                "isExpected": true
+                "amount": 0.072
+            },
+            {
+                "ticker": "ELIL",
+                "frequency": "분기",
+                "group": "JSD",
+                "amount": 2.315
+            },
+            {
+                "ticker": "ERX",
+                "frequency": "분기",
+                "group": "MJD",
+                "amount": 0.818
             },
             {
                 "ticker": "FBY",
                 "frequency": "매주",
                 "group": "목",
-                "isExpected": true
+                "amount": 0.056
             },
             {
                 "ticker": "FIAT",
                 "frequency": "매주",
                 "group": "목",
-                "isExpected": true
+                "amount": 0.402
+            },
+            {
+                "ticker": "FNDC",
+                "frequency": "매년",
+                "group": "JD",
+                "amount": 1.18
+            },
+            {
+                "ticker": "FNDE",
+                "frequency": "매년",
+                "group": "JD",
+                "amount": 1.064
+            },
+            {
+                "ticker": "FNDF",
+                "frequency": "매년",
+                "group": "JD",
+                "amount": 1.141
             },
             {
                 "ticker": "GDXY",
                 "frequency": "매주",
                 "group": "목",
-                "isExpected": true
-            },
-            {
-                "ticker": "GLDY",
-                "frequency": "매주",
-                "group": "목",
-                "isExpected": true
+                "amount": 0.074
             },
             {
                 "ticker": "GMEY",
                 "frequency": "매주",
                 "group": "목",
-                "isExpected": true
+                "amount": 0.153
             },
             {
                 "ticker": "GOOY",
                 "frequency": "매주",
                 "group": "목",
-                "isExpected": true
+                "amount": 0.056
             },
             {
-                "ticker": "GSPY",
-                "frequency": "매년",
-                "group": "D",
-                "isForecast": true,
-                "isExpected": true
-            },
-            {
-                "ticker": "GVLU",
-                "frequency": "매년",
-                "group": "D",
-                "isForecast": true,
-                "isExpected": true
+                "ticker": "HCMT",
+                "frequency": "분기",
+                "group": "MSD",
+                "amount": 5.538
             },
             {
                 "ticker": "HIYY",
                 "frequency": "매주",
                 "group": "목",
-                "isExpected": true
+                "amount": 0.079
             },
             {
                 "ticker": "HOOY",
                 "frequency": "매주",
                 "group": "목",
-                "isExpected": true
+                "amount": 0.221
+            },
+            {
+                "ticker": "INYY",
+                "frequency": "매주",
+                "group": "목",
+                "amount": 0.269
             },
             {
                 "ticker": "IWMY",
                 "frequency": "매주",
                 "group": "목",
-                "isExpected": true
+                "amount": 0.09
             },
             {
                 "ticker": "JPO",
                 "frequency": "매주",
                 "group": "목",
-                "isExpected": true
+                "amount": 0.043
             },
             {
                 "ticker": "MARO",
                 "frequency": "매주",
                 "group": "목",
-                "isExpected": true
+                "amount": 0.02
             },
             {
                 "ticker": "MRNY",
                 "frequency": "매주",
                 "group": "목",
-                "isExpected": true
+                "amount": 1.17
             },
             {
                 "ticker": "MSFO",
                 "frequency": "매주",
                 "group": "목",
-                "isExpected": true
+                "amount": 0.054
+            },
+            {
+                "ticker": "MSFU",
+                "frequency": "분기",
+                "group": "MSD",
+                "amount": 1.672
             },
             {
                 "ticker": "MSTY",
                 "frequency": "매주",
                 "group": "목",
-                "isExpected": true
+                "amount": 0.084
             },
             {
-                "ticker": "NFLY",
+                "ticker": "MUU",
+                "frequency": "분기",
+                "group": "MJD",
+                "amount": 0.5
+            },
+            {
+                "ticker": "MUY",
                 "frequency": "매주",
                 "group": "목",
-                "isExpected": true
+                "amount": 0.189
+            },
+            {
+                "ticker": "NFXS",
+                "frequency": "분기",
+                "group": "MJD",
+                "amount": 0.415
             },
             {
                 "ticker": "NVDY",
                 "frequency": "매주",
                 "group": "목",
-                "isExpected": true
+                "amount": 0.077
             },
             {
                 "ticker": "OARK",
                 "frequency": "매주",
                 "group": "목",
-                "isExpected": true
+                "amount": 0.178
+            },
+            {
+                "ticker": "PALU",
+                "frequency": "분기",
+                "group": "JSD",
+                "amount": 2.358
             },
             {
                 "ticker": "PLTY",
                 "frequency": "매주",
                 "group": "목",
-                "isExpected": true
+                "amount": 0.353
             },
             {
                 "ticker": "PYPY",
                 "frequency": "매주",
                 "group": "목",
-                "isExpected": true
+                "amount": 0.121
             },
             {
                 "ticker": "QDTE",
                 "frequency": "매주",
                 "group": "목",
-                "isExpected": true
+                "amount": 0.123
             },
             {
                 "ticker": "QQQY",
                 "frequency": "매주",
                 "group": "목",
-                "isExpected": true
+                "amount": 0.108
             },
             {
                 "ticker": "RBLY",
                 "frequency": "매주",
                 "group": "목",
-                "isExpected": true
+                "amount": 0.196
             },
             {
                 "ticker": "RDTE",
                 "frequency": "매주",
                 "group": "목",
-                "isExpected": true
+                "amount": 0.095
             },
             {
                 "ticker": "RDYY",
                 "frequency": "매주",
                 "group": "목",
-                "isExpected": true
+                "amount": 0.103
             },
             {
-                "ticker": "SHRT",
+                "ticker": "SCHC",
                 "frequency": "매년",
-                "group": "D",
-                "isForecast": true,
-                "isExpected": true
+                "group": "JD",
+                "amount": 1.186
+            },
+            {
+                "ticker": "SCHE",
+                "frequency": "매년",
+                "group": "JD",
+                "amount": 0.569
+            },
+            {
+                "ticker": "SCHF",
+                "frequency": "매년",
+                "group": "JD",
+                "amount": 0.508
+            },
+            {
+                "ticker": "SCHY",
+                "frequency": "분기",
+                "group": "MJD",
+                "amount": 0.341
             },
             {
                 "ticker": "SMCY",
                 "frequency": "매주",
                 "group": "목",
-                "isExpected": true
+                "amount": 0.033
             },
             {
                 "ticker": "SNOY",
                 "frequency": "매주",
                 "group": "목",
-                "isExpected": true
+                "amount": 0.111
+            },
+            {
+                "ticker": "SPXL",
+                "frequency": "분기",
+                "group": "JSD",
+                "amount": 9.986
+            },
+            {
+                "ticker": "TECL",
+                "frequency": "분기",
+                "group": "MJD",
+                "amount": 19.562
+            },
+            {
+                "ticker": "TPOR",
+                "frequency": "분기",
+                "group": "MJD",
+                "amount": 0.462
             },
             {
                 "ticker": "TSLY",
                 "frequency": "매주",
                 "group": "목",
-                "isExpected": true
+                "amount": 0.184
+            },
+            {
+                "ticker": "TSMX",
+                "frequency": "분기",
+                "group": "MJD",
+                "amount": 7.515
             },
             {
                 "ticker": "TSMY",
                 "frequency": "매주",
                 "group": "목",
-                "isExpected": true
+                "amount": 0.081
             },
             {
-                "ticker": "ULTI",
-                "frequency": "매주",
-                "group": "목",
-                "isExpected": true
+                "ticker": "UBND",
+                "frequency": "매월",
+                "group": "JND",
+                "amount": 0.17
+            },
+            {
+                "ticker": "UITB",
+                "frequency": "매월",
+                "group": "FND",
+                "amount": 0.339
             },
             {
                 "ticker": "USOY",
                 "frequency": "매주",
                 "group": "목",
-                "isExpected": true
+                "amount": 0.049
+            },
+            {
+                "ticker": "USTB",
+                "frequency": "매월",
+                "group": "JND",
+                "amount": 0.373
+            },
+            {
+                "ticker": "USVM",
+                "frequency": "매월",
+                "group": "MJD",
+                "amount": 0.414
+            },
+            {
+                "ticker": "VFLO",
+                "frequency": "매월",
+                "group": "JAD",
+                "amount": 0.289
             },
             {
                 "ticker": "WDTE",
                 "frequency": "매주",
                 "group": "목",
-                "isExpected": true
+                "amount": 0.148
             },
             {
                 "ticker": "WNTR",
                 "frequency": "매주",
                 "group": "목",
-                "isExpected": true
+                "amount": 0.473
             },
             {
                 "ticker": "XDTE",
                 "frequency": "매주",
                 "group": "목",
-                "isExpected": true
+                "amount": 0.139
             },
             {
                 "ticker": "XOMO",
                 "frequency": "매주",
                 "group": "목",
-                "isExpected": true
+                "amount": 0.049
+            },
+            {
+                "ticker": "XOMX",
+                "frequency": "분기",
+                "group": "JSD",
+                "amount": 7.176
             },
             {
                 "ticker": "XYZY",
                 "frequency": "매주",
                 "group": "목",
-                "isExpected": true
+                "amount": 0.167
             },
             {
                 "ticker": "YBIT",
                 "frequency": "매주",
                 "group": "목",
-                "isExpected": true
+                "amount": 0.091
             },
             {
                 "ticker": "YQQQ",
                 "frequency": "매주",
                 "group": "목",
-                "isExpected": true
+                "amount": 0.057
+            },
+            {
+                "ticker": "YSPC",
+                "frequency": "매주",
+                "group": "목",
+                "amount": 0.442
             }
         ],
         "2026-12-11": [
@@ -4137,13 +4225,6 @@
                 "ticker": "COYY",
                 "frequency": "매주",
                 "group": "금",
-                "isExpected": true
-            },
-            {
-                "ticker": "CRY",
-                "frequency": "매주",
-                "group": "금",
-                "isForecast": true,
                 "isExpected": true
             },
             {
@@ -4293,13 +4374,6 @@
                 "isExpected": true
             },
             {
-                "ticker": "SPYM",
-                "frequency": "분기",
-                "group": "MJD",
-                "isForecast": true,
-                "isExpected": true
-            },
-            {
                 "ticker": "THTA",
                 "frequency": "매월",
                 "group": "JMD",
@@ -4328,13 +4402,6 @@
                 "ticker": "XBTY",
                 "frequency": "매주",
                 "group": "금",
-                "isExpected": true
-            },
-            {
-                "ticker": "XEY",
-                "frequency": "매주",
-                "group": "금",
-                "isForecast": true,
                 "isExpected": true
             },
             {
@@ -4707,13 +4774,6 @@
                 "isExpected": true
             },
             {
-                "ticker": "ICF",
-                "frequency": "분기",
-                "group": "MJD",
-                "isForecast": true,
-                "isExpected": true
-            },
-            {
                 "ticker": "IDV",
                 "frequency": "분기",
                 "group": "MSD",
@@ -4721,7 +4781,7 @@
                 "isExpected": true
             },
             {
-                "ticker": "IDU",
+                "ticker": "ICF",
                 "frequency": "분기",
                 "group": "MJD",
                 "isForecast": true,
@@ -4731,6 +4791,13 @@
                 "ticker": "IGRO",
                 "frequency": "분기",
                 "group": "JSD",
+                "isForecast": true,
+                "isExpected": true
+            },
+            {
+                "ticker": "IDU",
+                "frequency": "분기",
+                "group": "MJD",
                 "isForecast": true,
                 "isExpected": true
             },
@@ -4945,14 +5012,14 @@
                 "isExpected": true
             },
             {
-                "ticker": "IWB",
+                "ticker": "IWD",
                 "frequency": "분기",
                 "group": "MSD",
                 "isForecast": true,
                 "isExpected": true
             },
             {
-                "ticker": "IWD",
+                "ticker": "IWB",
                 "frequency": "분기",
                 "group": "MSD",
                 "isForecast": true,
@@ -5078,14 +5145,14 @@
                 "isExpected": true
             },
             {
-                "ticker": "IYY",
+                "ticker": "IYW",
                 "frequency": "분기",
                 "group": "MJD",
                 "isForecast": true,
                 "isExpected": true
             },
             {
-                "ticker": "IYW",
+                "ticker": "IYY",
                 "frequency": "분기",
                 "group": "MJD",
                 "isForecast": true,
@@ -5307,16 +5374,16 @@
         ],
         "2026-12-16": [
             {
-                "ticker": "BTCI",
-                "frequency": "매월",
-                "group": "OND",
-                "isExpected": true
-            },
-            {
                 "ticker": "BSVO",
                 "frequency": "매년",
                 "group": "D",
                 "isForecast": true,
+                "isExpected": true
+            },
+            {
+                "ticker": "BTCI",
+                "frequency": "매월",
+                "group": "OND",
                 "isExpected": true
             },
             {
@@ -6145,16 +6212,16 @@
                 "isExpected": true
             },
             {
-                "ticker": "FHLC",
-                "frequency": "분기",
-                "group": "MSD",
+                "ticker": "FLIN",
+                "frequency": "매년",
+                "group": "JD",
                 "isForecast": true,
                 "isExpected": true
             },
             {
-                "ticker": "FLIN",
-                "frequency": "매년",
-                "group": "JD",
+                "ticker": "FHLC",
+                "frequency": "분기",
+                "group": "MSD",
                 "isForecast": true,
                 "isExpected": true
             },
@@ -6432,14 +6499,14 @@
                 "isExpected": true
             },
             {
-                "ticker": "NULV",
+                "ticker": "NUSC",
                 "frequency": "매년",
                 "group": "D",
                 "isForecast": true,
                 "isExpected": true
             },
             {
-                "ticker": "NUSC",
+                "ticker": "NULV",
                 "frequency": "매년",
                 "group": "D",
                 "isForecast": true,
@@ -6984,12 +7051,6 @@
                 "isExpected": true
             },
             {
-                "ticker": "METW",
-                "frequency": "매주",
-                "group": "월",
-                "isExpected": true
-            },
-            {
                 "ticker": "MDYG",
                 "frequency": "분기",
                 "group": "MJS",
@@ -7001,6 +7062,12 @@
                 "frequency": "분기",
                 "group": "MJD",
                 "isForecast": true,
+                "isExpected": true
+            },
+            {
+                "ticker": "METW",
+                "frequency": "매주",
+                "group": "월",
                 "isExpected": true
             },
             {
@@ -7422,13 +7489,6 @@
                 "isExpected": true
             },
             {
-                "ticker": "XLK",
-                "frequency": "분기",
-                "group": "JSD",
-                "isForecast": true,
-                "isExpected": true
-            },
-            {
                 "ticker": "XME",
                 "frequency": "분기",
                 "group": "MSD",
@@ -7437,6 +7497,13 @@
             },
             {
                 "ticker": "XMHQ",
+                "frequency": "분기",
+                "group": "JSD",
+                "isForecast": true,
+                "isExpected": true
+            },
+            {
+                "ticker": "XLK",
                 "frequency": "분기",
                 "group": "JSD",
                 "isForecast": true,
@@ -7515,13 +7582,6 @@
         ],
         "2026-12-22": [
             {
-                "ticker": "AAPU",
-                "frequency": "분기",
-                "group": "MSD",
-                "isForecast": true,
-                "isExpected": true
-            },
-            {
                 "ticker": "AAPD",
                 "frequency": "분기",
                 "group": "MSD",
@@ -7558,13 +7618,6 @@
             },
             {
                 "ticker": "AMZD",
-                "frequency": "분기",
-                "group": "MSD",
-                "isForecast": true,
-                "isExpected": true
-            },
-            {
-                "ticker": "AMZU",
                 "frequency": "분기",
                 "group": "MSD",
                 "isForecast": true,
@@ -7982,13 +8035,6 @@
                 "isExpected": true
             },
             {
-                "ticker": "ELIL",
-                "frequency": "분기",
-                "group": "JSD",
-                "isForecast": true,
-                "isExpected": true
-            },
-            {
                 "ticker": "ERY",
                 "frequency": "분기",
                 "group": "MSD",
@@ -7999,13 +8045,6 @@
                 "ticker": "ESPO",
                 "frequency": "매년",
                 "group": "D",
-                "isForecast": true,
-                "isExpected": true
-            },
-            {
-                "ticker": "ERX",
-                "frequency": "분기",
-                "group": "MJD",
                 "isForecast": true,
                 "isExpected": true
             },
@@ -8090,13 +8129,6 @@
                 "ticker": "GWX",
                 "frequency": "매년",
                 "group": "JD",
-                "isForecast": true,
-                "isExpected": true
-            },
-            {
-                "ticker": "HCMT",
-                "frequency": "분기",
-                "group": "MSD",
                 "isForecast": true,
                 "isExpected": true
             },
@@ -8267,13 +8299,6 @@
                 "isExpected": true
             },
             {
-                "ticker": "MOTI",
-                "frequency": "매년",
-                "group": "D",
-                "isForecast": true,
-                "isExpected": true
-            },
-            {
                 "ticker": "MSFD",
                 "frequency": "분기",
                 "group": "MSD",
@@ -8281,16 +8306,16 @@
                 "isExpected": true
             },
             {
-                "ticker": "MOO",
+                "ticker": "MOTI",
                 "frequency": "매년",
                 "group": "D",
                 "isForecast": true,
                 "isExpected": true
             },
             {
-                "ticker": "MSFU",
-                "frequency": "분기",
-                "group": "MSD",
+                "ticker": "MOO",
+                "frequency": "매년",
+                "group": "D",
                 "isForecast": true,
                 "isExpected": true
             },
@@ -8314,13 +8339,6 @@
                 "isExpected": true
             },
             {
-                "ticker": "MUU",
-                "frequency": "분기",
-                "group": "MJD",
-                "isForecast": true,
-                "isExpected": true
-            },
-            {
                 "ticker": "NAIL",
                 "frequency": "분기",
                 "group": "MSD",
@@ -8329,13 +8347,6 @@
             },
             {
                 "ticker": "NFXL",
-                "frequency": "분기",
-                "group": "MJD",
-                "isForecast": true,
-                "isExpected": true
-            },
-            {
-                "ticker": "NFXS",
                 "frequency": "분기",
                 "group": "MJD",
                 "isForecast": true,
@@ -8382,13 +8393,6 @@
                 "isExpected": true
             },
             {
-                "ticker": "OIH",
-                "frequency": "매주",
-                "group": "목",
-                "isForecast": true,
-                "isExpected": true
-            },
-            {
                 "ticker": "PALD",
                 "frequency": "분기",
                 "group": "JSD",
@@ -8396,9 +8400,9 @@
                 "isExpected": true
             },
             {
-                "ticker": "PALU",
-                "frequency": "분기",
-                "group": "JSD",
+                "ticker": "OIH",
+                "frequency": "매주",
+                "group": "목",
                 "isForecast": true,
                 "isExpected": true
             },
@@ -8610,13 +8614,6 @@
                 "isExpected": true
             },
             {
-                "ticker": "SPXL",
-                "frequency": "분기",
-                "group": "JSD",
-                "isForecast": true,
-                "isExpected": true
-            },
-            {
                 "ticker": "TBXU",
                 "frequency": "분기",
                 "group": "MJD",
@@ -8640,13 +8637,6 @@
                 "ticker": "TECS",
                 "frequency": "분기",
                 "group": "MJS",
-                "isForecast": true,
-                "isExpected": true
-            },
-            {
-                "ticker": "TECL",
-                "frequency": "분기",
-                "group": "MJD",
                 "isForecast": true,
                 "isExpected": true
             },
@@ -8685,13 +8675,6 @@
                 "isExpected": true
             },
             {
-                "ticker": "TPOR",
-                "frequency": "분기",
-                "group": "MJD",
-                "isForecast": true,
-                "isExpected": true
-            },
-            {
                 "ticker": "TSII",
                 "frequency": "매주",
                 "group": "화",
@@ -8708,13 +8691,6 @@
                 "ticker": "TSLS",
                 "frequency": "분기",
                 "group": "MSD",
-                "isForecast": true,
-                "isExpected": true
-            },
-            {
-                "ticker": "TSMX",
-                "frequency": "분기",
-                "group": "MJD",
                 "isForecast": true,
                 "isExpected": true
             },
@@ -8857,13 +8833,6 @@
                 "isExpected": true
             },
             {
-                "ticker": "XOMX",
-                "frequency": "분기",
-                "group": "JSD",
-                "isForecast": true,
-                "isExpected": true
-            },
-            {
                 "ticker": "YANG",
                 "frequency": "분기",
                 "group": "MSD",
@@ -8985,14 +8954,14 @@
                 "isExpected": true
             },
             {
-                "ticker": "BSCQ",
+                "ticker": "BSCR",
                 "frequency": "매월",
                 "group": "AND",
                 "isForecast": true,
                 "isExpected": true
             },
             {
-                "ticker": "BSCR",
+                "ticker": "BSCQ",
                 "frequency": "매월",
                 "group": "AND",
                 "isForecast": true,
@@ -9006,14 +8975,14 @@
                 "isExpected": true
             },
             {
-                "ticker": "BSCV",
+                "ticker": "BSCW",
                 "frequency": "매월",
                 "group": "OND",
                 "isForecast": true,
                 "isExpected": true
             },
             {
-                "ticker": "BSCW",
+                "ticker": "BSCV",
                 "frequency": "매월",
                 "group": "OND",
                 "isForecast": true,
@@ -9182,16 +9151,16 @@
                 "isExpected": true
             },
             {
+                "ticker": "GLDY",
+                "frequency": "매주",
+                "group": "목",
+                "isExpected": true
+            },
+            {
                 "ticker": "GEM",
                 "frequency": "분기",
                 "group": "JSD",
                 "isForecast": true,
-                "isExpected": true
-            },
-            {
-                "ticker": "GLDY",
-                "frequency": "매주",
-                "group": "목",
                 "isExpected": true
             },
             {
@@ -9474,16 +9443,16 @@
                 "isExpected": true
             },
             {
+                "ticker": "QQQY",
+                "frequency": "매주",
+                "group": "목",
+                "isExpected": true
+            },
+            {
                 "ticker": "QQUP",
                 "frequency": "분기",
                 "group": "MSD",
                 "isForecast": true,
-                "isExpected": true
-            },
-            {
-                "ticker": "QQQY",
-                "frequency": "매주",
-                "group": "목",
                 "isExpected": true
             },
             {
@@ -9588,13 +9557,6 @@
                 "isExpected": true
             },
             {
-                "ticker": "SCHY",
-                "frequency": "분기",
-                "group": "MJD",
-                "isForecast": true,
-                "isExpected": true
-            },
-            {
                 "ticker": "SDTY",
                 "frequency": "매주",
                 "group": "수",
@@ -9615,16 +9577,16 @@
                 "isExpected": true
             },
             {
-                "ticker": "SLTY",
-                "frequency": "매주",
-                "group": "수",
-                "isExpected": true
-            },
-            {
                 "ticker": "SH",
                 "frequency": "분기",
                 "group": "MSD",
                 "isForecast": true,
+                "isExpected": true
+            },
+            {
+                "ticker": "SLTY",
+                "frequency": "매주",
+                "group": "수",
                 "isExpected": true
             },
             {
@@ -9978,16 +9940,16 @@
                 "isExpected": true
             },
             {
-                "ticker": "VRP",
-                "frequency": "매월",
-                "group": "JJA",
+                "ticker": "VOOG",
+                "frequency": "분기",
+                "group": "MJD",
                 "isForecast": true,
                 "isExpected": true
             },
             {
-                "ticker": "VOOG",
-                "frequency": "분기",
-                "group": "MJD",
+                "ticker": "VRP",
+                "frequency": "매월",
+                "group": "JJA",
                 "isForecast": true,
                 "isExpected": true
             },
@@ -10109,15 +10071,15 @@
                 "isExpected": true
             },
             {
-                "ticker": "YMAX",
-                "frequency": "매주",
-                "group": "수",
-                "isExpected": true
-            },
-            {
                 "ticker": "YQQQ",
                 "frequency": "매주",
                 "group": "목",
+                "isExpected": true
+            },
+            {
+                "ticker": "YMAX",
+                "frequency": "매주",
+                "group": "수",
                 "isExpected": true
             },
             {
@@ -10158,14 +10120,14 @@
                 "isExpected": true
             },
             {
-                "ticker": "ARKQ",
+                "ticker": "ARKW",
                 "frequency": "매년",
                 "group": "D",
                 "isForecast": true,
                 "isExpected": true
             },
             {
-                "ticker": "ARKW",
+                "ticker": "ARKQ",
                 "frequency": "매년",
                 "group": "D",
                 "isForecast": true,
@@ -10291,13 +10253,6 @@
                 "isExpected": true
             },
             {
-                "ticker": "DHS",
-                "frequency": "매월",
-                "group": "MJD",
-                "isForecast": true,
-                "isExpected": true
-            },
-            {
                 "ticker": "DIVO",
                 "frequency": "매월",
                 "group": "MJS",
@@ -10305,8 +10260,8 @@
                 "isExpected": true
             },
             {
-                "ticker": "DRUP",
-                "frequency": "분기",
+                "ticker": "DHS",
+                "frequency": "매월",
                 "group": "MJD",
                 "isForecast": true,
                 "isExpected": true
@@ -10314,6 +10269,13 @@
             {
                 "ticker": "DLN",
                 "frequency": "매월",
+                "group": "MJD",
+                "isForecast": true,
+                "isExpected": true
+            },
+            {
+                "ticker": "DRUP",
+                "frequency": "분기",
                 "group": "MJD",
                 "isForecast": true,
                 "isExpected": true
@@ -10501,16 +10463,16 @@
                 "isExpected": true
             },
             {
-                "ticker": "FTA",
+                "ticker": "FTLS",
                 "frequency": "분기",
-                "group": "MJD",
+                "group": "MSD",
                 "isForecast": true,
                 "isExpected": true
             },
             {
-                "ticker": "FTLS",
+                "ticker": "FTA",
                 "frequency": "분기",
-                "group": "MSD",
+                "group": "MJD",
                 "isForecast": true,
                 "isExpected": true
             },
@@ -12020,16 +11982,16 @@
                 "isExpected": true
             },
             {
-                "ticker": "CGCP",
-                "frequency": "매월",
-                "group": "MAM",
+                "ticker": "CGCV",
+                "frequency": "분기",
+                "group": "MSD",
                 "isForecast": true,
                 "isExpected": true
             },
             {
-                "ticker": "CGCV",
-                "frequency": "분기",
-                "group": "MSD",
+                "ticker": "CGCP",
+                "frequency": "매월",
+                "group": "MAM",
                 "isForecast": true,
                 "isExpected": true
             },
@@ -12069,16 +12031,16 @@
                 "isExpected": true
             },
             {
-                "ticker": "CGSD",
+                "ticker": "CGSM",
                 "frequency": "매월",
-                "group": "JND",
+                "group": "OND",
                 "isForecast": true,
                 "isExpected": true
             },
             {
-                "ticker": "CGSM",
+                "ticker": "CGSD",
                 "frequency": "매월",
-                "group": "OND",
+                "group": "JND",
                 "isForecast": true,
                 "isExpected": true
             },
@@ -12962,16 +12924,16 @@
                 "isExpected": true
             },
             {
+                "ticker": "GDXY",
+                "frequency": "매주",
+                "group": "목",
+                "isExpected": true
+            },
+            {
                 "ticker": "GBIL",
                 "frequency": "매월",
                 "group": "MND",
                 "isForecast": true,
-                "isExpected": true
-            },
-            {
-                "ticker": "GDXY",
-                "frequency": "매주",
-                "group": "목",
                 "isExpected": true
             },
             {
@@ -13166,16 +13128,16 @@
                 "isExpected": true
             },
             {
-                "ticker": "IBDY",
+                "ticker": "HYG",
                 "frequency": "매월",
-                "group": "ASD",
+                "group": "MJD",
                 "isForecast": true,
                 "isExpected": true
             },
             {
-                "ticker": "HYG",
+                "ticker": "IBDY",
                 "frequency": "매월",
-                "group": "MJD",
+                "group": "ASD",
                 "isForecast": true,
                 "isExpected": true
             },
@@ -13410,16 +13372,16 @@
                 "isExpected": true
             },
             {
-                "ticker": "JMTG",
+                "ticker": "JMST",
                 "frequency": "매월",
-                "group": "ASD",
+                "group": "FND",
                 "isForecast": true,
                 "isExpected": true
             },
             {
-                "ticker": "JMST",
+                "ticker": "JMTG",
                 "frequency": "매월",
-                "group": "FND",
+                "group": "ASD",
                 "isForecast": true,
                 "isExpected": true
             },
@@ -13465,16 +13427,16 @@
                 "isExpected": true
             },
             {
-                "ticker": "JNK",
+                "ticker": "JPIB",
                 "frequency": "매월",
-                "group": "FMD",
+                "group": "OND",
                 "isForecast": true,
                 "isExpected": true
             },
             {
-                "ticker": "JPIB",
+                "ticker": "JNK",
                 "frequency": "매월",
-                "group": "OND",
+                "group": "FMD",
                 "isForecast": true,
                 "isExpected": true
             },
@@ -13548,16 +13510,16 @@
                 "isExpected": true
             },
             {
-                "ticker": "MRNY",
-                "frequency": "매주",
-                "group": "목",
-                "isExpected": true
-            },
-            {
                 "ticker": "MORT",
                 "frequency": "분기",
                 "group": "JOD",
                 "isForecast": true,
+                "isExpected": true
+            },
+            {
+                "ticker": "MRNY",
+                "frequency": "매주",
+                "group": "목",
                 "isExpected": true
             },
             {
@@ -13728,16 +13690,16 @@
                 "isExpected": true
             },
             {
+                "ticker": "QQQY",
+                "frequency": "매주",
+                "group": "목",
+                "isExpected": true
+            },
+            {
                 "ticker": "QLTA",
                 "frequency": "매월",
                 "group": "AMD",
                 "isForecast": true,
-                "isExpected": true
-            },
-            {
-                "ticker": "QQQY",
-                "frequency": "매주",
-                "group": "목",
                 "isExpected": true
             },
             {
@@ -13808,16 +13770,16 @@
                 "isExpected": true
             },
             {
-                "ticker": "SCUS",
+                "ticker": "SCMB",
                 "frequency": "매월",
-                "group": "OND",
+                "group": "FND",
                 "isForecast": true,
                 "isExpected": true
             },
             {
-                "ticker": "SCMB",
+                "ticker": "SCUS",
                 "frequency": "매월",
-                "group": "FND",
+                "group": "OND",
                 "isForecast": true,
                 "isExpected": true
             },
@@ -14016,16 +13978,16 @@
                 "isExpected": true
             },
             {
-                "ticker": "SPTS",
+                "ticker": "SPMB",
                 "frequency": "매월",
-                "group": "FMD",
+                "group": "MAD",
                 "isForecast": true,
                 "isExpected": true
             },
             {
-                "ticker": "SPMB",
+                "ticker": "SPTS",
                 "frequency": "매월",
-                "group": "MAD",
+                "group": "FMD",
                 "isForecast": true,
                 "isExpected": true
             },
@@ -14079,16 +14041,16 @@
                 "isExpected": true
             },
             {
-                "ticker": "SUSB",
+                "ticker": "TAFI",
                 "frequency": "매월",
-                "group": "SOD",
+                "group": "FND",
                 "isForecast": true,
                 "isExpected": true
             },
             {
-                "ticker": "TAFI",
+                "ticker": "SUSB",
                 "frequency": "매월",
-                "group": "FND",
+                "group": "SOD",
                 "isForecast": true,
                 "isExpected": true
             },
@@ -14163,16 +14125,16 @@
                 "isExpected": true
             },
             {
-                "ticker": "TLT",
+                "ticker": "TOTL",
                 "frequency": "매월",
-                "group": "SOD",
+                "group": "MJD",
                 "isForecast": true,
                 "isExpected": true
             },
             {
-                "ticker": "TOTL",
+                "ticker": "TLT",
                 "frequency": "매월",
-                "group": "MJD",
+                "group": "SOD",
                 "isForecast": true,
                 "isExpected": true
             },
@@ -14369,16 +14331,16 @@
                 "isExpected": true
             },
             {
+                "ticker": "WDTE",
+                "frequency": "매주",
+                "group": "목",
+                "isExpected": true
+            },
+            {
                 "ticker": "VWOB",
                 "frequency": "매월",
                 "group": "JAD",
                 "isForecast": true,
-                "isExpected": true
-            },
-            {
-                "ticker": "WDTE",
-                "frequency": "매주",
-                "group": "목",
                 "isExpected": true
             },
             {
