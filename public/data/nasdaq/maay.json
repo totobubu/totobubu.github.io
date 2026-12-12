@@ -9,16 +9,16 @@
         "underlying": null,
         "market": "NASDAQ",
         "currency": "USD",
-        "Update": "2026-12-11 18:46:25 KST",
-        "regularMarketPrice": 3.215,
+        "Update": "2026-12-12 19:15:28 KST",
+        "regularMarketPrice": 3.105,
         "englishName": "GraniteShares YieldBOOST MARA ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 46155,
-        "AvgVolume": 50666,
+        "Volume": 112377,
+        "AvgVolume": 50953,
         "sharesOutstanding": null,
-        "52Week": "3.21 - 18.68",
+        "52Week": "3.1 - 18.43",
         "Yield": null,
         "dividendRate": null,
         "payoutRatio": null,
@@ -26,7 +26,20 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 3.215,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 46155,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 50666,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -2392,7 +2405,8 @@
         },
         {
             "date": "2026-12-11",
-            "expected": true
+            "expected": true,
+            "amount": 0.057
         },
         {
             "date": "2026-12-18",

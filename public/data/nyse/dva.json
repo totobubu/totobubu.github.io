@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-11 18:46:25 KST",
-        "regularMarketPrice": 160.49,
+        "Update": "2026-12-12 19:15:28 KST",
+        "regularMarketPrice": 160.51,
         "englishName": "DaVita Inc.",
         "earningsDate": "2026-10-29",
         "enterpriseValue": 24637849600,
-        "marketCap": 10094821376,
-        "Volume": 509005,
-        "AvgVolume": 752142,
+        "marketCap": 10096078848,
+        "Volume": 527306,
+        "AvgVolume": 748036,
         "sharesOutstanding": 62900000,
         "52Week": "101.0 - 247.49",
         "Yield": null,
@@ -42,7 +42,24 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 160.49,
+                "change": "up"
+            },
+            "marketCap": {
+                "value": 10094821376,
+                "change": "up"
+            },
+            "Volume": {
+                "value": 509005,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 752142,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -70421,7 +70438,8 @@
             "high": 161.25,
             "low": 158.899994,
             "close": 160.490005,
-            "volume": 509100
+            "volume": 509100,
+            "marketCap": 10096078848
         }
     ]
 }

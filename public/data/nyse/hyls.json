@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-11 18:46:25 KST",
-        "regularMarketPrice": 39.28,
+        "Update": "2026-12-12 19:15:28 KST",
+        "regularMarketPrice": 39.17,
         "englishName": "First Trust Tactical High Yield ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 399443,
-        "AvgVolume": 245847,
+        "Volume": 178189,
+        "AvgVolume": 250507,
         "sharesOutstanding": null,
         "52Week": "39.01 - 42.4",
         "Yield": null,
@@ -26,7 +26,20 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 39.28,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 399443,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 245847,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -28108,27 +28121,31 @@
             "volume": 399400
         },
         {
-            "date": "2026-12-18",
+            "date": "2026-12-11",
+            "amount": 0.22
+        },
+        {
+            "date": "2027-01-11",
             "forecasted": true
         },
         {
-            "date": "2027-01-19",
+            "date": "2027-02-11",
             "forecasted": true
         },
         {
-            "date": "2027-02-19",
+            "date": "2027-03-11",
             "forecasted": true
         },
         {
-            "date": "2027-03-19",
+            "date": "2027-04-09",
             "forecasted": true
         },
         {
-            "date": "2027-04-20",
+            "date": "2027-05-11",
             "forecasted": true
         },
         {
-            "date": "2027-05-20",
+            "date": "2027-06-11",
             "forecasted": true
         }
     ]

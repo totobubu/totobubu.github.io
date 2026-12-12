@@ -9,16 +9,16 @@
         "underlying": "JPM",
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-11 18:46:25 KST",
-        "regularMarketPrice": 11.8913,
+        "Update": "2026-12-12 19:15:28 KST",
+        "regularMarketPrice": 11.81,
         "englishName": "YieldMax JP Option Income Strategy ETF",
         "earningsDate": null,
         "enterpriseValue": null,
-        "marketCap": 206908624,
-        "Volume": 46159,
-        "AvgVolume": 22009,
+        "marketCap": 205494000,
+        "Volume": 11361,
+        "AvgVolume": 22523,
         "sharesOutstanding": 17400000,
-        "52Week": "11.8913 - 16.49",
+        "52Week": "11.81 - 16.49",
         "Yield": null,
         "dividendRate": null,
         "payoutRatio": null,
@@ -40,7 +40,24 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 11.8913,
+                "change": "down"
+            },
+            "marketCap": {
+                "value": 206908624,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 46159,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 22009,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -6860,7 +6877,8 @@
             "high": 12.32,
             "low": 11.89,
             "close": 11.891,
-            "volume": 46200
+            "volume": 46200,
+            "yield": 0.3022835944
         },
         {
             "date": "2026-12-17",

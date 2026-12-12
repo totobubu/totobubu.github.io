@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-11 18:46:25 KST",
-        "regularMarketPrice": 140.43,
+        "Update": "2026-12-12 19:15:28 KST",
+        "regularMarketPrice": 141.52,
         "englishName": "Mohawk Industries, Inc.",
         "earningsDate": "2026-10-29",
         "enterpriseValue": 9560782848,
-        "marketCap": 8163681792,
-        "Volume": 893827,
-        "AvgVolume": 1169171,
+        "marketCap": 8227047936,
+        "Volume": 1723213,
+        "AvgVolume": 1167044,
         "sharesOutstanding": 58133466,
         "52Week": "92.99 - 158.81",
         "Yield": null,
@@ -37,7 +37,24 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 140.43,
+                "change": "up"
+            },
+            "marketCap": {
+                "value": 8163681792,
+                "change": "up"
+            },
+            "Volume": {
+                "value": 893827,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 1169171,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -78470,7 +78487,8 @@
             "high": 145.399994,
             "low": 140.220001,
             "close": 140.429993,
-            "volume": 893800
+            "volume": 893800,
+            "marketCap": 8227047936
         }
     ]
 }

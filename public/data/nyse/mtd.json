@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-11 18:46:25 KST",
-        "regularMarketPrice": 1665.34,
+        "Update": "2026-12-12 19:15:28 KST",
+        "regularMarketPrice": 1669.49,
         "englishName": "Mettler-Toledo International Inc.",
         "earningsDate": "2026-11-05",
         "enterpriseValue": 35095732224,
-        "marketCap": 33124284416,
-        "Volume": 102008,
-        "AvgVolume": 190079,
+        "marketCap": 33206831104,
+        "Volume": 113604,
+        "AvgVolume": 190230,
         "sharesOutstanding": 19890405,
         "52Week": "1023.05 - 1806.58",
         "Yield": null,
@@ -26,7 +26,24 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 1665.34,
+                "change": "up"
+            },
+            "marketCap": {
+                "value": 33124284416,
+                "change": "up"
+            },
+            "Volume": {
+                "value": 102008,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 190079,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -65645,7 +65662,8 @@
             "high": 1707.910034,
             "low": 1662.430054,
             "close": 1665.339966,
-            "volume": 106200
+            "volume": 106200,
+            "marketCap": 33206831104
         }
     ]
 }

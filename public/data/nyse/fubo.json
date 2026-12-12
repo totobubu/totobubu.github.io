@@ -9,16 +9,16 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-11 18:46:25 KST",
-        "regularMarketPrice": 4.95,
+        "Update": "2026-12-12 19:15:28 KST",
+        "regularMarketPrice": 4.87,
         "englishName": "FuboTV Inc.",
         "earningsDate": "2026-11-17",
         "enterpriseValue": 2021992960,
-        "marketCap": 149759904,
-        "Volume": 2215819,
-        "AvgVolume": 1455690,
+        "marketCap": 147339536,
+        "Volume": 2262454,
+        "AvgVolume": 1475414,
         "sharesOutstanding": 30254526,
-        "52Week": "4.905 - 33.6",
+        "52Week": "4.86 - 33.6",
         "Yield": null,
         "dividendRate": null,
         "payoutRatio": 0,
@@ -32,7 +32,24 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 4.95,
+                "change": "down"
+            },
+            "marketCap": {
+                "value": 149759904,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 2215819,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 1455690,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -15675,7 +15692,8 @@
             "high": 5.31,
             "low": 4.905,
             "close": 4.95,
-            "volume": 2216800
+            "volume": 2216800,
+            "marketCap": 147339536
         }
     ]
 }

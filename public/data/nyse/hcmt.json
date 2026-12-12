@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-11 18:46:25 KST",
-        "regularMarketPrice": 30.19,
+        "Update": "2026-12-12 19:15:28 KST",
+        "regularMarketPrice": 30.3701,
         "englishName": "Direxion HCM Tactical Enhanced U.S. Equity Strategy ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 51464,
-        "AvgVolume": 34573,
+        "Volume": 21868,
+        "AvgVolume": 34990,
         "sharesOutstanding": null,
         "52Week": "30.18 - 44.846",
         "Yield": null,
@@ -26,7 +26,20 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 30.19,
+                "change": "up"
+            },
+            "Volume": {
+                "value": 51464,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 34573,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -7032,7 +7045,8 @@
             "high": 31.280001,
             "low": 30.18,
             "close": 30.190001,
-            "volume": 51500
+            "volume": 51500,
+            "yield": 0.1834718611
         },
         {
             "date": "2027-03-10",

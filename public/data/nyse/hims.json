@@ -9,16 +9,16 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-11 18:46:25 KST",
-        "regularMarketPrice": 13.32,
+        "Update": "2026-12-12 19:15:28 KST",
+        "regularMarketPrice": 12.91,
         "englishName": "Hims & Hers Health, Inc.",
         "earningsDate": "2026-11-09",
         "enterpriseValue": 3970908416,
-        "marketCap": 3122373376,
-        "Volume": 11524962,
-        "AvgVolume": 11953439,
+        "marketCap": 3026264320,
+        "Volume": 9641724,
+        "AvgVolume": 12026136,
         "sharesOutstanding": 226034799,
-        "52Week": "13.1605 - 39.05",
+        "52Week": "12.89 - 39.05",
         "Yield": null,
         "dividendRate": null,
         "payoutRatio": 0,
@@ -26,7 +26,24 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 13.32,
+                "change": "down"
+            },
+            "marketCap": {
+                "value": 3122373376,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 11524962,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 11953439,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -16264,7 +16281,8 @@
             "high": 14.18,
             "low": 13.161,
             "close": 13.32,
-            "volume": 11614300
+            "volume": 11614300,
+            "marketCap": 3026264320
         }
     ]
 }

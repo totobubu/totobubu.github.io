@@ -9,16 +9,16 @@
         "underlying": "CRCL",
         "market": "BATS",
         "currency": "USD",
-        "Update": "2026-12-11 18:46:25 KST",
-        "regularMarketPrice": 11.1257,
+        "Update": "2026-12-12 19:15:28 KST",
+        "regularMarketPrice": 10.89,
         "englishName": "GraniteShares YieldBOOST CRCL ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 3711,
-        "AvgVolume": 10406,
+        "Volume": 1714,
+        "AvgVolume": 10414,
         "sharesOutstanding": null,
-        "52Week": "11.11 - 25.93",
+        "52Week": "10.89 - 25.93",
         "Yield": null,
         "dividendRate": null,
         "payoutRatio": null,
@@ -26,7 +26,20 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 11.1257,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 3711,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 10406,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -1350,6 +1363,10 @@
             "low": 11.13,
             "close": 11.13,
             "volume": 3700
+        },
+        {
+            "date": "2026-12-11",
+            "amount": 0.146
         },
         {
             "date": "2026-12-18",

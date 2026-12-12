@@ -9,14 +9,14 @@
         "underlying": "MU",
         "market": "NASDAQ",
         "currency": "USD",
-        "Update": "2026-12-11 18:46:25 KST",
-        "regularMarketPrice": 15.9422,
+        "Update": "2026-12-12 19:15:28 KST",
+        "regularMarketPrice": 16.9526,
         "englishName": "YieldMax MU Option Income Strategy ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 15727,
-        "AvgVolume": 28049,
+        "Volume": 20071,
+        "AvgVolume": 27811,
         "sharesOutstanding": null,
         "52Week": "13.15 - 26.3",
         "Yield": null,
@@ -26,7 +26,20 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 15.9422,
+                "change": "up"
+            },
+            "Volume": {
+                "value": 15727,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 28049,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -469,7 +482,8 @@
             "high": 17.32,
             "low": 15.94,
             "close": 15.94,
-            "volume": 15700
+            "volume": 15700,
+            "yield": 0.0882173436
         },
         {
             "date": "2026-12-17",

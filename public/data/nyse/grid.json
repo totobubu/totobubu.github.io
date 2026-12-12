@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-11 18:46:25 KST",
-        "regularMarketPrice": 152.24,
+        "Update": "2026-12-12 19:15:28 KST",
+        "regularMarketPrice": 152.29,
         "englishName": "First Trust NASDAQ Clean Edge Smart Grid Infrastructure Index Fund",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 608467,
-        "AvgVolume": 643852,
+        "Volume": 574345,
+        "AvgVolume": 648879,
         "sharesOutstanding": null,
         "52Week": "144.67 - 199.99",
         "Yield": null,
@@ -26,7 +26,20 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 152.24,
+                "change": "up"
+            },
+            "Volume": {
+                "value": 608467,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 643852,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -34486,11 +34499,15 @@
             "volume": 608500
         },
         {
-            "date": "2026-12-24",
+            "date": "2026-12-11",
+            "amount": 0.294
+        },
+        {
+            "date": "2027-03-11",
             "forecasted": true
         },
         {
-            "date": "2027-03-24",
+            "date": "2027-06-11",
             "forecasted": true
         }
     ]

@@ -9,17 +9,17 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-11 18:46:25 KST",
-        "regularMarketPrice": 252.93,
+        "Update": "2026-12-12 19:15:28 KST",
+        "regularMarketPrice": 251.41,
         "englishName": "Nucor Corporation",
         "earningsDate": "2026-10-26",
         "enterpriseValue": 61628129280,
-        "marketCap": 56895127552,
-        "Volume": 1046404,
-        "AvgVolume": 1394533,
+        "marketCap": 56553218048,
+        "Volume": 1432764,
+        "AvgVolume": 1397771,
         "sharesOutstanding": 224944177,
         "52Week": "155.0 - 287.7",
-        "Yield": 0.008856,
+        "Yield": 0.00891,
         "dividendRate": 2.24,
         "payoutRatio": 0.1427,
         "isin": "US6703461052",
@@ -57,7 +57,28 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 252.93,
+                "change": "down"
+            },
+            "marketCap": {
+                "value": 56895127552,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 1046404,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 1394533,
+                "change": "up"
+            },
+            "Yield": {
+                "value": 0.008856,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -8096,7 +8117,7 @@
             "close": 1.6770830154418945,
             "volume": 528000,
             "amount": 0.0001,
-            "yield": 0.00006,
+            "yield": 6e-5,
             "marketCap": 384949999,
             "amountOriginal": 1.919808,
             "amountSplitAdjustments": [

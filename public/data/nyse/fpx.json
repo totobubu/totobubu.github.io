@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-11 18:46:25 KST",
-        "regularMarketPrice": 159.25,
+        "Update": "2026-12-12 19:15:28 KST",
+        "regularMarketPrice": 158.38,
         "englishName": "First Trust US Equity Opportunities ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 72899,
-        "AvgVolume": 28326,
+        "Volume": 17980,
+        "AvgVolume": 29233,
         "sharesOutstanding": null,
         "52Week": "149.55 - 206.18",
         "Yield": null,
@@ -26,7 +26,20 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 159.25,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 72899,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 28326,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -41516,11 +41529,15 @@
             "volume": 72900
         },
         {
-            "date": "2026-12-24",
+            "date": "2026-12-11",
+            "amount": 0.856
+        },
+        {
+            "date": "2027-03-11",
             "forecasted": true
         },
         {
-            "date": "2027-03-25",
+            "date": "2027-06-11",
             "forecasted": true
         }
     ]

@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NASDAQ",
         "currency": "USD",
-        "Update": "2026-12-11 18:46:25 KST",
-        "regularMarketPrice": 84.92,
+        "Update": "2026-12-12 19:15:28 KST",
+        "regularMarketPrice": 86.68,
         "englishName": "Henry Schein, Inc.",
         "earningsDate": "2026-11-03",
         "enterpriseValue": 14665932800,
-        "marketCap": 9386933248,
-        "Volume": 1545213,
-        "AvgVolume": 1478538,
+        "marketCap": 9581480960,
+        "Volume": 1516916,
+        "AvgVolume": 1491734,
         "sharesOutstanding": 110538542,
         "52Week": "68.7 - 92.18",
         "Yield": null,
@@ -42,7 +42,24 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 84.92,
+                "change": "up"
+            },
+            "marketCap": {
+                "value": 9386933248,
+                "change": "up"
+            },
+            "Volume": {
+                "value": 1545213,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 1478538,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -70324,7 +70341,8 @@
             "high": 85.639999,
             "low": 84.470001,
             "close": 84.919998,
-            "volume": 1545200
+            "volume": 1545200,
+            "marketCap": 9581480960
         }
     ]
 }

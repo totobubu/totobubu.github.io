@@ -9,16 +9,16 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-11 18:46:25 KST",
-        "regularMarketPrice": 18.47,
+        "Update": "2026-12-12 19:15:28 KST",
+        "regularMarketPrice": 18.43,
         "englishName": "First Trust Limited Duration Investment Grade Corporate ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 663190,
-        "AvgVolume": 449047,
+        "Volume": 239891,
+        "AvgVolume": 457176,
         "sharesOutstanding": null,
-        "52Week": "18.34 - 19.248",
+        "52Week": "18.34 - 19.24",
         "Yield": null,
         "dividendRate": null,
         "payoutRatio": null,
@@ -26,7 +26,20 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 18.47,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 663190,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 449047,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -10310,27 +10323,31 @@
             "volume": 663200
         },
         {
-            "date": "2026-12-18",
+            "date": "2026-12-11",
+            "amount": 0.073
+        },
+        {
+            "date": "2027-01-11",
             "forecasted": true
         },
         {
-            "date": "2027-01-19",
+            "date": "2027-02-11",
             "forecasted": true
         },
         {
-            "date": "2027-02-19",
+            "date": "2027-03-11",
             "forecasted": true
         },
         {
-            "date": "2027-03-19",
+            "date": "2027-04-09",
             "forecasted": true
         },
         {
-            "date": "2027-04-20",
+            "date": "2027-05-11",
             "forecasted": true
         },
         {
-            "date": "2027-05-20",
+            "date": "2027-06-11",
             "forecasted": true
         }
     ]

@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NASDAQ",
         "currency": "USD",
-        "Update": "2026-12-11 18:46:25 KST",
-        "regularMarketPrice": 707.59,
+        "Update": "2026-12-12 19:15:28 KST",
+        "regularMarketPrice": 710.58,
         "englishName": "IDEXX Laboratories, Inc.",
         "earningsDate": "2026-11-02",
         "enterpriseValue": 56523800576,
-        "marketCap": 55748374528,
-        "Volume": 374345,
-        "AvgVolume": 571036,
+        "marketCap": 55983943680,
+        "Volume": 415525,
+        "AvgVolume": 570603,
         "sharesOutstanding": 78786265,
         "52Week": "500.61 - 734.13",
         "Yield": null,
@@ -47,7 +47,24 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 707.59,
+                "change": "up"
+            },
+            "marketCap": {
+                "value": 55748374528,
+                "change": "up"
+            },
+            "Volume": {
+                "value": 374345,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 571036,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -80275,7 +80292,8 @@
             "high": 712.840027,
             "low": 701.880005,
             "close": 707.590027,
-            "volume": 374300
+            "volume": 374300,
+            "marketCap": 55983943680
         }
     ]
 }

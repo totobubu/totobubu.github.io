@@ -9,17 +9,17 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-11 18:46:25 KST",
-        "regularMarketPrice": 120.84,
+        "Update": "2026-12-12 19:15:28 KST",
+        "regularMarketPrice": 122.2,
         "englishName": "iShares S&P 500 Growth ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 2265343,
-        "AvgVolume": 1974085,
+        "Volume": 1899385,
+        "AvgVolume": 1993239,
         "sharesOutstanding": 130800000,
         "52Week": "108.13 - 146.83",
-        "Yield": 0.003616,
+        "Yield": 0.003576,
         "dividendRate": null,
         "payoutRatio": null,
         "isin": "US4642873099",
@@ -32,7 +32,24 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 120.84,
+                "change": "up"
+            },
+            "Volume": {
+                "value": 2265343,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 1974085,
+                "change": "up"
+            },
+            "Yield": {
+                "value": 0.003616,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -196,7 +213,7 @@
             "close": 22.828125,
             "volume": 20800,
             "amount": 0.0015,
-            "yield": 0.0000658888,
+            "yield": 6.58888e-5,
             "marketCap": 2985918750,
             "amountOriginal": 0.096,
             "amountSplitAdjustments": [

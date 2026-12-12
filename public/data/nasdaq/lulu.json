@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NASDAQ",
         "currency": "USD",
-        "Update": "2026-12-11 18:46:25 KST",
-        "regularMarketPrice": 94.18,
+        "Update": "2026-12-12 19:15:28 KST",
+        "regularMarketPrice": 95.68,
         "englishName": "lululemon athletica inc.",
         "earningsDate": "2026-12-08",
         "enterpriseValue": 11181323264,
-        "marketCap": 10163677184,
-        "Volume": 5743985,
-        "AvgVolume": 3998514,
+        "marketCap": 10325554176,
+        "Volume": 4813047,
+        "AvgVolume": 4000801,
         "sharesOutstanding": 102801615,
         "52Week": "90.38 - 225.98",
         "Yield": null,
@@ -32,7 +32,24 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 94.18,
+                "change": "up"
+            },
+            "marketCap": {
+                "value": 10163677184,
+                "change": "up"
+            },
+            "Volume": {
+                "value": 5743985,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 3998514,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -43728,7 +43745,8 @@
             "high": 99,
             "low": 93.190002,
             "close": 94.18,
-            "volume": 5756900
+            "volume": 5756900,
+            "marketCap": 10325554176
         }
     ]
 }

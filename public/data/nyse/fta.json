@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-11 18:46:25 KST",
-        "regularMarketPrice": 100.02,
+        "Update": "2026-12-12 19:15:28 KST",
+        "regularMarketPrice": 98.24,
         "englishName": "First Trust Large Cap Value AlphaDEX Fund",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 29551,
-        "AvgVolume": 44590,
+        "Volume": 23595,
+        "AvgVolume": 44801,
         "sharesOutstanding": null,
         "52Week": "85.58 - 106.21",
         "Yield": null,
@@ -26,7 +26,20 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 100.02,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 29551,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 44590,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -39516,11 +39529,15 @@
             "volume": 29600
         },
         {
-            "date": "2026-12-24",
+            "date": "2026-12-11",
+            "amount": 0.568
+        },
+        {
+            "date": "2027-03-11",
             "forecasted": true
         },
         {
-            "date": "2027-03-24",
+            "date": "2027-06-11",
             "forecasted": true
         }
     ]

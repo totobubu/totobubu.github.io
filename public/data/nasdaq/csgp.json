@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NASDAQ",
         "currency": "USD",
-        "Update": "2026-12-11 18:46:25 KST",
-        "regularMarketPrice": 32.17,
+        "Update": "2026-12-12 19:15:28 KST",
+        "regularMarketPrice": 32.58,
         "englishName": "CoStar Group, Inc.",
         "earningsDate": "2026-10-27",
         "enterpriseValue": 13632191488,
-        "marketCap": 12943192064,
-        "Volume": 3539341,
-        "AvgVolume": 5797157,
+        "marketCap": 13108151296,
+        "Volume": 3535646,
+        "AvgVolume": 5755765,
         "sharesOutstanding": 402337328,
         "52Week": "25.89 - 70.57",
         "Yield": null,
@@ -32,7 +32,24 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 32.17,
+                "change": "up"
+            },
+            "marketCap": {
+                "value": 12943192064,
+                "change": "up"
+            },
+            "Volume": {
+                "value": 3539341,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 5797157,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -64363,7 +64380,8 @@
             "high": 33.560001,
             "low": 32.07,
             "close": 32.169998,
-            "volume": 3587900
+            "volume": 3587900,
+            "marketCap": 13108151296
         }
     ]
 }

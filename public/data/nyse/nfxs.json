@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-11 18:46:25 KST",
-        "regularMarketPrice": 24.58,
+        "Update": "2026-12-12 19:15:28 KST",
+        "regularMarketPrice": 23.7963,
         "englishName": "Direxion Daily NFLX Bear 1X Shares",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 6710,
-        "AvgVolume": 16703,
+        "Volume": 6162,
+        "AvgVolume": 16717,
         "sharesOutstanding": null,
         "52Week": "14.46 - 26.42",
         "Yield": null,
@@ -26,7 +26,20 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 24.58,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 6710,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 16703,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -4436,7 +4449,8 @@
             "high": 24.870001,
             "low": 24.030001,
             "close": 24.58,
-            "volume": 6700
+            "volume": 6700,
+            "yield": 0.0376357042
         },
         {
             "date": "2027-03-10",

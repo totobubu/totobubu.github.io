@@ -9,17 +9,17 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-11 18:46:25 KST",
-        "regularMarketPrice": 277.92,
+        "Update": "2026-12-12 19:15:28 KST",
+        "regularMarketPrice": 275.48,
         "englishName": "Garmin Ltd.",
         "earningsDate": "2026-10-28",
         "enterpriseValue": 51438895104,
-        "marketCap": 53553881088,
-        "Volume": 622989,
-        "AvgVolume": 817949,
+        "marketCap": 53083701248,
+        "Volume": 729378,
+        "AvgVolume": 815823,
         "sharesOutstanding": 192695298,
         "52Week": "197.61 - 314.28",
-        "Yield": 0.015112,
+        "Yield": 0.015246,
         "dividendRate": 4.2,
         "payoutRatio": 0.3746,
         "isin": "CH0114405324",
@@ -32,7 +32,28 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 277.92,
+                "change": "down"
+            },
+            "marketCap": {
+                "value": 53553881088,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 622989,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 817949,
+                "change": "down"
+            },
+            "Yield": {
+                "value": 0.015112,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -58841,6 +58862,10 @@
             "low": 277.820007,
             "close": 277.920013,
             "volume": 623000
+        },
+        {
+            "date": "2026-12-11",
+            "amount": 1.05
         },
         {
             "date": "2027-03-11",

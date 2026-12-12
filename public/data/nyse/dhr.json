@@ -9,17 +9,17 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-11 18:46:25 KST",
-        "regularMarketPrice": 222.15,
+        "Update": "2026-12-12 19:15:28 KST",
+        "regularMarketPrice": 222.37,
         "englishName": "Danaher Corporation",
         "earningsDate": "2026-10-21",
         "enterpriseValue": 178401378304,
-        "marketCap": 156289368064,
-        "Volume": 3234035,
-        "AvgVolume": 3985460,
+        "marketCap": 156444147712,
+        "Volume": 3333926,
+        "AvgVolume": 3979200,
         "sharesOutstanding": 703530815,
         "52Week": "160.93 - 242.8",
-        "Yield": 0.006842,
+        "Yield": 0.006835,
         "dividendRate": 1.6,
         "payoutRatio": 0.2517,
         "isin": "US2358511028",
@@ -62,7 +62,28 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 222.15,
+                "change": "up"
+            },
+            "marketCap": {
+                "value": 156289368064,
+                "change": "up"
+            },
+            "Volume": {
+                "value": 3234035,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 3985460,
+                "change": "down"
+            },
+            "Yield": {
+                "value": 0.006842,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -32437,7 +32458,7 @@
             "close": 1.1394519805908203,
             "volume": 504673,
             "amount": 0.0001,
-            "yield": 0.000087359,
+            "yield": 8.7359e-5,
             "marketCap": 804851408,
             "amountOriginal": 0.71404,
             "amountSplitAdjustments": [

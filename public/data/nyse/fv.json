@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-11 18:46:25 KST",
-        "regularMarketPrice": 69.7713,
+        "Update": "2026-12-12 19:15:28 KST",
+        "regularMarketPrice": 68.295,
         "englishName": "First Trust Dorsey Wright Focus 5 ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 82810,
-        "AvgVolume": 83025,
+        "Volume": 134192,
+        "AvgVolume": 83566,
         "sharesOutstanding": null,
         "52Week": "58.331 - 76.2",
         "Yield": null,
@@ -26,7 +26,20 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 69.7713,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 82810,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 83025,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -25804,11 +25817,15 @@
             "volume": 82800
         },
         {
-            "date": "2026-12-24",
+            "date": "2026-12-11",
+            "amount": 0.075
+        },
+        {
+            "date": "2027-03-11",
             "forecasted": true
         },
         {
-            "date": "2027-03-25",
+            "date": "2027-06-11",
             "forecasted": true
         }
     ]

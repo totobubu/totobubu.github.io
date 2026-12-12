@@ -9,16 +9,16 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-11 18:46:25 KST",
-        "regularMarketPrice": 79.95,
+        "Update": "2026-12-12 19:15:28 KST",
+        "regularMarketPrice": 75.55,
         "englishName": "ServiceNow, Inc.",
         "earningsDate": "2026-10-28",
         "enterpriseValue": 86789464064,
-        "marketCap": 82981462016,
-        "Volume": 20610531,
-        "AvgVolume": 15700669,
+        "marketCap": 78414635008,
+        "Volume": 39373959,
+        "AvgVolume": 15859157,
         "sharesOutstanding": 1037917000,
-        "52Week": "79.79 - 175.0",
+        "52Week": "75.48 - 174.926",
         "Yield": null,
         "dividendRate": null,
         "payoutRatio": 0,
@@ -32,7 +32,24 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 79.95,
+                "change": "down"
+            },
+            "marketCap": {
+                "value": 82981462016,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 20610531,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 15700669,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -32537,7 +32554,8 @@
             "high": 84.519997,
             "low": 79.790001,
             "close": 79.949997,
-            "volume": 20651900
+            "volume": 20651900,
+            "marketCap": 78414635008
         }
     ]
 }

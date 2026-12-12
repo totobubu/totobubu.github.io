@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-11 18:46:25 KST",
-        "regularMarketPrice": 20.13,
+        "Update": "2026-12-12 19:15:28 KST",
+        "regularMarketPrice": 20.1,
         "englishName": "First Trust Core Investment Grade ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 1049383,
-        "AvgVolume": 881709,
+        "Volume": 983867,
+        "AvgVolume": 886544,
         "sharesOutstanding": null,
         "52Week": "19.65 - 21.47",
         "Yield": null,
@@ -26,7 +26,20 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 20.13,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 1049383,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 881709,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -6302,27 +6315,31 @@
             "volume": 1049400
         },
         {
-            "date": "2026-12-18",
+            "date": "2026-12-11",
+            "amount": 0.078
+        },
+        {
+            "date": "2027-01-11",
             "forecasted": true
         },
         {
-            "date": "2027-01-19",
+            "date": "2027-02-11",
             "forecasted": true
         },
         {
-            "date": "2027-02-19",
+            "date": "2027-03-11",
             "forecasted": true
         },
         {
-            "date": "2027-03-19",
+            "date": "2027-04-09",
             "forecasted": true
         },
         {
-            "date": "2027-04-20",
+            "date": "2027-05-11",
             "forecasted": true
         },
         {
-            "date": "2027-05-20",
+            "date": "2027-06-11",
             "forecasted": true
         }
     ]

@@ -9,16 +9,16 @@
         "underlying": null,
         "market": "NASDAQ",
         "currency": "USD",
-        "Update": "2026-12-11 18:46:25 KST",
-        "regularMarketPrice": 69.2,
+        "Update": "2026-12-12 19:15:28 KST",
+        "regularMarketPrice": 67.13,
         "englishName": "Robinhood Markets, Inc.",
         "earningsDate": "2026-10-27",
         "enterpriseValue": 60113997824,
-        "marketCap": 62313992192,
-        "Volume": 18547886,
-        "AvgVolume": 20462522,
+        "marketCap": 60449976320,
+        "Volume": 17077322,
+        "AvgVolume": 20448258,
         "sharesOutstanding": 793425151,
-        "52Week": "61.26 - 131.775",
+        "52Week": "61.26 - 126.74",
         "Yield": null,
         "dividendRate": null,
         "payoutRatio": 0,
@@ -26,7 +26,24 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 69.2,
+                "change": "down"
+            },
+            "marketCap": {
+                "value": 62313992192,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 18547886,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 20462522,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -12015,7 +12032,8 @@
             "high": 75.300003,
             "low": 69.080002,
             "close": 69.199997,
-            "volume": 18682600
+            "volume": 18682600,
+            "marketCap": 60449976320
         }
     ]
 }

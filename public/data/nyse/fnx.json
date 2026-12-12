@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-11 18:46:25 KST",
-        "regularMarketPrice": 134.6742,
+        "Update": "2026-12-12 19:15:28 KST",
+        "regularMarketPrice": 133.6203,
         "englishName": "First Trust Mid Cap Core AlphaDEX Fund",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 11913,
-        "AvgVolume": 18014,
+        "Volume": 13821,
+        "AvgVolume": 18103,
         "sharesOutstanding": null,
         "52Week": "124.45 - 147.98",
         "Yield": null,
@@ -26,7 +26,20 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 134.6742,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 11913,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 18014,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -39594,11 +39607,15 @@
             "volume": 12100
         },
         {
-            "date": "2026-12-24",
+            "date": "2026-12-11",
+            "amount": 0.523
+        },
+        {
+            "date": "2027-03-11",
             "forecasted": true
         },
         {
-            "date": "2027-03-24",
+            "date": "2027-06-11",
             "forecasted": true
         }
     ]

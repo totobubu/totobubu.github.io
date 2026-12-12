@@ -9,17 +9,17 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-11 18:46:25 KST",
-        "regularMarketPrice": 152.06,
+        "Update": "2026-12-12 19:15:28 KST",
+        "regularMarketPrice": 154.78,
         "englishName": "DuPont de Nemours, Inc.",
         "earningsDate": "2026-11-03",
         "enterpriseValue": 21797867520,
-        "marketCap": 20152866816,
-        "Volume": 1168543,
-        "AvgVolume": 1138060,
+        "marketCap": 20513355776,
+        "Volume": 1216515,
+        "AvgVolume": 1142920,
         "sharesOutstanding": 132532338,
         "52Week": "120.54 - 162.6",
-        "Yield": 0.015783,
+        "Yield": 0.015506,
         "dividendRate": 2.4,
         "payoutRatio": 0.8362,
         "isin": "US26614N1028",
@@ -67,7 +67,28 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 152.06,
+                "change": "up"
+            },
+            "marketCap": {
+                "value": 20152866816,
+                "change": "up"
+            },
+            "Volume": {
+                "value": 1168543,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 1138060,
+                "change": "up"
+            },
+            "Yield": {
+                "value": 0.015783,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -231,7 +252,7 @@
             "close": 7.195418834686279,
             "volume": 74617,
             "amount": 0.0005,
-            "yield": 0.0000686401,
+            "yield": 6.86401e-5,
             "marketCap": 3012841921,
             "amountOriginal": 32.508493,
             "amountSplitAdjustments": [

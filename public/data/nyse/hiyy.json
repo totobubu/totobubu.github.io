@@ -9,16 +9,16 @@
         "underlying": "HIMS",
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-11 18:46:25 KST",
-        "regularMarketPrice": 5.0311,
+        "Update": "2026-12-12 19:15:28 KST",
+        "regularMarketPrice": 4.89,
         "englishName": "YieldMax HIMS Option Income Strategy ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 43989,
-        "AvgVolume": 42439,
+        "Volume": 57418,
+        "AvgVolume": 42379,
         "sharesOutstanding": null,
-        "52Week": "4.995 - 28.75",
+        "52Week": "4.89 - 28.75",
         "Yield": null,
         "dividendRate": null,
         "payoutRatio": null,
@@ -26,7 +26,20 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 5.0311,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 43989,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 42439,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -2660,7 +2673,8 @@
             "high": 5.31,
             "low": 4.995,
             "close": 5.031,
-            "volume": 44000
+            "volume": 44000,
+            "yield": 2.2424150943
         },
         {
             "date": "2026-12-17",

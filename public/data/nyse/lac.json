@@ -9,16 +9,16 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-11 18:46:25 KST",
-        "regularMarketPrice": 1.15,
+        "Update": "2026-12-12 19:15:28 KST",
+        "regularMarketPrice": 1.12,
         "englishName": "Lithium Americas Corp.",
         "earningsDate": "2026-11-12",
         "enterpriseValue": 1359544960,
-        "marketCap": 433934944,
-        "Volume": 13576295,
-        "AvgVolume": 9536152,
+        "marketCap": 422614912,
+        "Volume": 8394494,
+        "AvgVolume": 9572934,
         "sharesOutstanding": 377334749,
-        "52Week": "1.1 - 6.96",
+        "52Week": "1.09 - 6.96",
         "Yield": null,
         "dividendRate": null,
         "payoutRatio": 0,
@@ -26,7 +26,24 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 1.15,
+                "change": "down"
+            },
+            "marketCap": {
+                "value": 433934944,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 13576295,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 9536152,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -6544,7 +6561,8 @@
             "high": 1.196,
             "low": 1.1,
             "close": 1.15,
-            "volume": 13637800
+            "volume": 13637800,
+            "marketCap": 422614912
         }
     ]
 }

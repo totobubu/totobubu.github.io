@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NASDAQ",
         "currency": "USD",
-        "Update": "2026-12-11 18:46:25 KST",
-        "regularMarketPrice": 140.74,
+        "Update": "2026-12-12 19:15:28 KST",
+        "regularMarketPrice": 144.56,
         "englishName": "First Solar, Inc.",
         "earningsDate": "2026-10-29",
         "enterpriseValue": 13827795968,
-        "marketCap": 15126897664,
-        "Volume": 1955153,
-        "AvgVolume": 2723971,
+        "marketCap": 15537474560,
+        "Volume": 1812634,
+        "AvgVolume": 2722203,
         "sharesOutstanding": 107481151,
         "52Week": "136.71 - 320.95",
         "Yield": null,
@@ -26,7 +26,24 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 140.74,
+                "change": "up"
+            },
+            "marketCap": {
+                "value": 15126897664,
+                "change": "up"
+            },
+            "Volume": {
+                "value": 1955153,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 2723971,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -45302,7 +45319,8 @@
             "high": 147.070007,
             "low": 140.520004,
             "close": 140.740005,
-            "volume": 1956900
+            "volume": 1956900,
+            "marketCap": 15537474560
         }
     ]
 }

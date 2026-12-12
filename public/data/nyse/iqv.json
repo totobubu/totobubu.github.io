@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-11 18:46:25 KST",
-        "regularMarketPrice": 254.99,
+        "Update": "2026-12-12 19:15:28 KST",
+        "regularMarketPrice": 255.74,
         "englishName": "IQVIA Holdings Inc.",
         "earningsDate": "2026-10-27",
         "enterpriseValue": 56045350912,
-        "marketCap": 42022354944,
-        "Volume": 1340954,
-        "AvgVolume": 1476053,
+        "marketCap": 42145951744,
+        "Volume": 1099768,
+        "AvgVolume": 1474663,
         "sharesOutstanding": 164800000,
         "52Week": "154.5 - 284.5",
         "Yield": null,
@@ -26,7 +26,24 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 254.99,
+                "change": "up"
+            },
+            "marketCap": {
+                "value": 42022354944,
+                "change": "up"
+            },
+            "Volume": {
+                "value": 1340954,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 1476053,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -30626,7 +30643,8 @@
             "high": 261.660004,
             "low": 254.330002,
             "close": 254.990005,
-            "volume": 1341000
+            "volume": 1341000,
+            "marketCap": 42145951744
         }
     ]
 }

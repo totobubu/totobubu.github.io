@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-11 18:46:25 KST",
-        "regularMarketPrice": 181.69,
+        "Update": "2026-12-12 19:15:28 KST",
+        "regularMarketPrice": 178.99,
         "englishName": "Gartner, Inc.",
         "earningsDate": "2026-11-03",
         "enterpriseValue": 13141574656,
-        "marketCap": 11461251072,
-        "Volume": 815123,
-        "AvgVolume": 1025241,
+        "marketCap": 11290931200,
+        "Volume": 879869,
+        "AvgVolume": 1023887,
         "sharesOutstanding": 63081351,
         "52Week": "124.25 - 256.9",
         "Yield": null,
@@ -42,7 +42,24 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 181.69,
+                "change": "down"
+            },
+            "marketCap": {
+                "value": 11461251072,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 815123,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 1025241,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -75050,7 +75067,8 @@
             "high": 185.559998,
             "low": 180.639999,
             "close": 181.690002,
-            "volume": 815200
+            "volume": 815200,
+            "marketCap": 11290931200
         }
     ]
 }

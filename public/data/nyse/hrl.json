@@ -9,17 +9,17 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-11 18:46:25 KST",
-        "regularMarketPrice": 19.06,
+        "Update": "2026-12-12 19:15:28 KST",
+        "regularMarketPrice": 18.62,
         "englishName": "Hormel Foods Corporation",
         "earningsDate": "2026-12-03",
         "enterpriseValue": 12469009408,
-        "marketCap": 10490244096,
-        "Volume": 7101399,
-        "AvgVolume": 5709058,
+        "marketCap": 10248078336,
+        "Volume": 5714802,
+        "AvgVolume": 5749412,
         "sharesOutstanding": 550380112,
-        "52Week": "18.7 - 26.6",
-        "Yield": 0.06128,
+        "52Week": "18.59 - 26.6",
+        "Yield": 0.062728,
         "dividendRate": 1.18,
         "payoutRatio": 1.2717,
         "isin": "US4404521001",
@@ -57,7 +57,28 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 19.06,
+                "change": "down"
+            },
+            "marketCap": {
+                "value": 10490244096,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 7101399,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 5709058,
+                "change": "up"
+            },
+            "Yield": {
+                "value": 0.06128,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -15620,7 +15641,7 @@
             "close": 1.1328129768371582,
             "volume": 262400,
             "amount": 0.0001,
-            "yield": 0.0000853333,
+            "yield": 8.53333e-5,
             "marketCap": 623045362,
             "amountOriginal": 4.800512,
             "amountSplitAdjustments": [

@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-11 18:46:25 KST",
-        "regularMarketPrice": 15.085,
+        "Update": "2026-12-12 19:15:28 KST",
+        "regularMarketPrice": 15.05,
         "englishName": "Defiance R2000 Target 30 Weekly Distribution ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 53794,
-        "AvgVolume": 55279,
+        "Volume": 49169,
+        "AvgVolume": 55400,
         "sharesOutstanding": null,
         "52Week": "14.94 - 20.981",
         "Yield": null,
@@ -32,7 +32,20 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 15.085,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 53794,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 55279,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -6746,7 +6759,8 @@
             "high": 15.44,
             "low": 15.07,
             "close": 15.085,
-            "volume": 53800
+            "volume": 53800,
+            "yield": 0.3459037711
         },
         {
             "date": "2026-12-17",

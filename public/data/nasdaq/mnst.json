@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NASDAQ",
         "currency": "USD",
-        "Update": "2026-12-11 18:46:25 KST",
-        "regularMarketPrice": 42.82,
+        "Update": "2026-12-12 19:15:28 KST",
+        "regularMarketPrice": 42.74,
         "englishName": "Monster Beverage Corporation",
         "earningsDate": "2026-11-05",
         "enterpriseValue": 80206471168,
-        "marketCap": 83820658688,
-        "Volume": 11654347,
-        "AvgVolume": 10224058,
+        "marketCap": 83664060416,
+        "Volume": 9387436,
+        "AvgVolume": 10297646,
         "sharesOutstanding": 1957511922,
         "52Week": "35.43 - 50.17",
         "Yield": null,
@@ -62,7 +62,24 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 42.82,
+                "change": "down"
+            },
+            "marketCap": {
+                "value": 83820658688,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 11654347,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 10224058,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -92894,7 +92911,8 @@
             "high": 43.799999,
             "low": 42.639999,
             "close": 42.82,
-            "volume": 11658600
+            "volume": 11658600,
+            "marketCap": 83664060416
         }
     ]
 }

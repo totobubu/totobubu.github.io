@@ -9,14 +9,14 @@
         "underlying": "MU",
         "market": "BATS",
         "currency": "USD",
-        "Update": "2026-12-11 18:46:25 KST",
-        "regularMarketPrice": 15.2092,
+        "Update": "2026-12-12 19:15:28 KST",
+        "regularMarketPrice": 15.27,
         "englishName": "GraniteShares YieldBOOST MU ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 5833,
-        "AvgVolume": 20028,
+        "Volume": 3446,
+        "AvgVolume": 19522,
         "sharesOutstanding": null,
         "52Week": "14.85 - 26.81",
         "Yield": null,
@@ -26,7 +26,20 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 15.2092,
+                "change": "up"
+            },
+            "Volume": {
+                "value": 5833,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 20028,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -1472,7 +1485,8 @@
         },
         {
             "date": "2026-12-11",
-            "expected": true
+            "expected": true,
+            "amount": 0.174
         },
         {
             "date": "2026-12-18",

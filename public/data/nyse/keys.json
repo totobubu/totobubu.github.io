@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-11 18:46:25 KST",
-        "regularMarketPrice": 287.78,
+        "Update": "2026-12-12 19:15:28 KST",
+        "regularMarketPrice": 295.84,
         "englishName": "Keysight Technologies, Inc.",
         "earningsDate": "2026-11-19",
         "enterpriseValue": 48706822144,
-        "marketCap": 48893820928,
-        "Volume": 1454133,
-        "AvgVolume": 1428755,
+        "marketCap": 50263216128,
+        "Volume": 1387029,
+        "AvgVolume": 1443696,
         "sharesOutstanding": 169900000,
         "52Week": "196.39 - 389.93",
         "Yield": null,
@@ -26,7 +26,24 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 287.78,
+                "change": "up"
+            },
+            "marketCap": {
+                "value": 48893820928,
+                "change": "up"
+            },
+            "Volume": {
+                "value": 1454133,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 1428755,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -27338,7 +27355,8 @@
             "high": 301.700012,
             "low": 286.730011,
             "close": 287.779999,
-            "volume": 1463700
+            "volume": 1463700,
+            "marketCap": 50263216128
         }
     ]
 }

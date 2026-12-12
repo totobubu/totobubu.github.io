@@ -9,15 +9,15 @@
         "underlying": null,
         "market": "NASDAQ",
         "currency": "USD",
-        "Update": "2026-12-11 18:46:25 KST",
-        "regularMarketPrice": 43.93,
+        "Update": "2026-12-12 19:15:28 KST",
+        "regularMarketPrice": 40.75,
         "englishName": "CoreWeave, Inc.",
         "earningsDate": "2026-11-10",
         "enterpriseValue": 86423601152,
-        "marketCap": 24430602240,
-        "Volume": 42738172,
-        "AvgVolume": 55598412,
-        "sharesOutstanding": 465847732,
+        "marketCap": 22947373056,
+        "Volume": 54404971,
+        "AvgVolume": 56003822,
+        "sharesOutstanding": 472847732,
         "52Week": "37.4 - 138.25",
         "Yield": null,
         "dividendRate": null,
@@ -26,7 +26,28 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 43.93,
+                "change": "down"
+            },
+            "marketCap": {
+                "value": 24430602240,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 42738172,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 55598412,
+                "change": "up"
+            },
+            "sharesOutstanding": {
+                "value": 465847732,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -3814,7 +3835,8 @@
             "high": 47.279999,
             "low": 43.779999,
             "close": 43.93,
-            "volume": 42898400
+            "volume": 42898400,
+            "marketCap": 22947373056
         }
     ]
 }

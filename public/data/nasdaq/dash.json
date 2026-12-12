@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NASDAQ",
         "currency": "USD",
-        "Update": "2026-12-11 18:46:25 KST",
-        "regularMarketPrice": 166.38,
+        "Update": "2026-12-12 19:15:28 KST",
+        "regularMarketPrice": 172.37,
         "englishName": "DoorDash, Inc.",
         "earningsDate": "2026-10-29",
         "enterpriseValue": 69863743488,
-        "marketCap": 72537743360,
-        "Volume": 4225079,
-        "AvgVolume": 4823276,
+        "marketCap": 75149238272,
+        "Volume": 3280191,
+        "AvgVolume": 4855800,
         "sharesOutstanding": 411998576,
         "52Week": "143.3 - 239.0",
         "Yield": null,
@@ -26,7 +26,24 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 166.38,
+                "change": "up"
+            },
+            "marketCap": {
+                "value": 72537743360,
+                "change": "up"
+            },
+            "Volume": {
+                "value": 4225079,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 4823276,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -13522,7 +13539,8 @@
             "high": 171.729996,
             "low": 164.220001,
             "close": 166.380005,
-            "volume": 4225400
+            "volume": 4225400,
+            "marketCap": 75149238272
         }
     ]
 }

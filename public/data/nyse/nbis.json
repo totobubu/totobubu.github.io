@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-11 18:46:25 KST",
-        "regularMarketPrice": 90.23,
+        "Update": "2026-12-12 19:15:28 KST",
+        "regularMarketPrice": 84.29,
         "englishName": null,
         "earningsDate": "2026-11-12",
         "enterpriseValue": 35100585984,
-        "marketCap": 26428583936,
-        "Volume": 23799365,
-        "AvgVolume": 24675769,
+        "marketCap": 24688744448,
+        "Volume": 25199887,
+        "AvgVolume": 24882901,
         "sharesOutstanding": 259597352,
         "52Week": "73.52 - 299.86",
         "Yield": null,
@@ -26,7 +26,24 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 90.23,
+                "change": "down"
+            },
+            "marketCap": {
+                "value": 26428583936,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 23799365,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 24675769,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -4411,7 +4428,8 @@
             "high": 100.209999,
             "low": 89.389999,
             "close": 90.230003,
-            "volume": 24011000
+            "volume": 24011000,
+            "marketCap": 24688744448
         }
     ]
 }

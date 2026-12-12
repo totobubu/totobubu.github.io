@@ -9,16 +9,16 @@
         "underlying": null,
         "market": "NASDAQ",
         "currency": "USD",
-        "Update": "2026-12-11 18:46:25 KST",
-        "regularMarketPrice": 3.47,
+        "Update": "2026-12-12 19:15:28 KST",
+        "regularMarketPrice": 3.41,
         "englishName": "GraniteShares YieldBOOST HOOD ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 11667,
-        "AvgVolume": 55676,
+        "Volume": 18168,
+        "AvgVolume": 54522,
         "sharesOutstanding": null,
-        "52Week": "3.38 - 17.16",
+        "52Week": "3.37 - 15.9",
         "Yield": null,
         "dividendRate": null,
         "payoutRatio": null,
@@ -26,7 +26,20 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 3.47,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 11667,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 55676,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -2623,7 +2636,8 @@
         },
         {
             "date": "2026-12-11",
-            "expected": true
+            "expected": true,
+            "amount": 0.048
         },
         {
             "date": "2026-12-18",

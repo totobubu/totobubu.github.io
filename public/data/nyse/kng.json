@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-11 18:46:25 KST",
-        "regularMarketPrice": 51.28,
+        "Update": "2026-12-12 19:15:28 KST",
+        "regularMarketPrice": 50.74,
         "englishName": "FT Cboe Vest S&P 500 Dividend Aristocrats Target Income ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 303786,
-        "AvgVolume": 348065,
+        "Volume": 362682,
+        "AvgVolume": 342080,
         "sharesOutstanding": null,
         "52Week": "47.68 - 53.85",
         "Yield": null,
@@ -26,7 +26,20 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 51.28,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 303786,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 348065,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -17672,27 +17685,31 @@
             "volume": 303800
         },
         {
-            "date": "2026-12-18",
+            "date": "2026-12-11",
+            "amount": 0.371
+        },
+        {
+            "date": "2027-01-11",
             "forecasted": true
         },
         {
-            "date": "2027-01-19",
+            "date": "2027-02-11",
             "forecasted": true
         },
         {
-            "date": "2027-02-19",
+            "date": "2027-03-11",
             "forecasted": true
         },
         {
-            "date": "2027-03-19",
+            "date": "2027-04-09",
             "forecasted": true
         },
         {
-            "date": "2027-04-20",
+            "date": "2027-05-11",
             "forecasted": true
         },
         {
-            "date": "2027-05-20",
+            "date": "2027-06-11",
             "forecasted": true
         }
     ]

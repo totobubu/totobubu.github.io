@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-11 18:46:25 KST",
-        "regularMarketPrice": 115.27,
+        "Update": "2026-12-12 19:15:28 KST",
+        "regularMarketPrice": 115.76,
         "englishName": "First Trust Water ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 39183,
-        "AvgVolume": 47663,
+        "Volume": 24527,
+        "AvgVolume": 47739,
         "sharesOutstanding": null,
         "52Week": "98.52 - 121.59",
         "Yield": null,
@@ -26,7 +26,20 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 115.27,
+                "change": "up"
+            },
+            "Volume": {
+                "value": 39183,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 47663,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -39588,11 +39601,15 @@
             "volume": 39200
         },
         {
-            "date": "2026-12-24",
+            "date": "2026-12-11",
+            "amount": 0.219
+        },
+        {
+            "date": "2027-03-11",
             "forecasted": true
         },
         {
-            "date": "2027-03-24",
+            "date": "2027-06-11",
             "forecasted": true
         }
     ]

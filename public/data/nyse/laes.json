@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-11 18:46:25 KST",
-        "regularMarketPrice": 3.39,
+        "Update": "2026-12-12 19:15:28 KST",
+        "regularMarketPrice": 3.37,
         "englishName": "SEALSQ Corp",
-        "earningsDate": "2026-09-11",
+        "earningsDate": null,
         "enterpriseValue": 315170912,
-        "marketCap": 766345472,
-        "Volume": 63747446,
-        "AvgVolume": 15102590,
+        "marketCap": 761824192,
+        "Volume": 29292291,
+        "AvgVolume": 16077792,
         "sharesOutstanding": 224560816,
         "52Week": "0.881 - 5.48",
         "Yield": null,
@@ -26,7 +26,24 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 3.39,
+                "change": "down"
+            },
+            "marketCap": {
+                "value": 766345472,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 63747446,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 15102590,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -7263,7 +7280,8 @@
             "high": 3.93,
             "low": 3.35,
             "close": 3.39,
-            "volume": 64592800
+            "volume": 64592800,
+            "marketCap": 761824192
         }
     ]
 }

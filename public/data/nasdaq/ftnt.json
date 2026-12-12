@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NASDAQ",
         "currency": "USD",
-        "Update": "2026-12-11 18:46:25 KST",
-        "regularMarketPrice": 171.39,
+        "Update": "2026-12-12 19:15:28 KST",
+        "regularMarketPrice": 173.11,
         "englishName": "Fortinet, Inc.",
         "earningsDate": "2026-10-28",
         "enterpriseValue": 121683402752,
-        "marketCap": 125921902592,
-        "Volume": 5997367,
-        "AvgVolume": 5292201,
+        "marketCap": 127185608704,
+        "Volume": 6740703,
+        "AvgVolume": 5348923,
         "sharesOutstanding": 734709741,
         "52Week": "73.55 - 197.13",
         "Yield": null,
@@ -37,7 +37,24 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 171.39,
+                "change": "up"
+            },
+            "marketCap": {
+                "value": 125921902592,
+                "change": "up"
+            },
+            "Volume": {
+                "value": 5997367,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 5292201,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -38518,7 +38535,8 @@
             "high": 181.119995,
             "low": 170.490005,
             "close": 171.389999,
-            "volume": 6165300
+            "volume": 6165300,
+            "marketCap": 127185608704
         }
     ]
 }

@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-11 18:46:25 KST",
-        "regularMarketPrice": 211.65,
+        "Update": "2026-12-12 19:15:28 KST",
+        "regularMarketPrice": 209.83,
         "englishName": "Molina Healthcare, Inc.",
         "earningsDate": "2027-02-02",
         "enterpriseValue": 6419129856,
-        "marketCap": 11048129536,
-        "Volume": 436477,
-        "AvgVolume": 812931,
+        "marketCap": 10953125888,
+        "Volume": 567167,
+        "AvgVolume": 811876,
         "sharesOutstanding": 52200000,
         "52Week": "121.06 - 244.89",
         "Yield": null,
@@ -32,7 +32,24 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 211.65,
+                "change": "down"
+            },
+            "marketCap": {
+                "value": 11048129536,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 436477,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 812931,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -52940,7 +52957,8 @@
             "high": 219.889999,
             "low": 209.509995,
             "close": 211.649994,
-            "volume": 436500
+            "volume": 436500,
+            "marketCap": 10953125888
         }
     ]
 }

@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-11 18:46:25 KST",
-        "regularMarketPrice": 101.12,
+        "Update": "2026-12-12 19:15:28 KST",
+        "regularMarketPrice": 100.11,
         "englishName": "First Trust Capital Strength ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 364506,
-        "AvgVolume": 368653,
+        "Volume": 266175,
+        "AvgVolume": 369576,
         "sharesOutstanding": null,
         "52Week": "91.28 - 106.65",
         "Yield": null,
@@ -26,7 +26,20 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 101.12,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 364506,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 368653,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -41272,11 +41285,15 @@
             "volume": 364500
         },
         {
-            "date": "2026-12-24",
+            "date": "2026-12-11",
+            "amount": 0.407
+        },
+        {
+            "date": "2027-03-11",
             "forecasted": true
         },
         {
-            "date": "2027-03-24",
+            "date": "2027-06-11",
             "forecasted": true
         }
     ]

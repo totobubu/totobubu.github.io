@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-11 18:46:25 KST",
-        "regularMarketPrice": 12.2,
+        "Update": "2026-12-12 19:15:28 KST",
+        "regularMarketPrice": 12.23,
         "englishName": "Nicholas Global Equity and Income ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 47682,
-        "AvgVolume": 74684,
+        "Volume": 38457,
+        "AvgVolume": 74620,
         "sharesOutstanding": null,
         "52Week": "11.43 - 18.775",
         "Yield": null,
@@ -26,7 +26,20 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 12.2,
+                "change": "up"
+            },
+            "Volume": {
+                "value": 47682,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 74684,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -4941,6 +4954,10 @@
             "low": 12.2,
             "close": 12.2,
             "volume": 47700
+        },
+        {
+            "date": "2026-12-11",
+            "amount": 0.058
         },
         {
             "date": "2026-12-17",

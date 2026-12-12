@@ -9,16 +9,16 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-11 18:46:25 KST",
-        "regularMarketPrice": 27.885,
+        "Update": "2026-12-12 19:15:28 KST",
+        "regularMarketPrice": 20.9242,
         "englishName": "First Trust Global Tactical Commodity Strategy Fund",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 3980992,
-        "AvgVolume": 819450,
+        "Volume": 1906018,
+        "AvgVolume": 873457,
         "sharesOutstanding": null,
-        "52Week": "22.7 - 31.71",
+        "52Week": "20.852 - 31.71",
         "Yield": null,
         "dividendRate": null,
         "payoutRatio": null,
@@ -26,7 +26,20 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 27.885,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 3980992,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 819450,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -26498,11 +26511,15 @@
             "volume": 3983500
         },
         {
-            "date": "2026-12-24",
+            "date": "2026-12-11",
+            "amount": 6.715
+        },
+        {
+            "date": "2027-03-11",
             "forecasted": true
         },
         {
-            "date": "2027-03-24",
+            "date": "2027-06-11",
             "forecasted": true
         }
     ]

@@ -9,15 +9,15 @@
         "underlying": null,
         "market": "NASDAQ",
         "currency": "USD",
-        "Update": "2026-12-11 18:46:25 KST",
-        "regularMarketPrice": 31.95,
+        "Update": "2026-12-12 19:15:28 KST",
+        "regularMarketPrice": 32.02,
         "englishName": "Copart, Inc.",
         "earningsDate": "2026-12-01",
-        "enterpriseValue": 27427305472,
-        "marketCap": 29597777920,
-        "Volume": 17869071,
-        "AvgVolume": 11537752,
-        "sharesOutstanding": 926378016,
+        "enterpriseValue": 25767069696,
+        "marketCap": 27929843712,
+        "Volume": 11757701,
+        "AvgVolume": 11474520,
+        "sharesOutstanding": 872262440,
         "52Week": "25.72 - 41.79",
         "Yield": null,
         "dividendRate": null,
@@ -62,7 +62,32 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 31.95,
+                "change": "up"
+            },
+            "enterpriseValue": {
+                "value": 27427305472,
+                "change": "down"
+            },
+            "marketCap": {
+                "value": 29597777920,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 17869071,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 11537752,
+                "change": "down"
+            },
+            "sharesOutstanding": {
+                "value": 926378016,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -74140,7 +74165,8 @@
             "high": 32.220001,
             "low": 30.26,
             "close": 31.950001,
-            "volume": 17870800
+            "volume": 17870800,
+            "marketCap": 27929843712
         }
     ]
 }

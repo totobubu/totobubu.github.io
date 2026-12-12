@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-11 18:46:25 KST",
-        "regularMarketPrice": 23.2,
+        "Update": "2026-12-12 19:15:28 KST",
+        "regularMarketPrice": 22.32,
         "englishName": "Direxion Daily S&P 500 High Beta Bear 3X Shares",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 391869,
-        "AvgVolume": 240180,
+        "Volume": 193908,
+        "AvgVolume": 242984,
         "sharesOutstanding": null,
         "52Week": "15.0 - 55.11",
         "Yield": null,
@@ -42,7 +42,20 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 23.2,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 391869,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 240180,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -815,7 +828,7 @@
             "close": 9850,
             "volume": 282,
             "yield": 0.1446463221,
-            "amountOriginal": 0.000075,
+            "amountOriginal": 7.5e-5,
             "amountSplitAdjustments": [
                 {
                     "date": "2021-01-11",

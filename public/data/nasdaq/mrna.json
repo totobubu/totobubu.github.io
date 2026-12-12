@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NASDAQ",
         "currency": "USD",
-        "Update": "2026-12-11 18:46:25 KST",
-        "regularMarketPrice": 238.7,
+        "Update": "2026-12-12 19:15:28 KST",
+        "regularMarketPrice": 235.11,
         "englishName": "Moderna, Inc.",
         "earningsDate": "2026-11-06",
         "enterpriseValue": 95641026560,
-        "marketCap": 96583024640,
-        "Volume": 4631787,
-        "AvgVolume": 14331847,
+        "marketCap": 95130435584,
+        "Volume": 10344225,
+        "AvgVolume": 14161139,
         "sharesOutstanding": 404620975,
         "52Week": "28.66 - 280.8",
         "Yield": null,
@@ -26,7 +26,24 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 238.7,
+                "change": "down"
+            },
+            "marketCap": {
+                "value": 96583024640,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 4631787,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 14331847,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -17957,7 +17974,8 @@
             "high": 252.300003,
             "low": 235.5,
             "close": 238.699997,
-            "volume": 4636800
+            "volume": 4636800,
+            "marketCap": 95130435584
         }
     ]
 }

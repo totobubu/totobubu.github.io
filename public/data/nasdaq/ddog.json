@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NASDAQ",
         "currency": "USD",
-        "Update": "2026-12-11 18:46:25 KST",
-        "regularMarketPrice": 174.41,
+        "Update": "2026-12-12 19:15:28 KST",
+        "regularMarketPrice": 165.35,
         "englishName": "Datadog, Inc.",
         "earningsDate": "2026-11-04",
         "enterpriseValue": 59043078144,
-        "marketCap": 62969434112,
-        "Volume": 4949622,
-        "AvgVolume": 4077196,
+        "marketCap": 59698388992,
+        "Volume": 18723839,
+        "AvgVolume": 4126095,
         "sharesOutstanding": 337307033,
         "52Week": "98.01 - 300.68",
         "Yield": null,
@@ -26,7 +26,24 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 174.41,
+                "change": "down"
+            },
+            "marketCap": {
+                "value": 62969434112,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 4949622,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 4077196,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -16303,7 +16320,8 @@
             "high": 188.634995,
             "low": 174.119995,
             "close": 174.410004,
-            "volume": 4950700
+            "volume": 4950700,
+            "marketCap": 59698388992
         }
     ]
 }

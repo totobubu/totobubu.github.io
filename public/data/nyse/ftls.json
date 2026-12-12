@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-11 18:46:25 KST",
-        "regularMarketPrice": 72.5,
+        "Update": "2026-12-12 19:15:28 KST",
+        "regularMarketPrice": 72.04,
         "englishName": "First Trust Long/Short Equity ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 143393,
-        "AvgVolume": 207896,
+        "Volume": 108730,
+        "AvgVolume": 207592,
         "sharesOutstanding": null,
         "52Week": "69.211 - 78.11",
         "Yield": null,
@@ -26,7 +26,20 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 72.5,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 143393,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 207896,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -24780,11 +24793,15 @@
             "volume": 143400
         },
         {
-            "date": "2026-12-24",
+            "date": "2026-12-11",
+            "amount": 0.292
+        },
+        {
+            "date": "2027-03-11",
             "forecasted": true
         },
         {
-            "date": "2027-03-24",
+            "date": "2027-06-11",
             "forecasted": true
         }
     ]

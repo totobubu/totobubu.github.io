@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NASDAQ",
         "currency": "USD",
-        "Update": "2026-12-11 18:46:25 KST",
-        "regularMarketPrice": 234.57,
+        "Update": "2026-12-12 19:15:28 KST",
+        "regularMarketPrice": 231.4,
         "englishName": "CrowdStrike Holdings, Inc.",
         "earningsDate": "2026-11-23",
         "enterpriseValue": 237244809216,
-        "marketCap": 241747034112,
-        "Volume": 9276788,
-        "AvgVolume": 11027176,
+        "marketCap": 238480031744,
+        "Volume": 10153943,
+        "AvgVolume": 11069633,
         "sharesOutstanding": 1030596521,
         "52Week": "85.68 - 286.99",
         "Yield": null,
@@ -32,7 +32,24 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 234.57,
+                "change": "down"
+            },
+            "marketCap": {
+                "value": 241747034112,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 9276788,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 11027176,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -16933,7 +16950,8 @@
             "high": 249.869995,
             "low": 233.320007,
             "close": 234.570007,
-            "volume": 9288600
+            "volume": 9288600,
+            "marketCap": 238480031744
         }
     ]
 }

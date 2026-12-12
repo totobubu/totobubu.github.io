@@ -9,17 +9,17 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-11 18:46:25 KST",
-        "regularMarketPrice": 86.48,
+        "Update": "2026-12-12 19:15:28 KST",
+        "regularMarketPrice": 86.78,
         "englishName": "Global Payments Inc.",
         "earningsDate": "2026-11-05",
         "enterpriseValue": 41856851968,
-        "marketCap": 22885705728,
-        "Volume": 2971755,
-        "AvgVolume": 2912398,
+        "marketCap": 22965094400,
+        "Volume": 2145515,
+        "AvgVolume": 2927338,
         "sharesOutstanding": 264635810,
         "52Week": "61.16 - 102.91",
-        "Yield": 0.011563,
+        "Yield": 0.011523,
         "dividendRate": 1,
         "payoutRatio": 1.7857,
         "isin": "US37940X1028",
@@ -37,7 +37,28 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 86.48,
+                "change": "up"
+            },
+            "marketCap": {
+                "value": 22885705728,
+                "change": "up"
+            },
+            "Volume": {
+                "value": 2971755,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 2912398,
+                "change": "up"
+            },
+            "Yield": {
+                "value": 0.011563,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -59274,7 +59295,8 @@
             "high": 90.970001,
             "low": 86.400002,
             "close": 86.480003,
-            "volume": 2971800
+            "volume": 2971800,
+            "yield": 0.0137877779
         },
         {
             "date": "2027-03-10",

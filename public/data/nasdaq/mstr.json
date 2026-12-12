@@ -9,16 +9,16 @@
         "underlying": null,
         "market": "NASDAQ",
         "currency": "USD",
-        "Update": "2026-12-11 18:46:25 KST",
-        "regularMarketPrice": 64.33,
+        "Update": "2026-12-12 19:15:28 KST",
+        "regularMarketPrice": 60.16,
         "englishName": "Strategy Inc",
         "earningsDate": "2026-10-29",
         "enterpriseValue": 41096634368,
-        "marketCap": 27667326976,
-        "Volume": 34415255,
-        "AvgVolume": 24247387,
+        "marketCap": 25873874944,
+        "Volume": 29636296,
+        "AvgVolume": 24493617,
         "sharesOutstanding": 410444100,
-        "52Week": "60.95 - 197.0",
+        "52Week": "60.13 - 197.0",
         "Yield": null,
         "dividendRate": null,
         "payoutRatio": 0,
@@ -42,7 +42,24 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 64.33,
+                "change": "down"
+            },
+            "marketCap": {
+                "value": 27667326976,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 34415255,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 24247387,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -64385,7 +64402,8 @@
             "high": 69.129997,
             "low": 63.470001,
             "close": 64.330002,
-            "volume": 34738600
+            "volume": 34738600,
+            "marketCap": 25873874944
         }
     ]
 }

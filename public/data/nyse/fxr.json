@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-11 18:46:25 KST",
-        "regularMarketPrice": 85.36,
+        "Update": "2026-12-12 19:15:28 KST",
+        "regularMarketPrice": 85.68,
         "englishName": "First Trust Industrials/Producer Durables AlphaDEX Fund",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 27629,
-        "AvgVolume": 30342,
+        "Volume": 14881,
+        "AvgVolume": 30625,
         "sharesOutstanding": null,
         "52Week": "78.67 - 92.78",
         "Yield": null,
@@ -26,7 +26,20 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 85.36,
+                "change": "up"
+            },
+            "Volume": {
+                "value": 27629,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 30342,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -39584,11 +39597,15 @@
             "volume": 27600
         },
         {
-            "date": "2026-12-24",
+            "date": "2026-12-11",
+            "amount": 0.186
+        },
+        {
+            "date": "2027-03-11",
             "forecasted": true
         },
         {
-            "date": "2027-03-24",
+            "date": "2027-06-11",
             "forecasted": true
         }
     ]

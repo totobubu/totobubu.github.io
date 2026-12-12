@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-11 18:46:25 KST",
-        "regularMarketPrice": 30.02,
+        "Update": "2026-12-12 19:15:28 KST",
+        "regularMarketPrice": 29,
         "englishName": "IonQ, Inc.",
         "earningsDate": "2026-11-05",
         "enterpriseValue": 12101339136,
-        "marketCap": 13895714816,
-        "Volume": 25424889,
-        "AvgVolume": 26118776,
+        "marketCap": 13423575040,
+        "Volume": 26906548,
+        "AvgVolume": 26283474,
         "sharesOutstanding": 462881896,
         "52Week": "20.28 - 73.65",
         "Yield": null,
@@ -26,7 +26,24 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 30.02,
+                "change": "down"
+            },
+            "marketCap": {
+                "value": 13895714816,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 25424889,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 26118776,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -13286,7 +13303,8 @@
             "high": 32.759998,
             "low": 30,
             "close": 30.02,
-            "volume": 25553000
+            "volume": 25553000,
+            "marketCap": 13423575040
         }
     ]
 }

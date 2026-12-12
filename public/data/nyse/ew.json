@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-11 18:46:25 KST",
-        "regularMarketPrice": 105.06,
+        "Update": "2026-12-12 19:15:28 KST",
+        "regularMarketPrice": 105.83,
         "englishName": "Edwards Lifesciences Corporation",
         "earningsDate": "2026-11-04",
         "enterpriseValue": 56569700352,
-        "marketCap": 60409499648,
-        "Volume": 3154899,
-        "AvgVolume": 4124007,
+        "marketCap": 60852252672,
+        "Volume": 3859140,
+        "AvgVolume": 4113988,
         "sharesOutstanding": 575000000,
         "52Week": "74.66 - 108.94",
         "Yield": null,
@@ -42,7 +42,24 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 105.06,
+                "change": "up"
+            },
+            "marketCap": {
+                "value": 60409499648,
+                "change": "up"
+            },
+            "Volume": {
+                "value": 3154899,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 4124007,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -60396,7 +60413,8 @@
             "high": 106.080002,
             "low": 104.879997,
             "close": 105.059998,
-            "volume": 3164000
+            "volume": 3164000,
+            "marketCap": 60852252672
         }
     ]
 }
