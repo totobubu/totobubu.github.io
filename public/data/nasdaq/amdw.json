@@ -9,14 +9,14 @@
         "underlying": "AMD",
         "market": "NASDAQ",
         "currency": "USD",
-        "Update": "2026-12-12 19:15:28 KST",
-        "regularMarketPrice": 57.04,
+        "Update": "2026-12-15 23:39:11 KST",
+        "regularMarketPrice": 55.03,
         "englishName": "Roundhill AMD WeeklyPay ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 164181,
-        "AvgVolume": 102058,
+        "Volume": 5812,
+        "AvgVolume": 104096,
         "sharesOutstanding": null,
         "52Week": "38.3 - 115.9",
         "Yield": null,
@@ -28,15 +28,15 @@
         },
         "changes": {
             "regularMarketPrice": {
-                "value": 54.9,
-                "change": "up"
+                "value": 57.04,
+                "change": "down"
             },
             "Volume": {
-                "value": 76193,
-                "change": "up"
+                "value": 164181,
+                "change": "down"
             },
             "AvgVolume": {
-                "value": 101977,
+                "value": 102058,
                 "change": "up"
             }
         }
@@ -3044,7 +3044,8 @@
         },
         {
             "date": "2026-12-14",
-            "expected": true
+            "expected": true,
+            "amount": 1.024
         },
         {
             "date": "2026-12-21",
@@ -3144,6 +3145,10 @@
         },
         {
             "date": "2027-06-07",
+            "forecasted": true
+        },
+        {
+            "date": "2027-06-14",
             "forecasted": true
         }
     ]

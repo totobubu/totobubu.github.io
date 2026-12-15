@@ -9,14 +9,14 @@
         "underlying": "GOOGL",
         "market": "NASDAQ",
         "currency": "USD",
-        "Update": "2026-12-12 19:15:28 KST",
-        "regularMarketPrice": 40.9328,
+        "Update": "2026-12-15 23:39:11 KST",
+        "regularMarketPrice": 40.14,
         "englishName": "Roundhill GOOGL WeeklyPay ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 37094,
-        "AvgVolume": 29895,
+        "Volume": 1486,
+        "AvgVolume": 30300,
         "sharesOutstanding": null,
         "52Week": "39.8 - 83.171",
         "Yield": null,
@@ -28,16 +28,16 @@
         },
         "changes": {
             "regularMarketPrice": {
-                "value": 41.48,
+                "value": 40.9328,
                 "change": "down"
             },
             "Volume": {
-                "value": 32109,
-                "change": "up"
+                "value": 37094,
+                "change": "down"
             },
             "AvgVolume": {
-                "value": 30131,
-                "change": "down"
+                "value": 29895,
+                "change": "up"
             }
         }
     },
@@ -3044,7 +3044,8 @@
         },
         {
             "date": "2026-12-14",
-            "expected": true
+            "expected": true,
+            "amount": 0.423
         },
         {
             "date": "2026-12-21",
@@ -3144,6 +3145,10 @@
         },
         {
             "date": "2027-06-07",
+            "forecasted": true
+        },
+        {
+            "date": "2027-06-14",
             "forecasted": true
         }
     ]

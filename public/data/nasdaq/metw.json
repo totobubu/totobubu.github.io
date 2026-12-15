@@ -9,37 +9,12 @@
         "underlying": "META",
         "market": "NASDAQ",
         "currency": "USD",
-        "Update": "2026-12-12 19:15:28 KST",
-        "regularMarketPrice": 24.9967,
-        "englishName": "Roundhill META WeeklyPay ETF",
-        "earningsDate": null,
-        "enterpriseValue": null,
-        "marketCap": null,
-        "Volume": 5335,
-        "AvgVolume": 14131,
-        "sharesOutstanding": null,
-        "52Week": "20.141 - 40.0",
-        "Yield": null,
-        "dividendRate": null,
-        "payoutRatio": null,
+        "Update": "2026-12-15 23:39:11 KST",
         "isin": "US77926X7425",
         "events": {
             "splits": []
         },
-        "changes": {
-            "regularMarketPrice": {
-                "value": 23.37,
-                "change": "up"
-            },
-            "Volume": {
-                "value": 5908,
-                "change": "down"
-            },
-            "AvgVolume": {
-                "value": 14234,
-                "change": "down"
-            }
-        }
+        "changes": {}
     },
     "backtestData": [
         {
@@ -3258,7 +3233,8 @@
         },
         {
             "date": "2026-12-14",
-            "expected": true
+            "expected": true,
+            "amount": 0.193
         },
         {
             "date": "2026-12-21",
@@ -3358,6 +3334,10 @@
         },
         {
             "date": "2027-06-07",
+            "forecasted": true
+        },
+        {
+            "date": "2027-06-14",
             "forecasted": true
         }
     ]

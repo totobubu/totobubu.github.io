@@ -9,14 +9,14 @@
         "underlying": "BRK.B",
         "market": "NASDAQ",
         "currency": "USD",
-        "Update": "2026-12-12 19:15:28 KST",
-        "regularMarketPrice": 41.5548,
+        "Update": "2026-12-15 23:39:11 KST",
+        "regularMarketPrice": 41.2401,
         "englishName": "Roundhill BRKB WeeklyPay ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 9734,
-        "AvgVolume": 4546,
+        "Volume": 680,
+        "AvgVolume": 4598,
         "sharesOutstanding": null,
         "52Week": "37.32 - 45.58",
         "Yield": null,
@@ -28,15 +28,15 @@
         },
         "changes": {
             "regularMarketPrice": {
-                "value": 41.8239,
+                "value": 41.5548,
                 "change": "down"
             },
             "Volume": {
-                "value": 4562,
-                "change": "up"
+                "value": 9734,
+                "change": "down"
             },
             "AvgVolume": {
-                "value": 4490,
+                "value": 4546,
                 "change": "up"
             }
         }
@@ -3257,7 +3257,8 @@
         },
         {
             "date": "2026-12-14",
-            "expected": true
+            "expected": true,
+            "amount": 0.155
         },
         {
             "date": "2026-12-21",
@@ -3357,6 +3358,10 @@
         },
         {
             "date": "2027-06-07",
+            "forecasted": true
+        },
+        {
+            "date": "2027-06-14",
             "forecasted": true
         }
     ]

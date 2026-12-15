@@ -9,37 +9,12 @@
         "underlying": "MSTR",
         "market": "NASDAQ",
         "currency": "USD",
-        "Update": "2026-12-12 19:15:28 KST",
-        "regularMarketPrice": 1.31,
-        "englishName": "Roundhill MSTR WeeklyPay ETF",
-        "earningsDate": null,
-        "enterpriseValue": null,
-        "marketCap": null,
-        "Volume": 1233228,
-        "AvgVolume": 1539292,
-        "sharesOutstanding": null,
-        "52Week": "1.31 - 13.226",
-        "Yield": null,
-        "dividendRate": null,
-        "payoutRatio": null,
+        "Update": "2026-12-15 23:39:11 KST",
         "isin": "US77926X5932",
         "events": {
             "splits": []
         },
-        "changes": {
-            "regularMarketPrice": {
-                "value": 1.425,
-                "change": "down"
-            },
-            "Volume": {
-                "value": 1484660,
-                "change": "down"
-            },
-            "AvgVolume": {
-                "value": 1545766,
-                "change": "down"
-            }
-        }
+        "changes": {}
     },
     "backtestData": [
         {
@@ -3043,7 +3018,8 @@
         },
         {
             "date": "2026-12-14",
-            "expected": true
+            "expected": true,
+            "amount": 0.017
         },
         {
             "date": "2026-12-21",
@@ -3143,6 +3119,10 @@
         },
         {
             "date": "2027-06-07",
+            "forecasted": true
+        },
+        {
+            "date": "2027-06-14",
             "forecasted": true
         }
     ]

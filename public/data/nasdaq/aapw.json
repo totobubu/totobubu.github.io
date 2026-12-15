@@ -9,14 +9,14 @@
         "underlying": "AAPL",
         "market": "NASDAQ",
         "currency": "USD",
-        "Update": "2026-12-12 19:15:28 KST",
-        "regularMarketPrice": 39.1999,
+        "Update": "2026-12-15 23:39:11 KST",
+        "regularMarketPrice": 38.1914,
         "englishName": "Roundhill AAPL WeeklyPay ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 10940,
-        "AvgVolume": 16047,
+        "Volume": 971,
+        "AvgVolume": 16076,
         "sharesOutstanding": null,
         "52Week": "33.02 - 44.65",
         "Yield": null,
@@ -28,16 +28,16 @@
         },
         "changes": {
             "regularMarketPrice": {
-                "value": 39.42,
+                "value": 39.1999,
                 "change": "down"
             },
             "Volume": {
-                "value": 11776,
+                "value": 10940,
                 "change": "down"
             },
             "AvgVolume": {
-                "value": 16215,
-                "change": "down"
+                "value": 16047,
+                "change": "up"
             }
         }
     },
@@ -3985,7 +3985,8 @@
         },
         {
             "date": "2026-12-14",
-            "expected": true
+            "expected": true,
+            "amount": 0.138
         },
         {
             "date": "2026-12-21",
@@ -4085,6 +4086,10 @@
         },
         {
             "date": "2027-06-07",
+            "forecasted": true
+        },
+        {
+            "date": "2027-06-14",
             "forecasted": true
         }
     ]
