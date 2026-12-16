@@ -1851,7 +1851,7 @@
             "dataPaths": ["data/nyse/aves.json"],
             "frequency": "분기",
             "group": "MJD",
-            "periods": []
+            "periods": ["5Y"]
         },
         {
             "symbol": "AVGO",
@@ -1945,7 +1945,7 @@
             "dataPaths": ["data/nyse/aviv.json"],
             "frequency": "분기",
             "group": "MJD",
-            "periods": []
+            "periods": ["5Y"]
         },
         {
             "symbol": "AVL",
@@ -1993,7 +1993,7 @@
             "koName": "아반티스 미국 대형 가치주 ETF",
             "logo": "logos/company/company-avantis.png",
             "dataPaths": ["data/nyse/avlv.json"],
-            "periods": []
+            "periods": ["5Y"]
         },
         {
             "symbol": "AVS",
@@ -6737,7 +6737,7 @@
             "koName": "디멘셔널 지방채 ETF",
             "logo": "logos/company/company-dimensional.png",
             "dataPaths": ["data/nyse/dfnm.json"],
-            "periods": ["1Y", "2Y", "3Y"],
+            "periods": ["1Y", "2Y", "3Y", "5Y"],
             "group": "FMD"
         },
         {
@@ -17280,7 +17280,7 @@
             "koName": "인베스코 미국 은행주 ETF",
             "logo": "logos/company/company-invesco.svg",
             "dataPaths": ["data/nyse/kbwb.json"],
-            "periods": ["5Y", "10Y"]
+            "periods": ["5Y", "10Y", "15Y"]
         },
         {
             "symbol": "KDP",
@@ -32599,7 +32599,7 @@
             "koName": "SPDR 미국 항공우주/방위산업 ETF",
             "logo": "logos/company/company-spdr.jpg",
             "dataPaths": ["data/nyse/xar.json"],
-            "periods": ["5Y", "10Y"]
+            "periods": ["5Y", "10Y", "15Y"]
         },
         {
             "symbol": "XBI",
