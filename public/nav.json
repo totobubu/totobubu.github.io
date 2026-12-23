@@ -5501,7 +5501,7 @@
             "koName": "USCF 구리지수 데일리 2배 ETF",
             "logo": "logos/company/company-uscf.png",
             "dataPaths": ["data/nyse/cpxr.json"],
-            "periods": ["6M"]
+            "periods": ["6M", "1Y"]
         },
         {
             "symbol": "CQQQ",
@@ -10753,7 +10753,7 @@
             "koName": "더 프리 마켓츠 ETF",
             "logo": null,
             "dataPaths": ["data/nyse/fmkt.json"],
-            "periods": ["6M"]
+            "periods": ["6M", "1Y"]
         },
         {
             "symbol": "FNCL",
@@ -11156,7 +11156,7 @@
             "koName": "퍼스트 트러스트 제한 만기 투자 등급 기업 ETF",
             "logo": "logos/company/company-first-trust.png",
             "dataPaths": ["data/nyse/fsig.json"],
-            "periods": ["1Y", "2Y", "3Y"],
+            "periods": ["1Y", "2Y", "3Y", "5Y"],
             "group": "JFD"
         },
         {
@@ -12459,8 +12459,8 @@
             "koName": "반에크 대체 자산 매니저 ETF",
             "logo": "logos/company/company-vaneck.png",
             "dataPaths": ["data/nyse/gpz.json"],
-            "periods": ["6M", "1Y"],
             "frequency": "매년",
+            "periods": [],
             "group": "D"
         },
         {
@@ -18235,7 +18235,7 @@
             "currency": "USD",
             "logo": "logos/company/company-peo.png",
             "dataPaths": ["data/nyse/lqpe.json"],
-            "periods": ["6M"]
+            "periods": ["6M", "1Y"]
         },
         {
             "symbol": "LRCX",
@@ -19682,7 +19682,7 @@
             "koName": "어드바이저셰어즈 북미 대마초 ETF",
             "logo": null,
             "dataPaths": ["data/nyse/msos.json"],
-            "periods": ["6M", "1Y", "3Y"]
+            "periods": ["6M", "1Y", "3Y", "5Y"]
         },
         {
             "symbol": "MSR",
@@ -20454,7 +20454,7 @@
             "koName": "노바타이드 플렉시블 얼로케이션 ETF",
             "logo": null,
             "dataPaths": ["data/nyse/nmbl.json"],
-            "periods": ["6M"]
+            "periods": ["6M", "1Y"]
         },
         {
             "symbol": "NOBL",
@@ -23060,7 +23060,7 @@
             "koName": "인베스코 탑 QQQ ETF",
             "logo": "logos/company/company-invesco.svg",
             "dataPaths": ["data/nasdaq/qbig.json"],
-            "periods": ["6M", "1Y"]
+            "periods": []
         },
         {
             "symbol": "QBTS",
@@ -25833,7 +25833,7 @@
             "currency": "USD",
             "logo": "logos/company/company-smart.png",
             "dataPaths": ["data/nyse/sgrt.json"],
-            "periods": ["6M"]
+            "periods": ["6M", "1Y"]
         },
         {
             "symbol": "SGVT",
@@ -27783,7 +27783,7 @@
             "currency": "USD",
             "logo": "logos/company/company-smart.png",
             "dataPaths": ["data/nyse/strn.json"],
-            "periods": ["6M"]
+            "periods": ["6M", "1Y"]
         },
         {
             "symbol": "STRV",
