@@ -9,14 +9,14 @@
         "underlying": "AVGO",
         "market": "NASDAQ",
         "currency": "USD",
-        "Update": "2026-12-22 10:16:03 KST",
-        "regularMarketPrice": 32.98,
+        "Update": "2026-12-23 08:43:39 KST",
+        "regularMarketPrice": 31.99,
         "englishName": "Roundhill AVGO WeeklyPay ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 44728,
-        "AvgVolume": 30312,
+        "Volume": 29907,
+        "AvgVolume": 30741,
         "sharesOutstanding": null,
         "52Week": "22.47 - 57.52",
         "Yield": null,
@@ -26,7 +26,20 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 32.98,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 44728,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 30312,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -3079,7 +3092,9 @@
             "high": 33.200001,
             "low": 32.181,
             "close": 32.98,
-            "volume": 46300
+            "volume": 46300,
+            "amount": 0.392,
+            "yield": 0.5901780704
         },
         {
             "date": "2026-12-28",

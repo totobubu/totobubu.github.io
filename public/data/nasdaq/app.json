@@ -9,16 +9,16 @@
         "underlying": null,
         "market": "NASDAQ",
         "currency": "USD",
-        "Update": "2026-12-22 10:16:03 KST",
-        "regularMarketPrice": 496.16,
+        "Update": "2026-12-23 08:43:39 KST",
+        "regularMarketPrice": 497.6,
         "englishName": "AppLovin Corporation",
         "earningsDate": "2026-11-04",
         "enterpriseValue": 164731125760,
-        "marketCap": 164388765696,
-        "Volume": 4793142,
-        "AvgVolume": 5359200,
+        "marketCap": 164865867776,
+        "Volume": 4716746,
+        "AvgVolume": 5383011,
         "sharesOutstanding": 301258338,
-        "52Week": "225.19 - 738.01",
+        "52Week": "225.19 - 737.0",
         "Yield": null,
         "dividendRate": null,
         "payoutRatio": 0,
@@ -26,7 +26,24 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 496.16,
+                "change": "up"
+            },
+            "marketCap": {
+                "value": 164388765696,
+                "change": "up"
+            },
+            "Volume": {
+                "value": 4793142,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 5359200,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -12821,7 +12838,8 @@
             "high": 502.299011,
             "low": 490.290009,
             "close": 496.160004,
-            "volume": 4928800
+            "volume": 4928800,
+            "marketCap": 164865867776
         }
     ]
 }

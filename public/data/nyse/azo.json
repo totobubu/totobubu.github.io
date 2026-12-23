@@ -9,15 +9,15 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-22 10:16:03 KST",
-        "regularMarketPrice": 2932.51,
+        "Update": "2026-12-23 08:43:39 KST",
+        "regularMarketPrice": 2967.84,
         "englishName": "AutoZone, Inc.",
         "earningsDate": "2026-12-08",
         "enterpriseValue": 59581796352,
-        "marketCap": 46726615040,
-        "Volume": 179294,
-        "AvgVolume": 228760,
-        "sharesOutstanding": 15934000,
+        "marketCap": 47163523072,
+        "Volume": 100473,
+        "AvgVolume": 219166,
+        "sharesOutstanding": 15891531,
         "52Week": "2730.65 - 3887.03",
         "Yield": null,
         "dividendRate": null,
@@ -37,7 +37,28 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 2932.51,
+                "change": "up"
+            },
+            "marketCap": {
+                "value": 46726615040,
+                "change": "up"
+            },
+            "Volume": {
+                "value": 179294,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 228760,
+                "change": "down"
+            },
+            "sharesOutstanding": {
+                "value": 15934000,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -80916,7 +80937,8 @@
             "high": 2947,
             "low": 2893.01001,
             "close": 2932.51001,
-            "volume": 179300
+            "volume": 179300,
+            "marketCap": 47163523072
         }
     ]
 }

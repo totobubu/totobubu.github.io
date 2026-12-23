@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-22 10:16:03 KST",
+        "Update": "2026-12-23 08:43:39 KST",
         "regularMarketPrice": 20.105,
         "englishName": "Invesco BulletShares 2028 Corporate Bond ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 1807490,
-        "AvgVolume": 788811,
+        "Volume": 1864964,
+        "AvgVolume": 810203,
         "sharesOutstanding": null,
         "52Week": "20.09 - 20.67",
         "Yield": null,
@@ -26,7 +26,16 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "Volume": {
+                "value": 1807490,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 788811,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -17049,30 +17058,32 @@
             "high": 20.110001,
             "low": 20.1,
             "close": 20.110001,
-            "volume": 1819300
+            "volume": 1819300,
+            "amount": 0.077,
+            "yield": 0.0483838862
         },
         {
-            "date": "2026-12-23",
+            "date": "2027-01-21",
             "forecasted": true
         },
         {
-            "date": "2027-01-22",
+            "date": "2027-02-19",
             "forecasted": true
         },
         {
-            "date": "2027-02-23",
+            "date": "2027-03-19",
             "forecasted": true
         },
         {
-            "date": "2027-03-23",
-            "forecasted": true
-        },
-        {
-            "date": "2027-04-23",
+            "date": "2027-04-21",
             "forecasted": true
         },
         {
             "date": "2027-05-21",
+            "forecasted": true
+        },
+        {
+            "date": "2027-06-21",
             "forecasted": true
         }
     ]

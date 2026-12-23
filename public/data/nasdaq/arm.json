@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NASDAQ",
         "currency": "USD",
-        "Update": "2026-12-22 10:16:03 KST",
-        "regularMarketPrice": 197.2,
+        "Update": "2026-12-23 08:43:39 KST",
+        "regularMarketPrice": 187.13,
         "englishName": "Arm Holdings plc",
         "earningsDate": "2027-02-03",
         "enterpriseValue": 207882993664,
-        "marketCap": 211003998208,
-        "Volume": 4415335,
-        "AvgVolume": 5887817,
+        "marketCap": 200229109760,
+        "Volume": 5444515,
+        "AvgVolume": 5841057,
         "sharesOutstanding": 1070000000,
         "52Week": "100.02 - 452.7",
         "Yield": null,
@@ -26,7 +26,24 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 197.2,
+                "change": "down"
+            },
+            "marketCap": {
+                "value": 211003998208,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 4415335,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 5887817,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -7349,7 +7366,8 @@
             "high": 199.690002,
             "low": 191.789993,
             "close": 197.199997,
-            "volume": 4446500
+            "volume": 4446500,
+            "marketCap": 200229109760
         }
     ]
 }

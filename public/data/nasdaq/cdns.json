@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NASDAQ",
         "currency": "USD",
-        "Update": "2026-12-22 10:16:03 KST",
-        "regularMarketPrice": 322.41,
+        "Update": "2026-12-23 08:43:39 KST",
+        "regularMarketPrice": 277.71,
         "englishName": "Cadence Design Systems, Inc.",
         "earningsDate": "2026-10-26",
         "enterpriseValue": 89731833856,
-        "marketCap": 88462540800,
-        "Volume": 1470648,
-        "AvgVolume": 2358890,
+        "marketCap": 76197789696,
+        "Volume": 3906002,
+        "AvgVolume": 2336209,
         "sharesOutstanding": 274379000,
         "52Week": "262.75 - 416.69",
         "Yield": null,
@@ -42,7 +42,24 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 322.41,
+                "change": "down"
+            },
+            "marketCap": {
+                "value": 88462540800,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 1470648,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 2358890,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -89600,7 +89617,8 @@
             "high": 326.26001,
             "low": 321.01001,
             "close": 322.410004,
-            "volume": 1471100
+            "volume": 1471100,
+            "marketCap": 76197789696
         }
     ]
 }

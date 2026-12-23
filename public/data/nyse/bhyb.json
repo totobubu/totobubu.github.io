@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-22 10:16:03 KST",
-        "regularMarketPrice": 51.9001,
+        "Update": "2026-12-23 08:43:39 KST",
+        "regularMarketPrice": 51.874,
         "englishName": "Xtrackers USD High Yield BB-B ex Financials ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 120,
-        "AvgVolume": 388161,
+        "Volume": 21,
+        "AvgVolume": 388158,
         "sharesOutstanding": null,
         "52Week": "51.76 - 54.9",
         "Yield": null,
@@ -26,7 +26,20 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 51.9001,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 120,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 388161,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -6405,30 +6418,32 @@
             "high": 51.900002,
             "low": 51.900002,
             "close": 51.900002,
-            "volume": 100
+            "volume": 100,
+            "amount": 0.388,
+            "yield": 0.0723314038
         },
         {
-            "date": "2026-12-31",
+            "date": "2027-01-21",
             "forecasted": true
         },
         {
-            "date": "2027-02-01",
+            "date": "2027-02-19",
             "forecasted": true
         },
         {
-            "date": "2027-03-01",
+            "date": "2027-03-19",
             "forecasted": true
         },
         {
-            "date": "2027-04-01",
+            "date": "2027-04-21",
             "forecasted": true
         },
         {
-            "date": "2027-04-30",
+            "date": "2027-05-21",
             "forecasted": true
         },
         {
-            "date": "2027-06-01",
+            "date": "2027-06-21",
             "forecasted": true
         }
     ]

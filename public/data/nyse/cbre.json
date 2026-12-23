@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-22 10:16:03 KST",
-        "regularMarketPrice": 135.37,
+        "Update": "2026-12-23 08:43:39 KST",
+        "regularMarketPrice": 136.43,
         "englishName": "CBRE Group, Inc.",
         "earningsDate": "2026-10-22",
         "enterpriseValue": 48818126848,
-        "marketCap": 39013126144,
-        "Volume": 1294061,
-        "AvgVolume": 2334296,
+        "marketCap": 39318614016,
+        "Volume": 1008999,
+        "AvgVolume": 2329596,
         "sharesOutstanding": 288196254,
         "52Week": "121.44 - 174.27",
         "Yield": null,
@@ -32,7 +32,24 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 135.37,
+                "change": "up"
+            },
+            "marketCap": {
+                "value": 39013126144,
+                "change": "up"
+            },
+            "Volume": {
+                "value": 1294061,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 2334296,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -50980,7 +50997,8 @@
             "high": 135.860001,
             "low": 134.220001,
             "close": 135.369995,
-            "volume": 1294100
+            "volume": 1294100,
+            "marketCap": 39318614016
         }
     ]
 }

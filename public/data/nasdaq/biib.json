@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NASDAQ",
         "currency": "USD",
-        "Update": "2026-12-22 10:16:03 KST",
-        "regularMarketPrice": 297.38,
+        "Update": "2026-12-23 08:43:39 KST",
+        "regularMarketPrice": 298.19,
         "englishName": "Biogen Inc.",
         "earningsDate": "2027-02-04",
         "enterpriseValue": 50456178688,
-        "marketCap": 43958779904,
-        "Volume": 982034,
-        "AvgVolume": 1370204,
+        "marketCap": 44078514176,
+        "Volume": 1077095,
+        "AvgVolume": 1368146,
         "sharesOutstanding": 147820223,
         "52Week": "160.36 - 310.84",
         "Yield": null,
@@ -37,7 +37,24 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 297.38,
+                "change": "up"
+            },
+            "marketCap": {
+                "value": 43958779904,
+                "change": "up"
+            },
+            "Volume": {
+                "value": 982034,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 1370204,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -79877,7 +79894,8 @@
             "high": 301.529999,
             "low": 296.329987,
             "close": 297.380005,
-            "volume": 982000
+            "volume": 982000,
+            "marketCap": 44078514176
         }
     ]
 }

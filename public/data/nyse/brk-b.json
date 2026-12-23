@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-22 10:16:03 KST",
-        "regularMarketPrice": 577.74,
+        "Update": "2026-12-23 08:43:39 KST",
+        "regularMarketPrice": 584.17,
         "englishName": "Berkshire Hathaway Inc.",
         "earningsDate": "2026-11-07",
         "enterpriseValue": -243573719040,
-        "marketCap": 1227419811840,
-        "Volume": 4262991,
-        "AvgVolume": 5013000,
+        "marketCap": 1241080397824,
+        "Volume": 3726845,
+        "AvgVolume": 5006895,
         "sharesOutstanding": 1403805594,
         "52Week": "464.01 - 596.92",
         "Yield": null,
@@ -32,7 +32,24 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 577.74,
+                "change": "up"
+            },
+            "marketCap": {
+                "value": 1227419811840,
+                "change": "up"
+            },
+            "Volume": {
+                "value": 4262991,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 5013000,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -69297,7 +69314,8 @@
             "high": 580.26001,
             "low": 574.799988,
             "close": 577.73999,
-            "volume": 4294300
+            "volume": 4294300,
+            "marketCap": 1241080397824
         }
     ]
 }

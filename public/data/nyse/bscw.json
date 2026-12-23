@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-22 10:16:03 KST",
-        "regularMarketPrice": 19.72,
+        "Update": "2026-12-23 08:43:39 KST",
+        "regularMarketPrice": 19.73,
         "englishName": "Invesco Bulletshares 2032 Corporate Bond ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 1370805,
-        "AvgVolume": 504414,
+        "Volume": 721625,
+        "AvgVolume": 522831,
         "sharesOutstanding": null,
         "52Week": "19.55 - 21.24",
         "Yield": null,
@@ -26,7 +26,20 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 19.72,
+                "change": "up"
+            },
+            "Volume": {
+                "value": 1370805,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 504414,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -8727,30 +8740,32 @@
             "high": 19.739901,
             "low": 19.709999,
             "close": 19.719999,
-            "volume": 1370805
+            "volume": 1370805,
+            "amount": 0.086,
+            "yield": 0.0541075078
         },
         {
-            "date": "2026-12-23",
+            "date": "2027-01-21",
             "forecasted": true
         },
         {
-            "date": "2027-01-22",
+            "date": "2027-02-19",
             "forecasted": true
         },
         {
-            "date": "2027-02-23",
+            "date": "2027-03-19",
             "forecasted": true
         },
         {
-            "date": "2027-03-23",
-            "forecasted": true
-        },
-        {
-            "date": "2027-04-23",
+            "date": "2027-04-21",
             "forecasted": true
         },
         {
             "date": "2027-05-21",
+            "forecasted": true
+        },
+        {
+            "date": "2027-06-21",
             "forecasted": true
         }
     ]

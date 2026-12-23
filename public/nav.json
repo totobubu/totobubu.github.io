@@ -6972,7 +6972,7 @@
             "logo": "logos/company/company-spdr.jpg",
             "dataPaths": ["data/nyse/dia.json"],
             "periods": ["1Y", "2Y", "3Y", "5Y", "10Y"],
-            "group": "AMN"
+            "group": "AND"
         },
         {
             "symbol": "DIHP",
@@ -7165,7 +7165,7 @@
             "logo": "logos/company/company-global.png",
             "dataPaths": ["data/nyse/djia.json"],
             "periods": ["1Y", "2Y", "3Y"],
-            "group": "MAM"
+            "group": "MAD"
         },
         {
             "symbol": "DKNG",
@@ -12055,7 +12055,7 @@
             "koName": "반에크 인도 성장주 ETF",
             "logo": "logos/company/company-vaneck.png",
             "dataPaths": ["data/nyse/glin.json"],
-            "periods": ["10Y"],
+            "periods": ["10Y", "15Y"],
             "group": "D"
         },
         {
@@ -12459,7 +12459,9 @@
             "koName": "반에크 대체 자산 매니저 ETF",
             "logo": "logos/company/company-vaneck.png",
             "dataPaths": ["data/nyse/gpz.json"],
-            "periods": ["6M"]
+            "periods": ["6M", "1Y"],
+            "frequency": "매년",
+            "group": "D"
         },
         {
             "symbol": "GRAB",
@@ -15809,7 +15811,7 @@
             "koName": "댄 아이브스 웨드부시 AI 혁명 ETF",
             "logo": "logos/nyse/dan.svg",
             "dataPaths": ["data/nyse/ives.json"],
-            "periods": ["6M"]
+            "periods": ["6M", "1Y"]
         },
         {
             "symbol": "IVLU",
@@ -17895,7 +17897,7 @@
             "company": "SPDR",
             "ipoDate": "2013-02-21",
             "frequency": "분기",
-            "group": "MJS",
+            "group": "MSD",
             "sharesOutstanding": false,
             "isin": "US78468R8043",
             "market": "NYSE",
@@ -18708,7 +18710,7 @@
             "company": "SPDR",
             "ipoDate": "2005-11-15",
             "frequency": "분기",
-            "group": "MJS",
+            "group": "MJD",
             "sharesOutstanding": false,
             "isin": "US78464A8210",
             "market": "NYSE",
@@ -20497,7 +20499,7 @@
             "koName": "반에크 온체인 이코노미 ETF",
             "logo": "logos/company/company-vaneck.png",
             "dataPaths": ["data/nyse/node.json"],
-            "periods": ["6M"]
+            "periods": ["6M", "1Y"]
         },
         {
             "symbol": "NOW",
@@ -22907,7 +22909,7 @@
             "company": "Invesco",
             "ipoDate": "2005-03-03",
             "frequency": "분기",
-            "group": "MJS",
+            "group": "MJD",
             "sharesOutstanding": false,
             "isin": "US46137V7385",
             "market": "NYSE",
@@ -24160,7 +24162,7 @@
             "koName": "반에크 희소금속 ETF",
             "logo": "logos/company/company-vaneck.png",
             "dataPaths": ["data/nyse/remx.json"],
-            "periods": ["10Y"],
+            "periods": ["10Y", "15Y"],
             "group": "D"
         },
         {
@@ -31397,7 +31399,7 @@
             "company": "Vanguard",
             "ipoDate": "2010-09-22",
             "frequency": "분기",
-            "group": "MJS",
+            "group": "MJD",
             "sharesOutstanding": false,
             "isin": "US92206C7305",
             "market": "NYSE",
@@ -31413,7 +31415,7 @@
             "company": "Vanguard",
             "ipoDate": "2010-09-22",
             "frequency": "분기",
-            "group": "MJS",
+            "group": "MJD",
             "sharesOutstanding": false,
             "isin": "US92206C6802",
             "market": "NYSE",
@@ -31429,7 +31431,7 @@
             "company": "Vanguard",
             "ipoDate": "2010-09-22",
             "frequency": "분기",
-            "group": "MJS",
+            "group": "MJD",
             "sharesOutstanding": false,
             "isin": "US92206C7149",
             "market": "NYSE",
@@ -31444,7 +31446,7 @@
             "symbol": "VOO",
             "company": "Vanguard",
             "frequency": "분기",
-            "group": "MJS",
+            "group": "MSD",
             "ipoDate": "2010-09-09",
             "sharesOutstanding": false,
             "isin": "US9229083632",
@@ -31833,7 +31835,7 @@
             "company": "Vanguard",
             "ipoDate": "2010-09-22",
             "frequency": "분기",
-            "group": "MJS",
+            "group": "MJD",
             "sharesOutstanding": false,
             "isin": "US92206C5994",
             "market": "NYSE",
@@ -32795,7 +32797,7 @@
             "company": "SPDR",
             "ipoDate": "1998-12-22",
             "frequency": "분기",
-            "group": "MJS",
+            "group": "MJD",
             "sharesOutstanding": false,
             "isin": "US81369Y5069",
             "market": "NYSE",
@@ -32922,7 +32924,7 @@
             "company": "SPDR",
             "ipoDate": "1998-12-22",
             "frequency": "분기",
-            "group": "MJS",
+            "group": "MJD",
             "sharesOutstanding": false,
             "isin": "US81369Y8865",
             "market": "NYSE",

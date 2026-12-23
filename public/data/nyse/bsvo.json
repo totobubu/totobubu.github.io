@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-22 10:16:03 KST",
-        "regularMarketPrice": 25.6543,
+        "Update": "2026-12-23 08:43:39 KST",
+        "regularMarketPrice": 25.6765,
         "englishName": "EA Bridgeway Omni Small-Cap Value ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 632097,
-        "AvgVolume": 379631,
+        "Volume": 573578,
+        "AvgVolume": 386839,
         "sharesOutstanding": null,
         "52Week": "23.18 - 30.2",
         "Yield": null,
@@ -26,7 +26,20 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 25.6543,
+                "change": "up"
+            },
+            "Volume": {
+                "value": 632097,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 379631,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -7618,7 +7631,9 @@
             "high": 25.735001,
             "low": 25.530001,
             "close": 25.653999,
-            "volume": 635600
+            "volume": 635600,
+            "amount": 0.464,
+            "yield": 0.0181143861
         }
     ]
 }

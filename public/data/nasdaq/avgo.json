@@ -9,17 +9,17 @@
         "underlying": null,
         "market": "NASDAQ",
         "currency": "USD",
-        "Update": "2026-12-22 10:16:03 KST",
-        "regularMarketPrice": 399.79,
+        "Update": "2026-12-23 08:43:39 KST",
+        "regularMarketPrice": 388.94,
         "englishName": "Broadcom Inc.",
         "earningsDate": "2027-03-03",
         "enterpriseValue": 1941359820800,
-        "marketCap": 1912585977856,
-        "Volume": 27677956,
-        "AvgVolume": 28925177,
+        "marketCap": 1860679761920,
+        "Volume": 24454247,
+        "AvgVolume": 29059117,
         "sharesOutstanding": 4783976303,
         "52Week": "278.0 - 495.0",
-        "Yield": 0.006679,
+        "Yield": 0.006865,
         "dividendRate": 2.88,
         "payoutRatio": 0.2793,
         "isin": "CA11134P1009",
@@ -32,7 +32,28 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 399.79,
+                "change": "down"
+            },
+            "marketCap": {
+                "value": 1912585977856,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 27677956,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 28925177,
+                "change": "up"
+            },
+            "Yield": {
+                "value": 0.006679,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -39718,7 +39739,9 @@
             "high": 403,
             "low": 389.829987,
             "close": 399.790009,
-            "volume": 28925500
+            "volume": 28925500,
+            "amount": 0.72,
+            "yield": 0.0084304614
         },
         {
             "date": "2027-03-19",
