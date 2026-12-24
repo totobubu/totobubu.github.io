@@ -6932,7 +6932,7 @@
             "symbol": "DHR",
             "ipoDate": "1978-12-29",
             "frequency": "분기",
-            "group": "MJS",
+            "group": "MJD",
             "sharesOutstanding": false,
             "isin": "US2358511028",
             "market": "NYSE",
@@ -11887,7 +11887,7 @@
             "dataPaths": ["data/nasdaq/gfs.json"],
             "frequency": "분기",
             "periods": [],
-            "group": "JS"
+            "group": "JSD"
         },
         {
             "symbol": "GGLL",
@@ -13155,7 +13155,7 @@
             "currency": "USD",
             "logo": "logos/company/company-unlimited.png",
             "dataPaths": ["data/nyse/hfeq.json"],
-            "periods": ["6M"]
+            "periods": ["6M", "1Y"]
         },
         {
             "symbol": "HFMF",
@@ -13168,7 +13168,7 @@
             "currency": "USD",
             "logo": "logos/company/company-unlimited.png",
             "dataPaths": ["data/nyse/hfmf.json"],
-            "periods": ["6M"]
+            "periods": ["6M", "1Y"]
         },
         {
             "symbol": "HFND",
@@ -24382,7 +24382,9 @@
             "koName": "디파이언스 로켓 랩 데일리 타겟 2배 롱 ETF",
             "logo": "logos/company/company-defiance.png",
             "dataPaths": ["data/nyse/rklx.json"],
-            "periods": ["6M"]
+            "periods": ["6M"],
+            "frequency": "매년",
+            "group": "D"
         },
         {
             "symbol": "RL",
@@ -28176,7 +28178,7 @@
             "company": "ProShares",
             "ipoDate": "2008-05-22",
             "frequency": "분기",
-            "group": "MJS",
+            "group": "MSD",
             "sharesOutstanding": false,
             "isin": "US74347B2016",
             "market": "NYSE",
@@ -28806,7 +28808,7 @@
             "currency": "USD",
             "logo": "logos/company/company-neos-funds.png",
             "dataPaths": ["data/nasdaq/tlti.json"],
-            "periods": ["1Y"],
+            "periods": ["1Y", "2Y"],
             "group": "JFD"
         },
         {
