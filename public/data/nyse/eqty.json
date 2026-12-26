@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-25 08:30:32 KST",
+        "Update": "2026-12-26 08:38:59 KST",
         "regularMarketPrice": 29.9355,
         "englishName": "Kovitz Core Equity ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
         "Volume": 1044,
-        "AvgVolume": 74163,
+        "AvgVolume": 73990,
         "sharesOutstanding": null,
         "52Week": "24.741 - 30.5",
         "Yield": null,
@@ -26,7 +26,12 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "AvgVolume": {
+                "value": 74163,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -8129,12 +8134,7 @@
         },
         {
             "date": "2026-12-24",
-            "forecasted": true,
-            "open": 29.879999,
-            "high": 29.955999,
-            "low": 29.879999,
-            "close": 29.936001,
-            "volume": 1000
+            "forecasted": true
         }
     ]
 }

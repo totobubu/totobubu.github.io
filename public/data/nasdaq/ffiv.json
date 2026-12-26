@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NASDAQ",
         "currency": "USD",
-        "Update": "2026-12-25 08:30:32 KST",
+        "Update": "2026-12-26 08:38:59 KST",
         "regularMarketPrice": 450.1,
         "englishName": "F5, Inc.",
         "earningsDate": "2026-10-27",
         "enterpriseValue": 24281991168,
         "marketCap": 25626933248,
         "Volume": 275192,
-        "AvgVolume": 1037515,
+        "AvgVolume": 1035087,
         "sharesOutstanding": 56936090,
         "52Week": "254.21 - 483.3",
         "Yield": null,
@@ -32,7 +32,12 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "AvgVolume": {
+                "value": 1037515,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -62302,7 +62307,8 @@
             "high": 454.690002,
             "low": 449.200012,
             "close": 450.100006,
-            "volume": 275200
+            "volume": 275200,
+            "marketCap": 25626933248
         }
     ]
 }

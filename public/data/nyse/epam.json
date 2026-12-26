@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-25 08:30:32 KST",
+        "Update": "2026-12-26 08:38:59 KST",
         "regularMarketPrice": 156.64,
         "englishName": "EPAM Systems, Inc.",
         "earningsDate": "2026-11-05",
         "enterpriseValue": 7174032384,
         "marketCap": 7992295424,
         "Volume": 161841,
-        "AvgVolume": 1151861,
+        "AvgVolume": 1130017,
         "sharesOutstanding": 51023335,
         "52Week": "73.06 - 222.53",
         "Yield": null,
@@ -26,7 +26,12 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "AvgVolume": {
+                "value": 1151861,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -33607,7 +33612,8 @@
             "high": 157.649994,
             "low": 155.389999,
             "close": 156.639999,
-            "volume": 161800
+            "volume": 161800,
+            "marketCap": 7992295424
         }
     ]
 }

@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-25 08:30:32 KST",
+        "Update": "2026-12-26 08:38:59 KST",
         "regularMarketPrice": 37.17,
         "englishName": "Chipotle Mexican Grill, Inc.",
         "earningsDate": "2027-02-02",
         "enterpriseValue": 51715588096,
         "marketCap": 47019118592,
         "Volume": 4287430,
-        "AvgVolume": 19204863,
+        "AvgVolume": 19061138,
         "sharesOutstanding": 1264975000,
         "52Week": "27.31 - 41.42",
         "Yield": null,
@@ -32,7 +32,12 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "AvgVolume": {
+                "value": 19204863,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -47313,7 +47318,8 @@
             "high": 37.599998,
             "low": 37,
             "close": 37.169998,
-            "volume": 4287400
+            "volume": 4287400,
+            "marketCap": 47019118592
         }
     ]
 }

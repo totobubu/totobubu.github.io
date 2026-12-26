@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-25 08:30:32 KST",
+        "Update": "2026-12-26 08:38:59 KST",
         "regularMarketPrice": 46.7045,
         "englishName": "WisdomTree Dynamic International Equity ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
         "Volume": 25546,
-        "AvgVolume": 107787,
+        "AvgVolume": 107477,
         "sharesOutstanding": null,
         "52Week": "42.5 - 47.87",
         "Yield": null,
@@ -26,7 +26,12 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "AvgVolume": {
+                "value": 107787,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -22020,16 +22025,11 @@
             "volume": 84236
         },
         {
-            "date": "2026-12-24",
-            "forecasted": true,
-            "open": 46.490002,
-            "high": 46.779999,
-            "low": 46.470001,
-            "close": 46.705002,
-            "volume": 25600
+            "date": "2027-03-25",
+            "forecasted": true
         },
         {
-            "date": "2027-03-25",
+            "date": "2027-06-25",
             "forecasted": true
         }
     ]

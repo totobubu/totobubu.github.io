@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-25 08:30:32 KST",
+        "Update": "2026-12-26 08:38:59 KST",
         "regularMarketPrice": 19.46,
         "englishName": "Carbon Collective Short Duration Green Bond ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
         "Volume": 455,
-        "AvgVolume": 4284,
+        "AvgVolume": 4276,
         "sharesOutstanding": null,
         "52Week": "18.8 - 21.98",
         "Yield": null,
@@ -26,7 +26,12 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "AvgVolume": {
+                "value": 4284,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -5492,15 +5497,6 @@
             "volume": 4431
         },
         {
-            "date": "2026-12-24",
-            "forecasted": true,
-            "open": 19.48,
-            "high": 19.48,
-            "low": 19.43,
-            "close": 19.459999,
-            "volume": 500
-        },
-        {
             "date": "2027-01-25",
             "forecasted": true
         },
@@ -5518,6 +5514,10 @@
         },
         {
             "date": "2027-05-25",
+            "forecasted": true
+        },
+        {
+            "date": "2027-06-25",
             "forecasted": true
         }
     ]

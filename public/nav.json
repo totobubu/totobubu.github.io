@@ -13155,7 +13155,9 @@
             "currency": "USD",
             "logo": "logos/company/company-unlimited.png",
             "dataPaths": ["data/nyse/hfeq.json"],
-            "periods": ["6M", "1Y"]
+            "periods": ["6M", "1Y"],
+            "frequency": "매년",
+            "group": "D"
         },
         {
             "symbol": "HFMF",
@@ -13168,7 +13170,9 @@
             "currency": "USD",
             "logo": "logos/company/company-unlimited.png",
             "dataPaths": ["data/nyse/hfmf.json"],
-            "periods": ["6M", "1Y"]
+            "periods": ["6M", "1Y"],
+            "frequency": "매년",
+            "group": "D"
         },
         {
             "symbol": "HFND",
@@ -13691,7 +13695,7 @@
             "symbol": "HUM",
             "ipoDate": "1981-12-31",
             "frequency": "분기",
-            "group": "MJS",
+            "group": "MJD",
             "sharesOutstanding": false,
             "isin": "US4448591028",
             "market": "NYSE",
@@ -16629,7 +16633,7 @@
             "koName": "디파이언스 드론 및 현대전 ETF",
             "logo": "logos/company/company-defiance.png",
             "dataPaths": ["data/nyse/jedi.json"],
-            "periods": ["6M", "1Y"]
+            "periods": []
         },
         {
             "symbol": "JEMA",
@@ -19853,7 +19857,7 @@
             "koName": "심플리파이 MBS ETF",
             "logo": "logos/company/company-simplify.png",
             "dataPaths": ["data/nyse/mtba.json"],
-            "periods": ["1Y", "2Y"],
+            "periods": ["1Y", "2Y", "3Y"],
             "group": "JFD"
         },
         {
@@ -24382,8 +24386,8 @@
             "koName": "디파이언스 로켓 랩 데일리 타겟 2배 롱 ETF",
             "logo": "logos/company/company-defiance.png",
             "dataPaths": ["data/nyse/rklx.json"],
-            "periods": ["6M"],
             "frequency": "매년",
+            "periods": [],
             "group": "D"
         },
         {
@@ -27282,7 +27286,7 @@
             "logo": "logos/company/company-sp.png",
             "dataPaths": ["data/nyse/spsk.json"],
             "periods": ["1Y", "2Y", "3Y", "5Y"],
-            "group": "AMJ"
+            "group": "AMD"
         },
         {
             "symbol": "SPSM",
@@ -27378,7 +27382,7 @@
             "logo": "logos/company/company-sp.png",
             "dataPaths": ["data/nyse/spus.json"],
             "periods": ["1Y", "2Y", "3Y", "5Y"],
-            "group": "MAM"
+            "group": "MAD"
         },
         {
             "symbol": "SPUU",

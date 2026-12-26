@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-25 08:30:32 KST",
+        "Update": "2026-12-26 08:38:59 KST",
         "regularMarketPrice": 43.94,
         "englishName": "Fidelity Total Bond ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
         "Volume": 2079371,
-        "AvgVolume": 4609639,
+        "AvgVolume": 4545031,
         "sharesOutstanding": null,
         "52Week": "43.11 - 46.68",
         "Yield": null,
@@ -26,7 +26,12 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "AvgVolume": {
+                "value": 4609639,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -24873,12 +24878,7 @@
         },
         {
             "date": "2026-12-24",
-            "forecasted": true,
-            "open": 43.93,
-            "high": 43.980999,
-            "low": 43.910999,
-            "close": 43.939999,
-            "volume": 2079400
+            "forecasted": true
         },
         {
             "date": "2027-01-27",

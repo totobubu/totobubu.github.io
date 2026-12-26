@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-25 08:30:32 KST",
+        "Update": "2026-12-26 08:38:59 KST",
         "regularMarketPrice": 68.73,
         "englishName": "Distillate U.S. Fundamental Stability & Value ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
         "Volume": 25655,
-        "AvgVolume": 94788,
+        "AvgVolume": 93925,
         "sharesOutstanding": null,
         "52Week": "56.6 - 72.39",
         "Yield": null,
@@ -26,7 +26,12 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "AvgVolume": {
+                "value": 94788,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -16503,7 +16508,9 @@
             "high": 68.75,
             "low": 68.360001,
             "close": 68.730003,
-            "volume": 25700
+            "volume": 25700,
+            "amount": 0.324,
+            "yield": 0.0153452309
         },
         {
             "date": "2027-03-24",

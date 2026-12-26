@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NASDAQ",
         "currency": "USD",
-        "Update": "2026-12-25 08:30:32 KST",
+        "Update": "2026-12-26 08:38:59 KST",
         "regularMarketPrice": 184.47,
         "englishName": "Charter Communications, Inc.",
         "earningsDate": "2027-01-29",
         "enterpriseValue": 149305376768,
         "marketCap": 33029640192,
         "Volume": 965625,
-        "AvgVolume": 3077593,
+        "AvgVolume": 3046207,
         "sharesOutstanding": 114454220,
         "52Week": "101.11 - 254.11",
         "Yield": null,
@@ -26,7 +26,12 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "AvgVolume": {
+                "value": 3077593,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -38381,7 +38386,8 @@
             "high": 185.660004,
             "low": 179.639999,
             "close": 184.470001,
-            "volume": 965600
+            "volume": 965600,
+            "marketCap": 33029640192
         }
     ]
 }

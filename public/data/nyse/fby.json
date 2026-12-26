@@ -9,14 +9,14 @@
         "underlying": "META",
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-25 08:30:32 KST",
+        "Update": "2026-12-26 08:38:59 KST",
         "regularMarketPrice": 8.689,
         "englishName": "YieldMax META Option Income Strategy ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
         "Volume": 30164,
-        "AvgVolume": 169707,
+        "AvgVolume": 165109,
         "sharesOutstanding": null,
         "52Week": "7.155 - 13.56",
         "Yield": null,
@@ -33,7 +33,12 @@
             ],
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "AvgVolume": {
+                "value": 169707,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -7168,7 +7173,9 @@
             "high": 8.744,
             "low": 8.66,
             "close": 8.689,
-            "volume": 30200
+            "volume": 30200,
+            "amount": 0.12,
+            "yield": 0.4716129032
         },
         {
             "date": "2026-12-31",

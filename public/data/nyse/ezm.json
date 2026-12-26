@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-25 08:30:32 KST",
+        "Update": "2026-12-26 08:38:59 KST",
         "regularMarketPrice": 73.07,
         "englishName": "WisdomTree U.S. MidCap Earnings Fund",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
         "Volume": 14235,
-        "AvgVolume": 30347,
+        "AvgVolume": 30341,
         "sharesOutstanding": null,
         "52Week": "65.31 - 77.87",
         "Yield": null,
@@ -32,7 +32,12 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "AvgVolume": {
+                "value": 30347,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -40520,16 +40525,11 @@
             "volume": 24400
         },
         {
-            "date": "2026-12-24",
-            "forecasted": true,
-            "open": 72.650002,
-            "high": 73.220001,
-            "low": 72.650002,
-            "close": 73.07,
-            "volume": 14200
+            "date": "2027-03-25",
+            "forecasted": true
         },
         {
-            "date": "2027-03-25",
+            "date": "2027-06-25",
             "forecasted": true
         }
     ]

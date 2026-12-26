@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-25 08:30:32 KST",
+        "Update": "2026-12-26 08:38:59 KST",
         "regularMarketPrice": 80.65,
         "englishName": "Carvana Co.",
         "earningsDate": "2026-10-28",
         "enterpriseValue": 61678862336,
         "marketCap": 88978006016,
         "Volume": 2322058,
-        "AvgVolume": 9147158,
+        "AvgVolume": 9117084,
         "sharesOutstanding": 722713745,
         "52Week": "54.464 - 97.378",
         "Yield": null,
@@ -37,7 +37,12 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "AvgVolume": {
+                "value": 9147158,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -21818,7 +21823,8 @@
             "high": 82,
             "low": 80.589996,
             "close": 80.650002,
-            "volume": 2322100
+            "volume": 2322100,
+            "marketCap": 88978006016
         }
     ]
 }

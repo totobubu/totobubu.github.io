@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-25 08:30:32 KST",
+        "Update": "2026-12-26 08:38:59 KST",
         "regularMarketPrice": 49.97,
         "englishName": "Fidelity Low Duration Bond Factor ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
         "Volume": 57345,
-        "AvgVolume": 261561,
+        "AvgVolume": 260692,
         "sharesOutstanding": null,
         "52Week": "49.73 - 50.45",
         "Yield": null,
@@ -26,7 +26,12 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "AvgVolume": {
+                "value": 261561,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -17364,12 +17369,7 @@
         },
         {
             "date": "2026-12-24",
-            "forecasted": true,
-            "open": 49.950001,
-            "high": 49.970001,
-            "low": 49.950001,
-            "close": 49.970001,
-            "volume": 57300
+            "forecasted": true
         },
         {
             "date": "2027-01-27",

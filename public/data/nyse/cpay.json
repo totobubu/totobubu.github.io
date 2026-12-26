@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-25 08:30:32 KST",
+        "Update": "2026-12-26 08:38:59 KST",
         "regularMarketPrice": 470.85,
         "englishName": "Corpay, Inc.",
         "earningsDate": "2026-11-04",
         "enterpriseValue": 38742904832,
         "marketCap": 30121136128,
         "Volume": 318376,
-        "AvgVolume": 561626,
+        "AvgVolume": 559812,
         "sharesOutstanding": 63971827,
         "52Week": "281.16 - 479.53",
         "Yield": null,
@@ -26,7 +26,12 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "AvgVolume": {
+                "value": 561626,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -36228,7 +36233,8 @@
             "high": 471.690002,
             "low": 466.820007,
             "close": 470.850006,
-            "volume": 318400
+            "volume": 318400,
+            "marketCap": 30121136128
         }
     ]
 }

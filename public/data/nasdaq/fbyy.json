@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NASDAQ",
         "currency": "USD",
-        "Update": "2026-12-25 08:30:32 KST",
+        "Update": "2026-12-26 08:38:59 KST",
         "regularMarketPrice": 9.595,
         "englishName": "GraniteShares YieldBOOST META ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
         "Volume": 204,
-        "AvgVolume": 1107,
+        "AvgVolume": 1123,
         "sharesOutstanding": null,
         "52Week": "9.48 - 20.26",
         "Yield": null,
@@ -26,7 +26,12 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "AvgVolume": {
+                "value": 1107,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -2584,6 +2589,10 @@
         },
         {
             "date": "2027-06-18",
+            "forecasted": true
+        },
+        {
+            "date": "2027-06-25",
             "forecasted": true
         }
     ]

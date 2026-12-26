@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-25 08:30:32 KST",
+        "Update": "2026-12-26 08:38:59 KST",
         "regularMarketPrice": 33.86,
         "englishName": "Capital Group Global Equity ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
         "Volume": 369081,
-        "AvgVolume": 728617,
+        "AvgVolume": 729295,
         "sharesOutstanding": null,
         "52Week": "29.39 - 36.076",
         "Yield": null,
@@ -26,7 +26,12 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "AvgVolume": {
+                "value": 728617,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -5043,12 +5048,7 @@
         },
         {
             "date": "2026-12-24",
-            "forecasted": true,
-            "open": 33.68,
-            "high": 33.889999,
-            "low": 33.650002,
-            "close": 33.860001,
-            "volume": 369100
+            "forecasted": true
         }
     ]
 }

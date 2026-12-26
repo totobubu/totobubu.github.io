@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NASDAQ",
         "currency": "USD",
-        "Update": "2026-12-25 08:30:32 KST",
+        "Update": "2026-12-26 08:38:59 KST",
         "regularMarketPrice": 81.62,
         "englishName": "DexCom, Inc.",
         "earningsDate": "2026-10-29",
         "enterpriseValue": 30015254528,
         "marketCap": 30440253440,
         "Volume": 1535153,
-        "AvgVolume": 5123569,
+        "AvgVolume": 5117922,
         "sharesOutstanding": 372950922,
         "52Week": "56.72 - 92.59",
         "Yield": null,
@@ -32,7 +32,12 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "AvgVolume": {
+                "value": 5123569,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -49085,7 +49090,8 @@
             "high": 81.949997,
             "low": 80.25,
             "close": 81.620003,
-            "volume": 1535200
+            "volume": 1535200,
+            "marketCap": 30440253440
         }
     ]
 }

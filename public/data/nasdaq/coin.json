@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NASDAQ",
         "currency": "USD",
-        "Update": "2026-12-25 08:30:32 KST",
+        "Update": "2026-12-26 08:38:59 KST",
         "regularMarketPrice": 101.72,
         "englishName": "Coinbase Global, Inc.",
         "earningsDate": "2026-10-29",
         "enterpriseValue": 24996538368,
         "marketCap": 26931736576,
         "Volume": 5863513,
-        "AvgVolume": 9095126,
+        "AvgVolume": 9088771,
         "sharesOutstanding": 223729527,
         "52Week": "84.7 - 263.07",
         "Yield": null,
@@ -26,7 +26,12 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "AvgVolume": {
+                "value": 9095126,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -12847,7 +12852,8 @@
             "high": 102.959999,
             "low": 99.059998,
             "close": 101.720001,
-            "volume": 5863500
+            "volume": 5863500,
+            "marketCap": 26931736576
         }
     ]
 }

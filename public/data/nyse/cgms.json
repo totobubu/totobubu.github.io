@@ -9,16 +9,16 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-25 08:30:32 KST",
+        "Update": "2026-12-26 08:38:59 KST",
         "regularMarketPrice": 26.11,
         "englishName": "Capital Group U.S. Multi-Sector Income ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
         "Volume": 798106,
-        "AvgVolume": 1620357,
+        "AvgVolume": 1617658,
         "sharesOutstanding": null,
-        "52Week": "26.0901 - 27.85",
+        "52Week": "26.09 - 27.85",
         "Yield": null,
         "dividendRate": null,
         "payoutRatio": null,
@@ -26,7 +26,12 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "AvgVolume": {
+                "value": 1620357,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -8475,30 +8480,32 @@
             "high": 26.120001,
             "low": 26.09,
             "close": 26.110001,
-            "volume": 798100
+            "volume": 798100,
+            "amount": 0.188,
+            "yield": 0.0650574713
         },
         {
-            "date": "2026-12-30",
+            "date": "2027-01-22",
             "forecasted": true
         },
         {
-            "date": "2027-01-29",
+            "date": "2027-02-24",
             "forecasted": true
         },
         {
-            "date": "2027-02-26",
+            "date": "2027-03-24",
             "forecasted": true
         },
         {
-            "date": "2027-03-26",
+            "date": "2027-04-23",
             "forecasted": true
         },
         {
-            "date": "2027-04-28",
+            "date": "2027-05-24",
             "forecasted": true
         },
         {
-            "date": "2027-05-28",
+            "date": "2027-06-24",
             "forecasted": true
         }
     ]

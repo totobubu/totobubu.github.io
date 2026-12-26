@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NASDAQ",
         "currency": "USD",
-        "Update": "2026-12-25 08:30:32 KST",
+        "Update": "2026-12-26 08:38:59 KST",
         "regularMarketPrice": 27.36,
         "englishName": "Comcast Corporation",
         "earningsDate": "2027-01-28",
         "enterpriseValue": 177063526400,
         "marketCap": 97155530752,
         "Volume": 9873806,
-        "AvgVolume": 30787096,
+        "AvgVolume": 30280303,
         "sharesOutstanding": 3541561960,
         "52Week": "20.48 - 32.86",
         "Yield": 0.048246,
@@ -92,7 +92,12 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "AvgVolume": {
+                "value": 30787096,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -15916,7 +15921,7 @@
             "close": 1.0864200592041016,
             "volume": 1609875,
             "amount": 0.0001,
-            "yield": 0.0000915254,
+            "yield": 9.15254e-5,
             "marketCap": 4001026648,
             "amountOriginal": 0.607298,
             "amountSplitAdjustments": [

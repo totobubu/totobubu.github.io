@@ -9,14 +9,14 @@
         "underlying": "NVDA",
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-25 08:30:32 KST",
+        "Update": "2026-12-26 08:38:59 KST",
         "regularMarketPrice": 35.1881,
         "englishName": "YieldMax Short NVDA Option Income Strategy ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
         "Volume": 2089,
-        "AvgVolume": 13501,
+        "AvgVolume": 13504,
         "sharesOutstanding": null,
         "52Week": "29.71 - 53.299",
         "Yield": null,
@@ -39,7 +39,12 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "AvgVolume": {
+                "value": 13501,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -5322,7 +5327,9 @@
             "high": 35.240002,
             "low": 34.896,
             "close": 35.188,
-            "volume": 2100
+            "volume": 2100,
+            "amount": 0.391,
+            "yield": 0.523203716
         },
         {
             "date": "2026-12-31",

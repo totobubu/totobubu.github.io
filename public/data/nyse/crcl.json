@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-25 08:30:32 KST",
+        "Update": "2026-12-26 08:38:59 KST",
         "regularMarketPrice": 47.91,
         "englishName": "Circle Internet Group",
         "earningsDate": "2026-11-04",
         "enterpriseValue": 10610154496,
         "marketCap": 12291459072,
         "Volume": 6438938,
-        "AvgVolume": 10300507,
+        "AvgVolume": 10225515,
         "sharesOutstanding": 237492044,
         "52Week": "39.22 - 140.0",
         "Yield": null,
@@ -26,7 +26,12 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "AvgVolume": {
+                "value": 10300507,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -3476,7 +3481,8 @@
             "high": 48.689999,
             "low": 47.18,
             "close": 47.91,
-            "volume": 6438900
+            "volume": 6438900,
+            "marketCap": 12291459072
         }
     ]
 }

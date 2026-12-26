@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-25 08:30:32 KST",
+        "Update": "2026-12-26 08:38:59 KST",
         "regularMarketPrice": 84.21,
         "englishName": "WisdomTree International SmallCap Dividend Fund",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
         "Volume": 5891,
-        "AvgVolume": 28125,
+        "AvgVolume": 27960,
         "sharesOutstanding": null,
         "52Week": "78.92 - 90.19",
         "Yield": null,
@@ -26,7 +26,12 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "AvgVolume": {
+                "value": 28125,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -41484,16 +41489,11 @@
             "volume": 17513
         },
         {
-            "date": "2026-12-24",
-            "forecasted": true,
-            "open": 83.510002,
-            "high": 84.209999,
-            "low": 83.910004,
-            "close": 84.209999,
-            "volume": 5891
+            "date": "2027-03-25",
+            "forecasted": true
         },
         {
-            "date": "2027-03-25",
+            "date": "2027-06-25",
             "forecasted": true
         }
     ]

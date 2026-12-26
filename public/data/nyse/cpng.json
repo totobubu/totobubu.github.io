@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-25 08:30:32 KST",
+        "Update": "2026-12-26 08:38:59 KST",
         "regularMarketPrice": 18.44,
         "englishName": "Coupang, Inc.",
         "earningsDate": "2026-11-03",
         "enterpriseValue": 32662968320,
         "marketCap": 33049968640,
         "Volume": 4139700,
-        "AvgVolume": 15325533,
+        "AvgVolume": 15203198,
         "sharesOutstanding": 1634494648,
         "52Week": "13.35 - 25.38",
         "Yield": null,
@@ -26,7 +26,12 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "AvgVolume": {
+                "value": 15325533,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -13053,7 +13058,8 @@
             "high": 18.475,
             "low": 18.139999,
             "close": 18.440001,
-            "volume": 4139700
+            "volume": 4139700,
+            "marketCap": 33049968640
         }
     ]
 }

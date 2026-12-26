@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NASDAQ",
         "currency": "USD",
-        "Update": "2026-12-25 08:30:32 KST",
+        "Update": "2026-12-26 08:38:59 KST",
         "regularMarketPrice": 17.7,
         "englishName": "DraftKings Inc.",
         "earningsDate": "2026-11-05",
         "enterpriseValue": 10002038784,
         "marketCap": 8819752960,
         "Volume": 5580677,
-        "AvgVolume": 14709165,
+        "AvgVolume": 14472893,
         "sharesOutstanding": 498291090,
         "52Week": "15.405 - 36.98",
         "Yield": null,
@@ -26,7 +26,12 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "AvgVolume": {
+                "value": 14709165,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -16738,7 +16743,8 @@
             "high": 17.705,
             "low": 17.15,
             "close": 17.700001,
-            "volume": 5580700
+            "volume": 5580700,
+            "marketCap": 8819752960
         }
     ]
 }

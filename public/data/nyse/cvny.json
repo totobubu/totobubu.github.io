@@ -9,14 +9,14 @@
         "underlying": "CVNA",
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-25 08:30:32 KST",
+        "Update": "2026-12-26 08:38:59 KST",
         "regularMarketPrice": 18.91,
         "englishName": "YieldMax CVNA Option Income Strategy ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
         "Volume": 4858,
-        "AvgVolume": 26363,
+        "AvgVolume": 26287,
         "sharesOutstanding": null,
         "52Week": "15.63 - 40.25",
         "Yield": null,
@@ -33,7 +33,12 @@
             ],
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "AvgVolume": {
+                "value": 26363,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -4064,7 +4069,9 @@
             "high": 18.99,
             "low": 18.85,
             "close": 18.91,
-            "volume": 4900
+            "volume": 4900,
+            "amount": 0.313,
+            "yield": 0.868132626
         },
         {
             "date": "2026-12-31",

@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-25 08:30:32 KST",
+        "Update": "2026-12-26 08:38:59 KST",
         "regularMarketPrice": 76.37,
         "englishName": "Deckers Outdoor Corporation",
         "earningsDate": "2026-10-22",
         "enterpriseValue": 9523664896,
         "marketCap": 10193866752,
         "Volume": 1726023,
-        "AvgVolume": 3809742,
+        "AvgVolume": 3796649,
         "sharesOutstanding": 133479987,
         "52Week": "71.44 - 122.29",
         "Yield": null,
@@ -37,7 +37,12 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "AvgVolume": {
+                "value": 3809742,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -75150,7 +75155,8 @@
             "high": 76.68,
             "low": 75.099998,
             "close": 76.370003,
-            "volume": 1726000
+            "volume": 1726000,
+            "marketCap": 10193866752
         }
     ]
 }

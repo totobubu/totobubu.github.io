@@ -9,14 +9,14 @@
         "underlying": "COIN",
         "market": "NASDAQ",
         "currency": "USD",
-        "Update": "2026-12-25 08:30:32 KST",
+        "Update": "2026-12-26 08:38:59 KST",
         "regularMarketPrice": 9.5808,
         "englishName": "GraniteShares YieldBOOST COIN ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
         "Volume": 13288,
-        "AvgVolume": 21653,
+        "AvgVolume": 21600,
         "sharesOutstanding": null,
         "52Week": "9.35 - 51.36",
         "Yield": null,
@@ -32,7 +32,12 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "AvgVolume": {
+                "value": 21653,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -3098,7 +3103,9 @@
             "high": 9.605,
             "low": 9.55,
             "close": 9.581,
-            "volume": 13300
+            "volume": 13300,
+            "amount": 0.075,
+            "yield": 0.8682303665
         },
         {
             "date": "2026-12-28",
@@ -3198,6 +3205,10 @@
         },
         {
             "date": "2027-06-18",
+            "forecasted": true
+        },
+        {
+            "date": "2027-06-25",
             "forecasted": true
         }
     ]

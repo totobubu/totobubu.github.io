@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-25 08:30:32 KST",
+        "Update": "2026-12-26 08:38:59 KST",
         "regularMarketPrice": 202.91,
         "englishName": "Expeditors International of Washington, Inc.",
         "earningsDate": "2027-02-16",
         "enterpriseValue": 25683523584,
         "marketCap": 26197846016,
         "Volume": 237468,
-        "AvgVolume": 1276630,
+        "AvgVolume": 1267328,
         "sharesOutstanding": 129110669,
         "52Week": "129.59 - 209.38",
         "Yield": 0.007787,
@@ -57,7 +57,12 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "AvgVolume": {
+                "value": 1276630,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -96402,7 +96407,8 @@
             "high": 203.729996,
             "low": 201.550003,
             "close": 202.910004,
-            "volume": 237500
+            "volume": 237500,
+            "marketCap": 26197846016
         }
     ]
 }
