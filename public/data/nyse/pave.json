@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-26 08:38:59 KST",
-        "regularMarketPrice": 53.46,
+        "Update": "2026-12-29 11:28:11 KST",
+        "regularMarketPrice": 53.54,
         "englishName": "Global X U.S. Infrastructure Development ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 820887,
-        "AvgVolume": 1813985,
+        "Volume": 1151851,
+        "AvgVolume": 1823338,
         "sharesOutstanding": null,
         "52Week": "47.77 - 60.43",
         "Yield": null,
@@ -26,7 +26,20 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 53.46,
+                "change": "up"
+            },
+            "Volume": {
+                "value": 820887,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 1813985,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -18766,15 +18779,6 @@
             "volume": 2291721
         },
         {
-            "date": "2026-06-26",
-            "forecasted": true,
-            "open": 59.5,
-            "high": 59.5,
-            "low": 58.724998,
-            "close": 58.84,
-            "volume": 2004204
-        },
-        {
             "date": "2026-06-29",
             "open": 58.830002,
             "high": 58.939999,
@@ -19783,6 +19787,10 @@
             "low": 53.145,
             "close": 53.459999,
             "volume": 820887
+        },
+        {
+            "date": "2027-06-29",
+            "forecasted": true
         }
     ]
 }

@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NASDAQ",
         "currency": "USD",
-        "Update": "2026-12-26 08:38:59 KST",
-        "regularMarketPrice": 22.6201,
+        "Update": "2026-12-29 11:28:11 KST",
+        "regularMarketPrice": 22.5225,
         "englishName": "The 3D Printing ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 2652,
-        "AvgVolume": 6766,
+        "Volume": 10283,
+        "AvgVolume": 6806,
         "sharesOutstanding": null,
         "52Week": "19.822 - 26.65",
         "Yield": null,
@@ -26,7 +26,20 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 22.6201,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 2652,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 6766,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -933,7 +946,7 @@
             "low": 21.385000228881836,
             "close": 21.43000030517578,
             "volume": 2900,
-            "yield": 0.0000463177
+            "yield": 4.63177e-5
         },
         {
             "date": "2016-12-29",
@@ -11013,7 +11026,7 @@
             "low": 34.150001525878906,
             "close": 34.41999816894531,
             "volume": 91000,
-            "yield": 0.0000290613
+            "yield": 2.90613e-5
         },
         {
             "date": "2021-12-30",
@@ -21052,7 +21065,9 @@
             "high": 22.739,
             "low": 22.620001,
             "close": 22.620001,
-            "volume": 2700
+            "volume": 2700,
+            "amount": 0.118,
+            "yield": 0.0129188713
         }
     ]
 }

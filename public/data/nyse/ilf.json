@@ -9,17 +9,17 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-26 08:38:59 KST",
-        "regularMarketPrice": 29.87,
+        "Update": "2026-12-29 11:28:11 KST",
+        "regularMarketPrice": 29.8,
         "englishName": "iShares Latin America 40 ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 490314,
-        "AvgVolume": 2541847,
+        "Volume": 1153137,
+        "AvgVolume": 2559674,
         "sharesOutstanding": 47750000,
         "52Week": "28.32 - 38.5",
-        "Yield": 0.022096,
+        "Yield": 0.022148,
         "dividendRate": null,
         "payoutRatio": null,
         "isin": "US4642873909",
@@ -32,7 +32,24 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 29.87,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 490314,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 2541847,
+                "change": "up"
+            },
+            "Yield": {
+                "value": 0.022096,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -56938,10 +56955,6 @@
             "volume": 490314
         },
         {
-            "date": "2026-12-29",
-            "forecasted": true
-        },
-        {
             "date": "2027-01-05",
             "forecasted": true
         },
@@ -57039,6 +57052,10 @@
         },
         {
             "date": "2027-06-22",
+            "forecasted": true
+        },
+        {
+            "date": "2027-06-29",
             "forecasted": true
         }
     ]

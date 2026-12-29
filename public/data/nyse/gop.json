@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-26 08:38:59 KST",
-        "regularMarketPrice": 41.0999,
+        "Update": "2026-12-29 11:28:11 KST",
+        "regularMarketPrice": 41.134,
         "englishName": "Subversive Congressional Republicans Trading ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 10664,
-        "AvgVolume": 7823,
+        "Volume": 9655,
+        "AvgVolume": 7770,
         "sharesOutstanding": null,
         "52Week": "36.28 - 46.0",
         "Yield": null,
@@ -26,7 +26,20 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 41.0999,
+                "change": "up"
+            },
+            "Volume": {
+                "value": 10664,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 7823,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -7828,7 +7841,9 @@
             "high": 41.187,
             "low": 40.759998,
             "close": 41.099998,
-            "volume": 10700
+            "volume": 10700,
+            "amount": 0.178,
+            "yield": 0.0105004912
         }
     ]
 }

@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-26 08:38:59 KST",
-        "regularMarketPrice": 88.57,
+        "Update": "2026-12-29 11:28:11 KST",
+        "regularMarketPrice": 88.29,
         "englishName": "JPMorgan Active Growth ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 275186,
-        "AvgVolume": 754085,
+        "Volume": 682503,
+        "AvgVolume": 760088,
         "sharesOutstanding": null,
         "52Week": "79.26 - 99.73",
         "Yield": null,
@@ -26,7 +26,20 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 88.57,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 275186,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 754085,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -8828,10 +8841,6 @@
             "volume": 275186
         },
         {
-            "date": "2026-12-29",
-            "forecasted": true
-        },
-        {
             "date": "2027-01-05",
             "forecasted": true
         },
@@ -8929,6 +8938,10 @@
         },
         {
             "date": "2027-06-22",
+            "forecasted": true
+        },
+        {
+            "date": "2027-06-29",
             "forecasted": true
         }
     ]

@@ -42,7 +42,7 @@
             "koName": "그래닛셰어즈 애플 데일리 2배 롱 ETF",
             "logo": "logos/company/company-graniteshares.png",
             "dataPaths": ["data/nyse/aapb.json"],
-            "periods": ["6M", "1Y"]
+            "periods": ["6M", "1Y", "3Y"]
         },
         {
             "symbol": "AAPD",
@@ -289,7 +289,7 @@
             "koName": "미국 고객 만족 지수 ETF",
             "logo": "logos/company/company-american.png",
             "dataPaths": ["data/nyse/acsi.json"],
-            "periods": [],
+            "periods": ["10Y"],
             "group": "D"
         },
         {
@@ -546,7 +546,7 @@
             "koName": "글로벌엑스 고령화 ETF",
             "logo": "logos/company/company-global.png",
             "dataPaths": ["data/nyse/agng.json"],
-            "periods": ["6M", "1Y", "3Y", "5Y"],
+            "periods": ["6M", "1Y", "3Y", "5Y", "10Y"],
             "frequency": "매년",
             "group": "JD"
         },
@@ -1513,7 +1513,7 @@
             "koName": "글로벌엑스 MSCI 아르헨티나 ETF",
             "logo": "logos/company/company-global.png",
             "dataPaths": ["data/nyse/argt.json"],
-            "periods": ["6M", "1Y", "3Y", "5Y", "10Y"],
+            "periods": ["6M", "1Y", "3Y", "5Y", "10Y", "15Y"],
             "frequency": "매년",
             "group": "JD"
         },
@@ -1602,7 +1602,7 @@
             "currency": "USD",
             "logo": "logos/company/company-ark.png",
             "dataPaths": ["data/nasdaq/arkt.json"],
-            "periods": ["6M"]
+            "periods": ["6M", "1Y"]
         },
         {
             "symbol": "ARKW",
@@ -3422,7 +3422,7 @@
             "koName": "글로벌엑스 로봇공학 AI ETF",
             "logo": "logos/company/company-global.png",
             "dataPaths": ["data/nyse/botz.json"],
-            "periods": [],
+            "periods": ["10Y"],
             "group": "JD"
         },
         {
@@ -4145,7 +4145,7 @@
             "koName": "글로벌엑스 S&P 500 가톨릭 가치주 ETF",
             "logo": "logos/company/company-global.png",
             "dataPaths": ["data/nyse/cath.json"],
-            "periods": [],
+            "periods": ["10Y"],
             "group": "JD"
         },
         {
@@ -4553,7 +4553,7 @@
             "koName": "캐피탈그룹 국제 주식 ETF",
             "logo": "logos/company/company-capital.png",
             "dataPaths": ["data/nyse/cgie.json"],
-            "periods": ["6M", "1Y"]
+            "periods": ["6M", "1Y", "3Y"]
         },
         {
             "symbol": "CGMM",
@@ -5398,7 +5398,7 @@
             "koName": "PACER 캐시 카우 100 ETF",
             "logo": "logos/company/company-pacer.svg",
             "dataPaths": ["data/nyse/cowz.json"],
-            "periods": ["5Y"]
+            "periods": ["5Y", "10Y"]
         },
         {
             "symbol": "COYY",
@@ -8465,7 +8465,7 @@
             "koName": "글로벌엑스 신흥시장 그레이트 컨슈머 ETF",
             "logo": "logos/company/company-global.png",
             "dataPaths": ["data/nyse/emc.json"],
-            "periods": ["6M", "1Y"]
+            "periods": ["6M", "1Y", "3Y"]
         },
         {
             "symbol": "EMCS",
@@ -9679,7 +9679,7 @@
             "koName": "그래닛셰어즈 메타 데일리 2배 롱 ETF",
             "logo": "logos/company/company-graniteshares.png",
             "dataPaths": ["data/nyse/fbl.json"],
-            "periods": ["6M", "1Y"]
+            "periods": ["6M", "1Y", "3Y"]
         },
         {
             "symbol": "FBND",
@@ -12222,7 +12222,7 @@
             "koName": "글로벌엑스 금 채광 ETF",
             "logo": "logos/company/company-global.png",
             "dataPaths": ["data/nyse/goex.json"],
-            "periods": ["10Y"],
+            "periods": ["10Y", "15Y"],
             "group": "JD"
         },
         {
@@ -12489,7 +12489,7 @@
             "koName": "글로벌엑스 MSCI 그리스 ETF",
             "logo": "logos/company/company-global.png",
             "dataPaths": ["data/nyse/grek.json"],
-            "periods": ["6M", "1Y", "3Y", "5Y", "10Y"],
+            "periods": ["6M", "1Y", "3Y", "5Y", "10Y", "15Y"],
             "frequency": "매년",
             "group": "JD"
         },
@@ -12742,7 +12742,7 @@
             "currency": "USD",
             "logo": "logos/company/company-flexshares.png",
             "dataPaths": ["data/nyse/gunr.json"],
-            "periods": ["5Y", "10Y"]
+            "periods": ["5Y", "10Y", "15Y"]
         },
         {
             "symbol": "GUSA",
@@ -13155,8 +13155,8 @@
             "currency": "USD",
             "logo": "logos/company/company-unlimited.png",
             "dataPaths": ["data/nyse/hfeq.json"],
-            "periods": ["6M", "1Y"],
             "frequency": "매년",
+            "periods": [],
             "group": "D"
         },
         {
@@ -13170,8 +13170,8 @@
             "currency": "USD",
             "logo": "logos/company/company-unlimited.png",
             "dataPaths": ["data/nyse/hfmf.json"],
-            "periods": ["6M", "1Y"],
             "frequency": "매년",
+            "periods": [],
             "group": "D"
         },
         {
@@ -13871,7 +13871,7 @@
             "koName": "엑스트레커 하이일드 채권 ETF",
             "logo": "logos/company/company-xtrackers.png",
             "dataPaths": ["data/nyse/hylb.json"],
-            "periods": ["1Y", "2Y", "3Y", "5Y"],
+            "periods": ["1Y", "2Y", "3Y", "5Y", "10Y"],
             "group": "FMD"
         },
         {
@@ -17632,7 +17632,7 @@
             "koName": "글로벌엑스 양심적 기업 ETF",
             "logo": "logos/company/company-global.png",
             "dataPaths": ["data/nyse/krma.json"],
-            "periods": ["6M", "1Y", "3Y", "5Y"],
+            "periods": ["6M", "1Y", "3Y", "5Y", "10Y"],
             "frequency": "매년",
             "group": "JD"
         },
@@ -19030,7 +19030,7 @@
             "koName": "글로벌엑스 밀레니얼 소비자 ETF",
             "logo": "logos/company/company-global.png",
             "dataPaths": ["data/nyse/miln.json"],
-            "periods": ["6M", "1Y", "3Y", "5Y"],
+            "periods": ["6M", "1Y", "3Y", "5Y", "10Y"],
             "frequency": "매년",
             "group": "JD"
         },
@@ -20809,7 +20809,7 @@
             "koName": "그래닛셰어즈 엔비디아 데일리 2배 롱 ETF",
             "logo": "logos/company/company-graniteshares.png",
             "dataPaths": ["data/nyse/nvdl.json"],
-            "periods": ["6M", "1Y"]
+            "periods": ["6M", "1Y", "3Y"]
         },
         {
             "symbol": "NVDU",
@@ -22644,7 +22644,7 @@
             "koName": "아크 3D 프린팅 ETF",
             "logo": "logos/company/company-ark.png",
             "dataPaths": ["data/nasdaq/prnt.json"],
-            "periods": [],
+            "periods": ["10Y"],
             "group": "D"
         },
         {
@@ -22691,7 +22691,7 @@
             "koName": "프린시플 미국 소형주 ETF",
             "logo": "logos/company/company-principal.png",
             "dataPaths": ["data/nyse/psc.json"],
-            "periods": ["5Y"]
+            "periods": ["5Y", "10Y"]
         },
         {
             "symbol": "PSEP",
@@ -24677,7 +24677,7 @@
             "koName": "리턴 스택드 채권 및 선물 ETF",
             "logo": "logos/company/company-return.png",
             "dataPaths": ["data/nyse/rsbt.json"],
-            "periods": ["6M", "1Y"]
+            "periods": ["6M", "1Y", "3Y"]
         },
         {
             "symbol": "RSBY",
@@ -24754,7 +24754,7 @@
             "koName": "인베스코 S&P500 기술주 동일가중 ETF",
             "logo": "logos/company/company-invesco.svg",
             "dataPaths": ["data/nyse/rspt.json"],
-            "periods": ["5Y", "10Y", "15Y"]
+            "periods": ["5Y", "10Y", "15Y", "20Y"]
         },
         {
             "symbol": "RSSB",
@@ -25884,7 +25884,7 @@
             "koName": "글로벌엑스 디펜스 테크 ETF",
             "logo": "logos/company/company-global.png",
             "dataPaths": ["data/nyse/shld.json"],
-            "periods": ["6M", "1Y"]
+            "periods": ["6M", "1Y", "3Y"]
         },
         {
             "symbol": "SHM",
@@ -26744,7 +26744,7 @@
             "koName": "글로벌엑스 IoT ETF",
             "logo": "logos/company/company-global.png",
             "dataPaths": ["data/nyse/snsr.json"],
-            "periods": ["6M", "1Y", "3Y", "5Y"],
+            "periods": ["6M", "1Y", "3Y", "5Y", "10Y"],
             "frequency": "매년",
             "group": "JD"
         },
@@ -28671,7 +28671,7 @@
             "koName": "플렉스셰어즈 모닝스타 미국 마켓 팩터 틸트 지수 펀드",
             "logo": "logos/company/company-flexshares.png",
             "dataPaths": ["data/nyse/tilt.json"],
-            "periods": ["5Y", "10Y"]
+            "periods": ["5Y", "10Y", "15Y"]
         },
         {
             "symbol": "TIME",
@@ -29263,7 +29263,7 @@
             "koName": "그래닛셰어즈 테슬라 데일리 2배 인버스 ETF",
             "logo": "logos/company/company-graniteshares.png",
             "dataPaths": ["data/nyse/tsdd.json"],
-            "periods": ["6M", "1Y"]
+            "periods": ["6M", "1Y", "3Y"]
         },
         {
             "symbol": "TSIB",
@@ -29310,7 +29310,7 @@
             "koName": "그래닛셰어즈 테슬라 데일리 1.25배 롱 ETF",
             "logo": "logos/company/company-graniteshares.png",
             "dataPaths": ["data/nyse/tsl.json"],
-            "periods": ["6M", "1Y"]
+            "periods": ["6M", "1Y", "3Y"]
         },
         {
             "symbol": "TSLA",
@@ -31319,7 +31319,7 @@
             "koName": "야누스 핸더슨 단기 고정수익증권 ETF",
             "logo": "logos/company/company-janus.png",
             "dataPaths": ["data/nyse/vnla.json"],
-            "periods": ["1Y", "2Y", "3Y", "5Y"],
+            "periods": ["1Y", "2Y", "3Y", "5Y", "10Y"],
             "group": "FMD"
         },
         {

@@ -9,16 +9,16 @@
         "underlying": "PLTR",
         "market": "NASDAQ",
         "currency": "USD",
-        "Update": "2026-12-26 08:38:59 KST",
-        "regularMarketPrice": 24.06,
+        "Update": "2026-12-29 11:28:11 KST",
+        "regularMarketPrice": 23.45,
         "englishName": "Roundhill PLTR WeeklyPay ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 55315,
-        "AvgVolume": 105309,
+        "Volume": 43581,
+        "AvgVolume": 106437,
         "sharesOutstanding": null,
-        "52Week": "15.0 - 42.8",
+        "52Week": "15.0 - 39.809",
         "Yield": null,
         "dividendRate": null,
         "payoutRatio": null,
@@ -26,7 +26,20 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 24.06,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 55315,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 105309,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -4155,6 +4168,10 @@
         },
         {
             "date": "2027-06-21",
+            "forecasted": true
+        },
+        {
+            "date": "2027-06-28",
             "forecasted": true
         }
     ]

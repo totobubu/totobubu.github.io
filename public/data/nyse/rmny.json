@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-26 08:38:59 KST",
-        "regularMarketPrice": 22.875,
+        "Update": "2026-12-29 11:28:11 KST",
+        "regularMarketPrice": 22.92,
         "englishName": "Rockefeller New York Municipal Bond ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 7179,
-        "AvgVolume": 9784,
+        "Volume": 11613,
+        "AvgVolume": 9935,
         "sharesOutstanding": null,
         "52Week": "22.715 - 24.99",
         "Yield": null,
@@ -26,7 +26,20 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 22.875,
+                "change": "up"
+            },
+            "Volume": {
+                "value": 7179,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 9784,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -4822,15 +4835,6 @@
             "volume": 28186
         },
         {
-            "date": "2026-12-24",
-            "forecasted": true,
-            "open": 22.84,
-            "high": 22.879999,
-            "low": 22.84,
-            "close": 22.875,
-            "volume": 7200
-        },
-        {
             "date": "2027-01-27",
             "forecasted": true
         },
@@ -4848,6 +4852,10 @@
         },
         {
             "date": "2027-05-27",
+            "forecasted": true
+        },
+        {
+            "date": "2027-06-25",
             "forecasted": true
         }
     ]

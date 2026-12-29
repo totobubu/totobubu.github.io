@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-26 08:38:59 KST",
-        "regularMarketPrice": 14.95,
+        "Update": "2026-12-29 11:28:11 KST",
+        "regularMarketPrice": 14.92,
         "englishName": "iShares Global Clean Energy ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 2037051,
-        "AvgVolume": 5302496,
+        "Volume": 4504300,
+        "AvgVolume": 5261193,
         "sharesOutstanding": null,
         "52Week": "13.7 - 23.78",
         "Yield": null,
@@ -26,7 +26,20 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 14.95,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 2037051,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 5302496,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -37342,10 +37355,6 @@
             "volume": 2037051
         },
         {
-            "date": "2026-12-29",
-            "forecasted": true
-        },
-        {
             "date": "2027-01-05",
             "forecasted": true
         },
@@ -37443,6 +37452,10 @@
         },
         {
             "date": "2027-06-22",
+            "forecasted": true
+        },
+        {
+            "date": "2027-06-29",
             "forecasted": true
         }
     ]

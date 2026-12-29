@@ -9,17 +9,17 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-26 08:38:59 KST",
-        "regularMarketPrice": 59.93,
+        "Update": "2026-12-29 11:28:11 KST",
+        "regularMarketPrice": 60.1,
         "englishName": "Realty Income Corporation",
         "earningsDate": "2026-11-02",
-        "enterpriseValue": 91882520576,
-        "marketCap": 57153974272,
-        "Volume": 1851852,
-        "AvgVolume": 7058184,
+        "enterpriseValue": 92044189696,
+        "marketCap": 57316098048,
+        "Volume": 3290978,
+        "AvgVolume": 7005725,
         "sharesOutstanding": 950997048,
         "52Week": "53.15 - 67.94",
-        "Yield": 0.05408,
+        "Yield": 0.053927,
         "dividendRate": 3.29,
         "payoutRatio": 2.2226,
         "isin": "US7561091049",
@@ -37,7 +37,32 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 59.93,
+                "change": "up"
+            },
+            "enterpriseValue": {
+                "value": 91882520576,
+                "change": "up"
+            },
+            "marketCap": {
+                "value": 57153974272,
+                "change": "up"
+            },
+            "Volume": {
+                "value": 1851852,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 7058184,
+                "change": "down"
+            },
+            "Yield": {
+                "value": 0.05408,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -77143,6 +77168,10 @@
         },
         {
             "date": "2027-05-28",
+            "forecasted": true
+        },
+        {
+            "date": "2027-06-28",
             "forecasted": true
         }
     ]

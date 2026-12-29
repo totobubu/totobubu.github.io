@@ -9,14 +9,14 @@
         "underlying": "NVDA",
         "market": "NASDAQ",
         "currency": "USD",
-        "Update": "2026-12-26 08:38:59 KST",
-        "regularMarketPrice": 12.6799,
+        "Update": "2026-12-29 11:28:11 KST",
+        "regularMarketPrice": 12.79,
         "englishName": "REX NVDA Enhanced Growth & Income ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 73920,
-        "AvgVolume": 128836,
+        "Volume": 118209,
+        "AvgVolume": 128706,
         "sharesOutstanding": null,
         "52Week": "10.559 - 30.22",
         "Yield": null,
@@ -26,7 +26,20 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 12.6799,
+                "change": "up"
+            },
+            "Volume": {
+                "value": 73920,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 128836,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -3567,6 +3580,10 @@
         },
         {
             "date": "2027-06-22",
+            "forecasted": true
+        },
+        {
+            "date": "2027-06-29",
             "forecasted": true
         }
     ]

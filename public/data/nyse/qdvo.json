@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-26 08:38:59 KST",
-        "regularMarketPrice": 27.98,
+        "Update": "2026-12-29 11:28:11 KST",
+        "regularMarketPrice": 28,
         "englishName": "Amplify CWP Growth & Income ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 66216,
-        "AvgVolume": 227136,
+        "Volume": 162317,
+        "AvgVolume": 227596,
         "sharesOutstanding": null,
         "52Week": "25.52 - 30.97",
         "Yield": null,
@@ -26,7 +26,20 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 27.98,
+                "change": "up"
+            },
+            "Volume": {
+                "value": 66216,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 227136,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -4774,15 +4787,6 @@
             "volume": 110564
         },
         {
-            "date": "2026-12-24",
-            "forecasted": true,
-            "open": 27.91,
-            "high": 28.110001,
-            "low": 27.85,
-            "close": 27.98,
-            "volume": 66200
-        },
-        {
             "date": "2027-01-27",
             "forecasted": true
         },
@@ -4800,6 +4804,10 @@
         },
         {
             "date": "2027-05-27",
+            "forecasted": true
+        },
+        {
+            "date": "2027-06-25",
             "forecasted": true
         }
     ]

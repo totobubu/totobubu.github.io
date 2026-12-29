@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-26 08:38:59 KST",
-        "regularMarketPrice": 32.41,
+        "Update": "2026-12-29 11:28:11 KST",
+        "regularMarketPrice": 32.37,
         "englishName": "Hartford Total Return Bond ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 117675,
-        "AvgVolume": 434771,
+        "Volume": 569936,
+        "AvgVolume": 436601,
         "sharesOutstanding": 14450000,
         "52Week": "31.93 - 34.63",
         "Yield": null,
@@ -26,7 +26,20 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 32.41,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 117675,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 434771,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -20843,15 +20856,6 @@
             "volume": 669911
         },
         {
-            "date": "2026-12-24",
-            "forecasted": true,
-            "open": 32.400002,
-            "high": 32.415001,
-            "low": 32.384998,
-            "close": 32.41,
-            "volume": 117700
-        },
-        {
             "date": "2027-01-27",
             "forecasted": true
         },
@@ -20869,6 +20873,10 @@
         },
         {
             "date": "2027-05-27",
+            "forecasted": true
+        },
+        {
+            "date": "2027-06-25",
             "forecasted": true
         }
     ]

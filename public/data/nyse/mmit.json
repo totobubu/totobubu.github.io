@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-26 08:38:59 KST",
-        "regularMarketPrice": 23.29,
-        "englishName": "NYLI MacKay Muni Intermediate ETF",
+        "Update": "2026-12-29 11:28:11 KST",
+        "regularMarketPrice": 23.35,
+        "englishName": "NYLIM MacKay Muni Intermediate ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 525325,
-        "AvgVolume": 1215334,
+        "Volume": 2318346,
+        "AvgVolume": 1199880,
         "sharesOutstanding": null,
         "52Week": "22.77 - 24.77",
         "Yield": null,
@@ -26,7 +26,20 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 23.29,
+                "change": "up"
+            },
+            "Volume": {
+                "value": 525325,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 1215334,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -18733,6 +18746,10 @@
         },
         {
             "date": "2027-05-28",
+            "forecasted": true
+        },
+        {
+            "date": "2027-06-28",
             "forecasted": true
         }
     ]

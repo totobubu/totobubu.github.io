@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-26 08:38:59 KST",
-        "regularMarketPrice": 26.3422,
+        "Update": "2026-12-29 11:28:11 KST",
+        "regularMarketPrice": 26.3994,
         "englishName": "Leatherback Long/Short Alternative Yield ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 46,
-        "AvgVolume": 2284,
+        "Volume": 904,
+        "AvgVolume": 2316,
         "sharesOutstanding": null,
         "52Week": "23.96 - 29.145",
         "Yield": null,
@@ -26,7 +26,20 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 26.3422,
+                "change": "up"
+            },
+            "Volume": {
+                "value": 46,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 2284,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -12422,15 +12435,6 @@
             "volume": 7118
         },
         {
-            "date": "2026-12-24",
-            "forecasted": true,
-            "open": 26.341999,
-            "high": 26.341999,
-            "low": 26.341999,
-            "close": 26.341999,
-            "volume": 100
-        },
-        {
             "date": "2027-01-27",
             "forecasted": true
         },
@@ -12448,6 +12452,10 @@
         },
         {
             "date": "2027-05-27",
+            "forecasted": true
+        },
+        {
+            "date": "2027-06-25",
             "forecasted": true
         }
     ]

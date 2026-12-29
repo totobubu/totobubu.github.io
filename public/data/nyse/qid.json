@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-26 08:38:59 KST",
-        "regularMarketPrice": 58.03,
+        "Update": "2026-12-29 11:28:11 KST",
+        "regularMarketPrice": 58.4,
         "englishName": "ProShares UltraShort QQQ",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 1093402,
-        "AvgVolume": 7248738,
+        "Volume": 2588908,
+        "AvgVolume": 7186987,
         "sharesOutstanding": null,
         "52Week": "49.64 - 98.12",
         "Yield": null,
@@ -57,7 +57,20 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 58.03,
+                "change": "up"
+            },
+            "Volume": {
+                "value": 1093402,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 7248738,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -4199,7 +4212,7 @@
             "close": 67328,
             "volume": 25725,
             "yield": 68.4682973166,
-            "amountOriginal": 0.000058,
+            "amountOriginal": 5.8e-5,
             "amountSplitAdjustments": [
                 {
                     "date": "2011-02-25",

@@ -9,17 +9,17 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-26 08:38:59 KST",
-        "regularMarketPrice": 76.33,
+        "Update": "2026-12-29 11:28:11 KST",
+        "regularMarketPrice": 76.23,
         "englishName": "iShares U.S. Healthcare ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 147559,
-        "AvgVolume": 938863,
-        "sharesOutstanding": null,
+        "Volume": 251025,
+        "AvgVolume": 951950,
+        "sharesOutstanding": 11000000,
         "52Week": "59.63 - 80.71",
-        "Yield": null,
+        "Yield": 0.038174,
         "dividendRate": null,
         "payoutRatio": null,
         "isin": "US4642877629",
@@ -32,7 +32,20 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 76.33,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 147559,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 938863,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -241,7 +254,7 @@
             "close": 12.731249809265137,
             "volume": 37000,
             "amount": 0,
-            "yield": 0.0000153772,
+            "yield": 1.53772e-5,
             "marketCap": 140043747,
             "amountOriginal": 0.005,
             "amountSplitAdjustments": [

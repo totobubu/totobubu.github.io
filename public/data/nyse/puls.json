@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-26 08:38:59 KST",
-        "regularMarketPrice": 49.42,
+        "Update": "2026-12-29 11:28:11 KST",
+        "regularMarketPrice": 49.43,
         "englishName": "PGIM Ultra Short Bond ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 1397641,
-        "AvgVolume": 3750287,
+        "Volume": 2449059,
+        "AvgVolume": 3684858,
         "sharesOutstanding": null,
         "52Week": "49.36 - 49.819",
         "Yield": null,
@@ -26,7 +26,20 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 49.42,
+                "change": "up"
+            },
+            "Volume": {
+                "value": 1397641,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 3750287,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -17782,6 +17795,10 @@
         },
         {
             "date": "2027-05-28",
+            "forecasted": true
+        },
+        {
+            "date": "2027-06-28",
             "forecasted": true
         }
     ]

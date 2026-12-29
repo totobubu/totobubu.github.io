@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-26 08:38:59 KST",
-        "regularMarketPrice": 55.42,
+        "Update": "2026-12-29 11:28:11 KST",
+        "regularMarketPrice": 55.19,
         "englishName": "Global X Lithium & Battery Tech ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 79297,
-        "AvgVolume": 198485,
+        "Volume": 232177,
+        "AvgVolume": 199046,
         "sharesOutstanding": null,
         "52Week": "50.77 - 91.98",
         "Yield": null,
@@ -32,7 +32,20 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 55.42,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 79297,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 198485,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -32184,15 +32197,6 @@
             "volume": 222159
         },
         {
-            "date": "2026-06-26",
-            "forecasted": true,
-            "open": 76.010002,
-            "high": 76.452003,
-            "low": 75.650002,
-            "close": 75.93,
-            "volume": 331989
-        },
-        {
             "date": "2026-06-29",
             "open": 76.940002,
             "high": 77.419998,
@@ -33201,6 +33205,10 @@
             "low": 55.327,
             "close": 55.419998,
             "volume": 79297
+        },
+        {
+            "date": "2027-06-29",
+            "forecasted": true
         }
     ]
 }

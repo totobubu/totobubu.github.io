@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-26 08:38:59 KST",
-        "regularMarketPrice": 24.385,
+        "Update": "2026-12-29 11:28:11 KST",
+        "regularMarketPrice": 24.435,
         "englishName": "Hilton Bdc Corporate Bond ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 266,
-        "AvgVolume": 12114,
+        "Volume": 302,
+        "AvgVolume": 12264,
         "sharesOutstanding": null,
         "52Week": "24.06 - 25.38",
         "Yield": null,
@@ -26,7 +26,20 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 24.385,
+                "change": "up"
+            },
+            "Volume": {
+                "value": 266,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 12114,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -3154,15 +3167,6 @@
             "volume": 1604
         },
         {
-            "date": "2026-12-24",
-            "forecasted": true,
-            "open": 24.415001,
-            "high": 24.415001,
-            "low": 24.385,
-            "close": 24.385,
-            "volume": 300
-        },
-        {
             "date": "2027-01-27",
             "forecasted": true
         },
@@ -3180,6 +3184,10 @@
         },
         {
             "date": "2027-05-27",
+            "forecasted": true
+        },
+        {
+            "date": "2027-06-25",
             "forecasted": true
         }
     ]

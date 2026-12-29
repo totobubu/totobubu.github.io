@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-26 08:38:59 KST",
-        "regularMarketPrice": 36.87,
+        "Update": "2026-12-29 11:28:11 KST",
+        "regularMarketPrice": 36.79,
         "englishName": "Amplify CWP International Enhanced Dividend Income ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 125610,
-        "AvgVolume": 307280,
+        "Volume": 405180,
+        "AvgVolume": 307072,
         "sharesOutstanding": null,
         "52Week": "35.11 - 43.823",
         "Yield": null,
@@ -26,7 +26,20 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 36.87,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 125610,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 307280,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -8750,15 +8763,6 @@
             "volume": 280060
         },
         {
-            "date": "2026-12-24",
-            "forecasted": true,
-            "open": 36.75,
-            "high": 36.950001,
-            "low": 36.75,
-            "close": 36.869999,
-            "volume": 125600
-        },
-        {
             "date": "2027-01-27",
             "forecasted": true
         },
@@ -8776,6 +8780,10 @@
         },
         {
             "date": "2027-05-27",
+            "forecasted": true
+        },
+        {
+            "date": "2027-06-25",
             "forecasted": true
         }
     ]

@@ -9,16 +9,16 @@
         "underlying": "MSFT",
         "market": "NASDAQ",
         "currency": "USD",
-        "Update": "2026-12-26 08:38:59 KST",
-        "regularMarketPrice": 27.02,
+        "Update": "2026-12-29 11:28:11 KST",
+        "regularMarketPrice": 26.5698,
         "englishName": "Roundhill MSFT WeeklyPay ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 11193,
-        "AvgVolume": 11242,
+        "Volume": 10101,
+        "AvgVolume": 11298,
         "sharesOutstanding": null,
-        "52Week": "22.97 - 40.025",
+        "52Week": "22.97 - 39.895",
         "Yield": null,
         "dividendRate": null,
         "payoutRatio": null,
@@ -26,7 +26,20 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 27.02,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 11193,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 11242,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -3209,6 +3222,10 @@
         },
         {
             "date": "2027-06-21",
+            "forecasted": true
+        },
+        {
+            "date": "2027-06-28",
             "forecasted": true
         }
     ]

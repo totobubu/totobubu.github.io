@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-26 08:38:59 KST",
-        "regularMarketPrice": 39.94,
+        "Update": "2026-12-29 11:28:11 KST",
+        "regularMarketPrice": 39.81,
         "englishName": "iShares International Equity Factor ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 190351,
-        "AvgVolume": 477452,
+        "Volume": 677475,
+        "AvgVolume": 465250,
         "sharesOutstanding": null,
         "52Week": "37.28 - 43.49",
         "Yield": null,
@@ -26,7 +26,20 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 39.94,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 190351,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 477452,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -23514,10 +23527,6 @@
             "volume": 190351
         },
         {
-            "date": "2026-12-29",
-            "forecasted": true
-        },
-        {
             "date": "2027-01-05",
             "forecasted": true
         },
@@ -23615,6 +23624,10 @@
         },
         {
             "date": "2027-06-22",
+            "forecasted": true
+        },
+        {
+            "date": "2027-06-29",
             "forecasted": true
         }
     ]

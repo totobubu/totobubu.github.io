@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-26 08:38:59 KST",
-        "regularMarketPrice": 70.9114,
+        "Update": "2026-12-29 11:28:11 KST",
+        "regularMarketPrice": 69.7274,
         "englishName": "Global X Gold Explorers ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 1268,
-        "AvgVolume": 4739,
+        "Volume": 4991,
+        "AvgVolume": 4746,
         "sharesOutstanding": null,
         "52Week": "59.29 - 110.19",
         "Yield": null,
@@ -37,7 +37,20 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 70.9114,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 1268,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 4739,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -30605,17 +30618,6 @@
             "volume": 148800
         },
         {
-            "date": "2025-12-30",
-            "forecasted": true,
-            "open": 82.709999,
-            "high": 83.220001,
-            "low": 81.5,
-            "close": 81.980003,
-            "volume": 128800,
-            "amount": 1.675,
-            "yield": 0.0289445052
-        },
-        {
             "date": "2025-12-31",
             "open": 81.900002,
             "high": 82.442596,
@@ -31599,7 +31601,7 @@
             "close": 69.686302,
             "volume": 2675,
             "amount": 0.091,
-            "yield": 0.0251853954
+            "yield": 0.0012977752
         },
         {
             "date": "2026-06-30",
@@ -32600,6 +32602,10 @@
             "low": 70.9114,
             "close": 70.9114,
             "volume": 1268
+        },
+        {
+            "date": "2027-06-29",
+            "forecasted": true
         }
     ]
 }
