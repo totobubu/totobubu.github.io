@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NASDAQ",
         "currency": "USD",
-        "Update": "2026-12-29 11:28:11 KST",
-        "regularMarketPrice": 604.03,
+        "Update": "2026-12-30 09:24:01 KST",
+        "regularMarketPrice": 608.28,
         "englishName": "Ulta Beauty, Inc.",
         "earningsDate": "2026-12-03",
         "enterpriseValue": 28083544064,
-        "marketCap": 25360902144,
-        "Volume": 529266,
-        "AvgVolume": 533980,
+        "marketCap": 25539342336,
+        "Volume": 391040,
+        "AvgVolume": 535561,
         "sharesOutstanding": 41986162,
         "52Week": "443.6 - 714.97",
         "Yield": null,
@@ -26,7 +26,24 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 604.03,
+                "change": "up"
+            },
+            "marketCap": {
+                "value": 25360902144,
+                "change": "up"
+            },
+            "Volume": {
+                "value": 529266,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 533980,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -43229,7 +43246,8 @@
             "high": 617.51001,
             "low": 596.309998,
             "close": 604.030029,
-            "volume": 532800
+            "volume": 532800,
+            "marketCap": 25539342336
         }
     ]
 }

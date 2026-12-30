@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-29 11:28:11 KST",
-        "regularMarketPrice": 9.69,
+        "Update": "2026-12-30 09:24:01 KST",
+        "regularMarketPrice": 9.64,
         "englishName": "YieldMax Magnificent 7 Fund of Option Income ETFs",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 328204,
-        "AvgVolume": 920475,
+        "Volume": 317776,
+        "AvgVolume": 905801,
         "sharesOutstanding": null,
         "52Week": "9.01 - 14.46",
         "Yield": null,
@@ -40,7 +40,20 @@
             ],
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 9.69,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 328204,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 920475,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -6403,6 +6416,10 @@
         },
         {
             "date": "2027-06-23",
+            "forecasted": true
+        },
+        {
+            "date": "2027-06-30",
             "forecasted": true
         }
     ]

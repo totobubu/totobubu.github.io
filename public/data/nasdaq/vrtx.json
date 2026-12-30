@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NASDAQ",
         "currency": "USD",
-        "Update": "2026-12-29 11:28:11 KST",
-        "regularMarketPrice": 522.51,
+        "Update": "2026-12-30 09:24:01 KST",
+        "regularMarketPrice": 522.24,
         "englishName": "Vertex Pharmaceuticals Incorporated",
         "earningsDate": "2026-11-02",
-        "enterpriseValue": 132651073536,
-        "marketCap": 132475977728,
-        "Volume": 655353,
-        "AvgVolume": 1413046,
+        "enterpriseValue": 132582612992,
+        "marketCap": 132407517184,
+        "Volume": 685000,
+        "AvgVolume": 1412508,
         "sharesOutstanding": 253537674,
         "52Week": "412.27 - 571.75",
         "Yield": null,
@@ -32,7 +32,28 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 522.51,
+                "change": "down"
+            },
+            "enterpriseValue": {
+                "value": 132651073536,
+                "change": "down"
+            },
+            "marketCap": {
+                "value": 132475977728,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 655353,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 1413046,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -80115,7 +80136,8 @@
             "high": 527,
             "low": 521.450012,
             "close": 522.51001,
-            "volume": 655400
+            "volume": 655400,
+            "marketCap": 132407517184
         }
     ]
 }

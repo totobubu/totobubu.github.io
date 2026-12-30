@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-29 11:28:11 KST",
-        "regularMarketPrice": 74.79,
+        "Update": "2026-12-30 09:24:01 KST",
+        "regularMarketPrice": 72.64,
         "englishName": "Block, Inc.",
         "earningsDate": "2026-11-03",
         "enterpriseValue": 44465917952,
-        "marketCap": 45212200960,
-        "Volume": 2979933,
-        "AvgVolume": 5679417,
+        "marketCap": 43912474624,
+        "Volume": 3566221,
+        "AvgVolume": 5645277,
         "sharesOutstanding": 544546000,
         "52Week": "48.21 - 89.395",
         "Yield": null,
@@ -26,7 +26,24 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 74.79,
+                "change": "down"
+            },
+            "marketCap": {
+                "value": 45212200960,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 2979933,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 5679417,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -24939,7 +24956,8 @@
             "high": 74.790001,
             "low": 73.169998,
             "close": 74.790001,
-            "volume": 2980300
+            "volume": 2980300,
+            "marketCap": 43912474624
         }
     ]
 }

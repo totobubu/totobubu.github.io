@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NASDAQ",
         "currency": "USD",
-        "Update": "2026-12-29 11:28:11 KST",
-        "regularMarketPrice": 108.1,
+        "Update": "2026-12-30 09:24:01 KST",
+        "regularMarketPrice": 107.88,
         "englishName": "United Airlines Holdings, Inc.",
         "earningsDate": "2027-01-19",
-        "enterpriseValue": 54762082304,
-        "marketCap": 35121082368,
-        "Volume": 2507518,
-        "AvgVolume": 4732600,
+        "enterpriseValue": 54690607104,
+        "marketCap": 35049603072,
+        "Volume": 2129460,
+        "AvgVolume": 4730014,
         "sharesOutstanding": 324894375,
         "52Week": "84.64 - 138.77",
         "Yield": null,
@@ -26,7 +26,28 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 108.1,
+                "change": "down"
+            },
+            "enterpriseValue": {
+                "value": 54762082304,
+                "change": "down"
+            },
+            "marketCap": {
+                "value": 35121082368,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 2507518,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 4732600,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -47126,7 +47147,8 @@
             "high": 108.269997,
             "low": 105.699997,
             "close": 108.099998,
-            "volume": 2932700
+            "volume": 2932700,
+            "marketCap": 35049603072
         }
     ]
 }

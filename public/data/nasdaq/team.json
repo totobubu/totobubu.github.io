@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NASDAQ",
         "currency": "USD",
-        "Update": "2026-12-29 11:28:11 KST",
-        "regularMarketPrice": 127.47,
+        "Update": "2026-12-30 09:24:01 KST",
+        "regularMarketPrice": 129.16,
         "englishName": "Atlassian Corporation",
         "earningsDate": "2026-11-05",
-        "enterpriseValue": 32210161664,
-        "marketCap": 32103698432,
-        "Volume": 1158665,
-        "AvgVolume": 2975591,
+        "enterpriseValue": 32635793408,
+        "marketCap": 32529332224,
+        "Volume": 1139590,
+        "AvgVolume": 2920558,
         "sharesOutstanding": 157719357,
         "52Week": "56.01 - 229.96",
         "Yield": null,
@@ -26,7 +26,28 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 127.47,
+                "change": "up"
+            },
+            "enterpriseValue": {
+                "value": 32210161664,
+                "change": "up"
+            },
+            "marketCap": {
+                "value": 32103698432,
+                "change": "up"
+            },
+            "Volume": {
+                "value": 1158665,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 2975591,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -24822,7 +24843,8 @@
             "high": 128.820007,
             "low": 125.269997,
             "close": 127.470001,
-            "volume": 1171500
+            "volume": 1171500,
+            "marketCap": 32529332224
         }
     ]
 }

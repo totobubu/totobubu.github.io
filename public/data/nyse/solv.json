@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-29 11:28:11 KST",
-        "regularMarketPrice": 89.23,
+        "Update": "2026-12-30 09:24:01 KST",
+        "regularMarketPrice": 89.08,
         "englishName": "Solventum Corporation",
         "earningsDate": "2026-11-05",
-        "enterpriseValue": 19988840448,
-        "marketCap": 15165254656,
-        "Volume": 440728,
-        "AvgVolume": 1097609,
+        "enterpriseValue": 19963379712,
+        "marketCap": 15139760128,
+        "Volume": 496696,
+        "AvgVolume": 1091027,
         "sharesOutstanding": 169956897,
         "52Week": "62.38 - 94.16",
         "Yield": null,
@@ -26,7 +26,28 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 89.23,
+                "change": "down"
+            },
+            "enterpriseValue": {
+                "value": 19988840448,
+                "change": "down"
+            },
+            "marketCap": {
+                "value": 15165254656,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 440728,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 1097609,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -6048,7 +6069,8 @@
             "high": 90.389999,
             "low": 89.209999,
             "close": 89.230003,
-            "volume": 440700
+            "volume": 440700,
+            "marketCap": 15139760128
         }
     ]
 }

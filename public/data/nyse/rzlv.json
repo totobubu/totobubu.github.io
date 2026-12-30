@@ -9,15 +9,15 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-29 11:28:11 KST",
-        "regularMarketPrice": 1.22,
+        "Update": "2026-12-30 09:24:01 KST",
+        "regularMarketPrice": 1.12,
         "englishName": "Rezolve AI PLC",
         "earningsDate": null,
-        "enterpriseValue": 646546048,
-        "marketCap": 508580064,
-        "Volume": 10598376,
-        "AvgVolume": 9662230,
-        "sharesOutstanding": 416868894,
+        "enterpriseValue": 604859136,
+        "marketCap": 446686880,
+        "Volume": 11239991,
+        "AvgVolume": 9704677,
+        "sharesOutstanding": 398827587,
         "52Week": "0.77 - 4.97",
         "Yield": null,
         "dividendRate": null,
@@ -26,7 +26,32 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 1.22,
+                "change": "down"
+            },
+            "enterpriseValue": {
+                "value": 646546048,
+                "change": "down"
+            },
+            "marketCap": {
+                "value": 508580064,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 10598376,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 9662230,
+                "change": "up"
+            },
+            "sharesOutstanding": {
+                "value": 416868894,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -10406,7 +10431,8 @@
             "high": 1.235,
             "low": 1.16,
             "close": 1.22,
-            "volume": 10629900
+            "volume": 10629900,
+            "marketCap": 446686880
         }
     ]
 }

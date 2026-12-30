@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NASDAQ",
         "currency": "USD",
-        "Update": "2026-12-29 11:28:11 KST",
-        "regularMarketPrice": 175.07,
+        "Update": "2026-12-30 09:24:01 KST",
+        "regularMarketPrice": 177.28,
         "englishName": "Shopify Inc.",
         "earningsDate": "2026-11-03",
-        "enterpriseValue": 220692414464,
-        "marketCap": 225231405056,
-        "Volume": 7279374,
-        "AvgVolume": 11176941,
+        "enterpriseValue": 223535628288,
+        "marketCap": 228074618880,
+        "Volume": 5073839,
+        "AvgVolume": 11154580,
         "sharesOutstanding": 1208456928,
         "52Week": "94.0 - 184.5",
         "Yield": null,
@@ -32,7 +32,28 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 175.07,
+                "change": "up"
+            },
+            "enterpriseValue": {
+                "value": 220692414464,
+                "change": "up"
+            },
+            "marketCap": {
+                "value": 225231405056,
+                "change": "up"
+            },
+            "Volume": {
+                "value": 7279374,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 11176941,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -26097,7 +26118,8 @@
             "high": 178.925003,
             "low": 171.399994,
             "close": 175.070007,
-            "volume": 7323300
+            "volume": 7323300,
+            "marketCap": 228074618880
         }
     ]
 }

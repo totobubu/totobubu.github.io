@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-29 11:28:11 KST",
-        "regularMarketPrice": 6.14,
+        "Update": "2026-12-30 09:24:01 KST",
+        "regularMarketPrice": 6.19,
         "englishName": "YieldMax Universe Fund of Option Income ETFs",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 796631,
-        "AvgVolume": 1138598,
+        "Volume": 598546,
+        "AvgVolume": 1137317,
         "sharesOutstanding": null,
         "52Week": "6.0 - 10.29",
         "Yield": null,
@@ -40,7 +40,20 @@
             ],
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 6.14,
+                "change": "up"
+            },
+            "Volume": {
+                "value": 796631,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 1138598,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -6474,6 +6487,10 @@
         },
         {
             "date": "2027-06-23",
+            "forecasted": true
+        },
+        {
+            "date": "2027-06-30",
             "forecasted": true
         }
     ]

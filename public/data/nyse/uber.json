@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-29 11:28:11 KST",
-        "regularMarketPrice": 60.86,
+        "Update": "2026-12-30 09:24:01 KST",
+        "regularMarketPrice": 58.86,
         "englishName": "Uber Technologies, Inc.",
         "earningsDate": "2026-11-04",
-        "enterpriseValue": 133242912768,
-        "marketCap": 124269920256,
-        "Volume": 15334675,
-        "AvgVolume": 19124306,
+        "enterpriseValue": 129159118848,
+        "marketCap": 120186126336,
+        "Volume": 20944218,
+        "AvgVolume": 19134983,
         "sharesOutstanding": 2041898070,
         "52Week": "56.13 - 88.24",
         "Yield": null,
@@ -26,7 +26,28 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 60.86,
+                "change": "down"
+            },
+            "enterpriseValue": {
+                "value": 133242912768,
+                "change": "down"
+            },
+            "marketCap": {
+                "value": 124269920256,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 15334675,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 19124306,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -17091,7 +17112,8 @@
             "high": 61.189999,
             "low": 60.279999,
             "close": 60.860001,
-            "volume": 15439400
+            "volume": 15439400,
+            "marketCap": 120186126336
         }
     ]
 }

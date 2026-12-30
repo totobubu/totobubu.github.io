@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NASDAQ",
         "currency": "USD",
-        "Update": "2026-12-29 11:28:11 KST",
-        "regularMarketPrice": 57.765,
+        "Update": "2026-12-30 09:24:01 KST",
+        "regularMarketPrice": 57.79,
         "englishName": "Trimble Inc.",
         "earningsDate": "2026-11-04",
-        "enterpriseValue": 14561221632,
-        "marketCap": 13242222592,
-        "Volume": 1452893,
-        "AvgVolume": 2585601,
+        "enterpriseValue": 14566952960,
+        "marketCap": 13247953920,
+        "Volume": 1664169,
+        "AvgVolume": 2572224,
         "sharesOutstanding": 229243001,
         "52Week": "47.92 - 81.95",
         "Yield": null,
@@ -42,7 +42,28 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 57.765,
+                "change": "up"
+            },
+            "enterpriseValue": {
+                "value": 14561221632,
+                "change": "up"
+            },
+            "marketCap": {
+                "value": 13242222592,
+                "change": "up"
+            },
+            "Volume": {
+                "value": 1452893,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 2585601,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -82420,7 +82441,8 @@
             "high": 58.290001,
             "low": 57.279999,
             "close": 57.77,
-            "volume": 1525500
+            "volume": 1525500,
+            "marketCap": 13247953920
         }
     ]
 }

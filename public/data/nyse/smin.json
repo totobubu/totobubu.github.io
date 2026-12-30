@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-29 11:28:11 KST",
-        "regularMarketPrice": 70.7,
+        "Update": "2026-12-30 09:24:01 KST",
+        "regularMarketPrice": 70.59,
         "englishName": "iShares MSCI India Small-Cap ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 64904,
-        "AvgVolume": 83256,
+        "Volume": 25957,
+        "AvgVolume": 82743,
         "sharesOutstanding": null,
         "52Week": "57.78 - 73.09",
         "Yield": null,
@@ -26,7 +26,20 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 70.7,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 64904,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 83256,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -773,7 +786,7 @@
             "close": 21.059999465942383,
             "volume": 700,
             "amount": 0.001,
-            "yield": 0.0000476644
+            "yield": 4.76644e-5
         },
         {
             "date": "2012-06-22",

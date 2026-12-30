@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NASDAQ",
         "currency": "USD",
-        "Update": "2026-12-29 11:28:11 KST",
-        "regularMarketPrice": 210.2,
+        "Update": "2026-12-30 09:24:01 KST",
+        "regularMarketPrice": 208.82,
         "englishName": "Take-Two Interactive Software, Inc.",
         "earningsDate": "2026-11-09",
         "enterpriseValue": 40590073856,
-        "marketCap": 39352274944,
-        "Volume": 1345588,
-        "AvgVolume": 3708933,
+        "marketCap": 39093923840,
+        "Volume": 1152386,
+        "AvgVolume": 3700046,
         "sharesOutstanding": 187213488,
         "52Week": "183.86 - 265.94",
         "Yield": null,
@@ -32,7 +32,24 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 210.2,
+                "change": "down"
+            },
+            "marketCap": {
+                "value": 39352274944,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 1345588,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 3708933,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -25972,7 +25989,7 @@
             "close": 16.219999313354492,
             "volume": 1285200,
             "amount": 0.001,
-            "yield": 0.0000613497,
+            "yield": 6.13497e-5,
             "marketCap": 2992106711
         },
         {
@@ -67085,7 +67102,8 @@
             "high": 211.919998,
             "low": 207.949997,
             "close": 210.199997,
-            "volume": 1404700
+            "volume": 1404700,
+            "marketCap": 39093923840
         }
     ]
 }

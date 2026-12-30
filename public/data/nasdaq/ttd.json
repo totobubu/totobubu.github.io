@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NASDAQ",
         "currency": "USD",
-        "Update": "2026-12-29 11:28:11 KST",
-        "regularMarketPrice": 15.24,
+        "Update": "2026-12-30 09:24:01 KST",
+        "regularMarketPrice": 14.79,
         "englishName": "The Trade Desk, Inc.",
         "earningsDate": "2026-11-09",
-        "enterpriseValue": 6138432000,
-        "marketCap": 7206810112,
-        "Volume": 6398808,
-        "AvgVolume": 18149911,
+        "enterpriseValue": 5925632512,
+        "marketCap": 6994010624,
+        "Volume": 9305634,
+        "AvgVolume": 17887495,
         "sharesOutstanding": 429792121,
         "52Week": "11.62 - 40.9",
         "Yield": null,
@@ -32,7 +32,28 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 15.24,
+                "change": "down"
+            },
+            "enterpriseValue": {
+                "value": 6138432000,
+                "change": "down"
+            },
+            "marketCap": {
+                "value": 7206810112,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 6398808,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 18149911,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -23055,7 +23076,8 @@
             "high": 15.415,
             "low": 15.05,
             "close": 15.24,
-            "volume": 6400600
+            "volume": 6400600,
+            "marketCap": 6994010624
         }
     ]
 }

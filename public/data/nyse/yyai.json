@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-29 11:28:11 KST",
-        "regularMarketPrice": 0.7283,
+        "Update": "2026-12-30 09:24:01 KST",
+        "regularMarketPrice": 0.728,
         "englishName": "AiRWA Inc.",
         "earningsDate": null,
-        "enterpriseValue": 2361146,
-        "marketCap": 3337010,
-        "Volume": 49363,
-        "AvgVolume": 285641,
+        "enterpriseValue": 2181176,
+        "marketCap": 3335635,
+        "Volume": 60195,
+        "AvgVolume": 280545,
         "sharesOutstanding": 4581917,
         "52Week": "0.57 - 1536.0",
         "Yield": null,
@@ -52,7 +52,28 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 0.7283,
+                "change": "down"
+            },
+            "enterpriseValue": {
+                "value": 2361146,
+                "change": "down"
+            },
+            "marketCap": {
+                "value": 3337010,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 49363,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 285641,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -12127,7 +12148,8 @@
             "high": 0.82,
             "low": 0.702,
             "close": 0.728,
-            "volume": 49400
+            "volume": 49400,
+            "marketCap": 3335635
         }
     ]
 }

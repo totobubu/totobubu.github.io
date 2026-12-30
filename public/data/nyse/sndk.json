@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-29 11:28:11 KST",
-        "regularMarketPrice": 87.7,
+        "Update": "2026-12-30 09:24:01 KST",
+        "regularMarketPrice": 86.52,
         "englishName": "Sandisk Corporation",
         "earningsDate": "2026-10-29",
-        "enterpriseValue": 94825218048,
-        "marketCap": 99830210560,
-        "Volume": 72615005,
-        "AvgVolume": 95351246,
+        "enterpriseValue": 93482008576,
+        "marketCap": 98487001088,
+        "Volume": 69382669,
+        "AvgVolume": 95756177,
         "sharesOutstanding": 1138314920,
         "52Week": "29.405 - 294.29874",
         "Yield": null,
@@ -32,7 +32,28 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 87.7,
+                "change": "down"
+            },
+            "enterpriseValue": {
+                "value": 94825218048,
+                "change": "down"
+            },
+            "marketCap": {
+                "value": 99830210560,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 72615005,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 95351246,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -3868,7 +3889,8 @@
             "high": 88.278,
             "low": 82.790001,
             "close": 87.699997,
-            "volume": 72809700
+            "volume": 72809700,
+            "marketCap": 98487001088
         }
     ]
 }

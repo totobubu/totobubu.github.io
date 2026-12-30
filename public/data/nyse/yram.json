@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-29 11:28:11 KST",
-        "regularMarketPrice": 35.0334,
+        "Update": "2026-12-30 09:24:01 KST",
+        "regularMarketPrice": 34.247,
         "englishName": "YieldMax Memory and Storage Portfolio Option Income ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 12339,
-        "AvgVolume": 10888,
+        "Volume": 3756,
+        "AvgVolume": 11006,
         "sharesOutstanding": null,
         "52Week": "28.9 - 56.65",
         "Yield": null,
@@ -26,7 +26,20 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 35.0334,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 12339,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 10888,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -765,10 +778,6 @@
             "volume": 12300
         },
         {
-            "date": "2026-12-30",
-            "forecasted": true
-        },
-        {
             "date": "2027-01-06",
             "forecasted": true
         },
@@ -866,6 +875,10 @@
         },
         {
             "date": "2027-06-23",
+            "forecasted": true
+        },
+        {
+            "date": "2027-06-30",
             "forecasted": true
         }
     ]

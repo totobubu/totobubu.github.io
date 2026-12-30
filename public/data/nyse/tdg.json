@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-29 11:28:11 KST",
-        "regularMarketPrice": 1304.19,
+        "Update": "2026-12-30 09:24:01 KST",
+        "regularMarketPrice": 1302,
         "englishName": "TransDigm Group Incorporated",
         "earningsDate": "2026-11-10",
-        "enterpriseValue": 103849517056,
-        "marketCap": 71195516928,
-        "Volume": 198345,
-        "AvgVolume": 370404,
+        "enterpriseValue": 103729963008,
+        "marketCap": 71075962880,
+        "Volume": 199678,
+        "AvgVolume": 366304,
         "sharesOutstanding": 54589836,
         "52Week": "1071.25 - 1463.03",
         "Yield": null,
@@ -26,7 +26,28 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 1304.19,
+                "change": "down"
+            },
+            "enterpriseValue": {
+                "value": 103849517056,
+                "change": "down"
+            },
+            "marketCap": {
+                "value": 71195516928,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 198345,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 370404,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -46886,7 +46907,8 @@
             "high": 1307.310059,
             "low": 1292.5,
             "close": 1304.189941,
-            "volume": 202000
+            "volume": 202000,
+            "marketCap": 71075962880
         }
     ]
 }

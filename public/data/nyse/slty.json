@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-29 11:28:11 KST",
-        "regularMarketPrice": 17.52,
+        "Update": "2026-12-30 09:24:01 KST",
+        "regularMarketPrice": 17.6237,
         "englishName": "YieldmaxTM Ultra Short Option Income Strategy ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 5977,
-        "AvgVolume": 30645,
+        "Volume": 6829,
+        "AvgVolume": 30582,
         "sharesOutstanding": null,
         "52Week": "17.435 - 34.445",
         "Yield": null,
@@ -26,7 +26,20 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 17.52,
+                "change": "up"
+            },
+            "Volume": {
+                "value": 5977,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 30645,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -3040,6 +3053,10 @@
         },
         {
             "date": "2027-06-23",
+            "forecasted": true
+        },
+        {
+            "date": "2027-06-30",
             "forecasted": true
         }
     ]

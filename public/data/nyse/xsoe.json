@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-29 11:28:11 KST",
-        "regularMarketPrice": 39.56,
+        "Update": "2026-12-30 09:24:01 KST",
+        "regularMarketPrice": 39.48,
         "englishName": "WisdomTree Emerging Markets ex-State-Owned Enterprises Fund",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 157402,
-        "AvgVolume": 223212,
+        "Volume": 183418,
+        "AvgVolume": 224554,
         "sharesOutstanding": null,
         "52Week": "37.274 - 51.38",
         "Yield": null,
@@ -26,7 +26,20 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 39.56,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 157402,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 223212,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -24243,14 +24256,16 @@
             "high": 39.650002,
             "low": 39.209999,
             "close": 39.560001,
-            "volume": 157400
+            "volume": 157400,
+            "amount": 0.372,
+            "yield": 0.02336901
         },
         {
-            "date": "2027-03-25",
+            "date": "2027-03-26",
             "forecasted": true
         },
         {
-            "date": "2027-06-25",
+            "date": "2027-06-28",
             "forecasted": true
         }
     ]

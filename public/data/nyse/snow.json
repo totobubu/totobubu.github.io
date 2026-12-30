@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-29 11:28:11 KST",
-        "regularMarketPrice": 302.31,
+        "Update": "2026-12-30 09:24:01 KST",
+        "regularMarketPrice": 303.62,
         "englishName": "Snowflake Inc.",
         "earningsDate": "2026-12-02",
-        "enterpriseValue": 108935503872,
-        "marketCap": 107682824192,
-        "Volume": 2667304,
-        "AvgVolume": 5242451,
+        "enterpriseValue": 109401636864,
+        "marketCap": 108149440512,
+        "Volume": 2626127,
+        "AvgVolume": 5194898,
         "sharesOutstanding": 356200000,
         "52Week": "118.3 - 384.56",
         "Yield": null,
@@ -26,7 +26,28 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 302.31,
+                "change": "up"
+            },
+            "enterpriseValue": {
+                "value": 108935503872,
+                "change": "up"
+            },
+            "marketCap": {
+                "value": 107682824192,
+                "change": "up"
+            },
+            "Volume": {
+                "value": 2667304,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 5242451,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -14022,7 +14043,8 @@
             "high": 302.619995,
             "low": 295.445007,
             "close": 302.309998,
-            "volume": 2763700
+            "volume": 2763700,
+            "marketCap": 108149440512
         }
     ]
 }

@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NASDAQ",
         "currency": "USD",
-        "Update": "2026-12-29 11:28:11 KST",
-        "regularMarketPrice": 65.79,
+        "Update": "2026-12-30 09:24:01 KST",
+        "regularMarketPrice": 64.84,
         "englishName": "Tempus AI, Inc.",
         "earningsDate": "2026-11-02",
-        "enterpriseValue": 12794761216,
-        "marketCap": 13155435520,
-        "Volume": 2033325,
-        "AvgVolume": 5917020,
+        "enterpriseValue": 12621479936,
+        "marketCap": 12965472256,
+        "Volume": 2538519,
+        "AvgVolume": 5848429,
         "sharesOutstanding": 194917240,
         "52Week": "40.77 - 89.09",
         "Yield": null,
@@ -26,7 +26,28 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 65.79,
+                "change": "down"
+            },
+            "enterpriseValue": {
+                "value": 12794761216,
+                "change": "down"
+            },
+            "marketCap": {
+                "value": 13155435520,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 2033325,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 5917020,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -5544,7 +5565,8 @@
             "high": 65.879997,
             "low": 64.129997,
             "close": 65.790001,
-            "volume": 2035700
+            "volume": 2035700,
+            "marketCap": 12965472256
         }
     ]
 }

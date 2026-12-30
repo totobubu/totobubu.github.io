@@ -9,17 +9,17 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-29 11:28:11 KST",
-        "regularMarketPrice": 167.34,
+        "Update": "2026-12-30 09:24:01 KST",
+        "regularMarketPrice": 166.3,
         "englishName": "State Street Technology Select Sector SPDR ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 6097785,
-        "AvgVolume": 12437724,
-        "sharesOutstanding": 272056000,
+        "Volume": 6422361,
+        "AvgVolume": 12436920,
+        "sharesOutstanding": null,
         "52Week": "126.68 - 203.25",
-        "Yield": 0.006591,
+        "Yield": null,
         "dividendRate": null,
         "payoutRatio": null,
         "isin": "US81369Y8030",
@@ -32,7 +32,20 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 167.34,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 6097785,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 12437724,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -2284,7 +2297,7 @@
             "close": 51.5625,
             "volume": 397700,
             "amount": 0.0003,
-            "yield": 0.0000057971,
+            "yield": 5.7971e-6,
             "marketCap": 14027887500,
             "amountOriginal": 0.0005,
             "amountSplitAdjustments": [

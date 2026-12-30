@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NASDAQ",
         "currency": "USD",
-        "Update": "2026-12-29 11:28:11 KST",
-        "regularMarketPrice": 166.35,
+        "Update": "2026-12-30 09:24:01 KST",
+        "regularMarketPrice": 167.72,
         "englishName": "Workday, Inc.",
         "earningsDate": "2026-11-24",
         "enterpriseValue": 40149299200,
-        "marketCap": 39591301120,
-        "Volume": 1292309,
-        "AvgVolume": 2273032,
+        "marketCap": 39917359104,
+        "Volume": 1635972,
+        "AvgVolume": 2264733,
         "sharesOutstanding": 194000000,
         "52Week": "110.36 - 227.49",
         "Yield": null,
@@ -26,7 +26,24 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 166.35,
+                "change": "up"
+            },
+            "marketCap": {
+                "value": 39591301120,
+                "change": "up"
+            },
+            "Volume": {
+                "value": 1292309,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 2273032,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -31959,7 +31976,8 @@
             "high": 167.5,
             "low": 164.419998,
             "close": 166.350006,
-            "volume": 1292300
+            "volume": 1292300,
+            "marketCap": 39917359104
         }
     ]
 }

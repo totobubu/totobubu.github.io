@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NASDAQ",
         "currency": "USD",
-        "Update": "2026-12-29 11:28:11 KST",
-        "regularMarketPrice": 334.51,
+        "Update": "2026-12-30 09:24:01 KST",
+        "regularMarketPrice": 332.21,
         "englishName": "Zebra Technologies Corporation",
         "earningsDate": "2026-11-03",
-        "enterpriseValue": 18345224192,
-        "marketCap": 15751225344,
-        "Volume": 372528,
-        "AvgVolume": 537650,
+        "enterpriseValue": 18236923904,
+        "marketCap": 15642923008,
+        "Volume": 223695,
+        "AvgVolume": 534069,
         "sharesOutstanding": 47087454,
         "52Week": "199.05 - 392.78",
         "Yield": null,
@@ -42,7 +42,28 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 334.51,
+                "change": "down"
+            },
+            "enterpriseValue": {
+                "value": 18345224192,
+                "change": "down"
+            },
+            "marketCap": {
+                "value": 15751225344,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 372528,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 537650,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -79981,7 +80002,8 @@
             "high": 334.559998,
             "low": 324.809998,
             "close": 334.51001,
-            "volume": 372500
+            "volume": 372500,
+            "marketCap": 15642923008
         }
     ]
 }

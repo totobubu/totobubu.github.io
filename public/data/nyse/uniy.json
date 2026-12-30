@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-29 11:28:11 KST",
-        "regularMarketPrice": 46.3428,
+        "Update": "2026-12-30 09:24:01 KST",
+        "regularMarketPrice": 46.2836,
         "englishName": "WisdomTree Voya Yield Enchanced USD Universal Bond Fund",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 1764,
-        "AvgVolume": 25527,
+        "Volume": 80,
+        "AvgVolume": 25506,
         "sharesOutstanding": null,
         "52Week": "46.023 - 49.615",
         "Yield": null,
@@ -26,7 +26,20 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 46.3428,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 1764,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 25527,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -7927,30 +7940,32 @@
             "high": 46.360001,
             "low": 46.342999,
             "close": 46.342999,
-            "volume": 1800
+            "volume": 1800,
+            "amount": 0.235,
+            "yield": 0.0506902491
         },
         {
-            "date": "2027-01-22",
+            "date": "2027-01-28",
             "forecasted": true
         },
         {
-            "date": "2027-02-24",
+            "date": "2027-02-26",
             "forecasted": true
         },
         {
-            "date": "2027-03-24",
+            "date": "2027-03-26",
             "forecasted": true
         },
         {
-            "date": "2027-04-23",
+            "date": "2027-04-28",
             "forecasted": true
         },
         {
-            "date": "2027-05-24",
+            "date": "2027-05-28",
             "forecasted": true
         },
         {
-            "date": "2027-06-24",
+            "date": "2027-06-28",
             "forecasted": true
         }
     ]

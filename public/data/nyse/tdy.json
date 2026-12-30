@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-29 11:28:11 KST",
-        "regularMarketPrice": 666.7,
+        "Update": "2026-12-30 09:24:01 KST",
+        "regularMarketPrice": 666.83,
         "englishName": "Teledyne Technologies Incorporated",
         "earningsDate": "2026-10-21",
         "enterpriseValue": 32157878272,
-        "marketCap": 30692478976,
-        "Volume": 187096,
-        "AvgVolume": 318151,
+        "marketCap": 30698463232,
+        "Volume": 130970,
+        "AvgVolume": 317187,
         "sharesOutstanding": 46036417,
         "52Week": "510.7 - 697.67",
         "Yield": null,
@@ -26,7 +26,24 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 666.7,
+                "change": "up"
+            },
+            "marketCap": {
+                "value": 30692478976,
+                "change": "up"
+            },
+            "Volume": {
+                "value": 187096,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 318151,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -61144,7 +61161,8 @@
             "high": 685,
             "low": 663.609985,
             "close": 666.700012,
-            "volume": 188600
+            "volume": 188600,
+            "marketCap": 30698463232
         }
     ]
 }

@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-29 11:28:11 KST",
-        "regularMarketPrice": 50.48,
+        "Update": "2026-12-30 09:24:01 KST",
+        "regularMarketPrice": 50.49,
         "englishName": "iShares Treasury Floating Rate Bond ETF",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 5115044,
-        "AvgVolume": 2316024,
+        "Volume": 3224594,
+        "AvgVolume": 2368880,
         "sharesOutstanding": null,
         "52Week": "50.42 - 50.71",
         "Yield": null,
@@ -26,7 +26,20 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 50.48,
+                "change": "up"
+            },
+            "Volume": {
+                "value": 5115044,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 2316024,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -181,7 +194,7 @@
             "close": 50.099998474121094,
             "volume": 2300,
             "amount": 0.003,
-            "yield": 0.0000598802
+            "yield": 5.98802e-5
         },
         {
             "date": "2014-03-04",

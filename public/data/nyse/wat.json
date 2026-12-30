@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-29 11:28:11 KST",
-        "regularMarketPrice": 485.06,
+        "Update": "2026-12-30 09:24:01 KST",
+        "regularMarketPrice": 485.47,
         "englishName": "Waters Corporation",
         "earningsDate": "2026-11-03",
-        "enterpriseValue": 52596428800,
-        "marketCap": 47674429440,
-        "Volume": 226550,
-        "AvgVolume": 897843,
+        "enterpriseValue": 52636725248,
+        "marketCap": 47714725888,
+        "Volume": 290517,
+        "AvgVolume": 891408,
         "sharesOutstanding": 98285634,
         "52Week": "282.77 - 492.17",
         "Yield": null,
@@ -37,7 +37,28 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 485.06,
+                "change": "up"
+            },
+            "enterpriseValue": {
+                "value": 52596428800,
+                "change": "up"
+            },
+            "marketCap": {
+                "value": 47674429440,
+                "change": "up"
+            },
+            "Volume": {
+                "value": 226550,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 897843,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -70274,7 +70295,8 @@
             "high": 486.98999,
             "low": 481.51001,
             "close": 485.059998,
-            "volume": 226600
+            "volume": 226600,
+            "marketCap": 47714725888
         }
     ]
 }

@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-29 11:28:11 KST",
-        "regularMarketPrice": 5.97,
+        "Update": "2026-12-30 09:24:01 KST",
+        "regularMarketPrice": 5.77,
         "englishName": "Uranium Energy Corp.",
         "earningsDate": "2026-12-10",
         "enterpriseValue": 2526884608,
-        "marketCap": 2959046656,
-        "Volume": 10947553,
-        "AvgVolume": 11447920,
+        "marketCap": 2859916032,
+        "Volume": 9343747,
+        "AvgVolume": 11353295,
         "sharesOutstanding": 495652696,
         "52Week": "4.92 - 20.34",
         "Yield": null,
@@ -26,7 +26,24 @@
         "events": {
             "splits": []
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 5.97,
+                "change": "down"
+            },
+            "marketCap": {
+                "value": 2959046656,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 10947553,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 11447920,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -39817,7 +39834,8 @@
             "high": 6.04,
             "low": 5.75,
             "close": 5.97,
-            "volume": 10952000
+            "volume": 10952000,
+            "marketCap": 2859916032
         }
     ]
 }

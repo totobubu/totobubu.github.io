@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-29 11:28:11 KST",
-        "regularMarketPrice": 37.94,
+        "Update": "2026-12-30 09:24:01 KST",
+        "regularMarketPrice": 38.65,
         "englishName": "Direxion Daily FTSE China Bear 3X Shares",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 695891,
-        "AvgVolume": 794917,
+        "Volume": 572080,
+        "AvgVolume": 798485,
         "sharesOutstanding": null,
         "52Week": "19.94 - 43.8",
         "Yield": null,
@@ -52,7 +52,20 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 37.94,
+                "change": "up"
+            },
+            "Volume": {
+                "value": 695891,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 794917,
+                "change": "up"
+            }
+        }
     },
     "backtestData": [
         {
@@ -16752,7 +16765,7 @@
             "close": 888,
             "volume": 8507,
             "yield": 0.2227171492,
-            "amountOriginal": 0.000025,
+            "amountOriginal": 2.5e-5,
             "amountSplitAdjustments": [
                 {
                     "date": "2018-03-29",

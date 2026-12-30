@@ -9,17 +9,17 @@
         "underlying": null,
         "market": "NASDAQ",
         "currency": "USD",
-        "Update": "2026-12-29 11:28:11 KST",
-        "regularMarketPrice": 79.64,
+        "Update": "2026-12-30 09:24:01 KST",
+        "regularMarketPrice": 79.73,
         "englishName": "Xcel Energy Inc.",
         "earningsDate": "2026-10-29",
         "enterpriseValue": 91371880448,
-        "marketCap": 51118878720,
-        "Volume": 3893084,
-        "AvgVolume": 7714537,
+        "marketCap": 51176648704,
+        "Volume": 7450790,
+        "AvgVolume": 7671496,
         "sharesOutstanding": 641874448,
         "52Week": "68.72 - 84.23",
-        "Yield": 0.029483,
+        "Yield": 0.029449,
         "dividendRate": 2.37,
         "payoutRatio": 0.5472,
         "isin": "US98389B1008",
@@ -37,7 +37,28 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 79.64,
+                "change": "up"
+            },
+            "marketCap": {
+                "value": 51118878720,
+                "change": "up"
+            },
+            "Volume": {
+                "value": 3893084,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 7714537,
+                "change": "down"
+            },
+            "Yield": {
+                "value": 0.029483,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -122878,14 +122899,16 @@
             "high": 80.07,
             "low": 79.480003,
             "close": 79.639999,
-            "volume": 3893100
+            "volume": 3893100,
+            "amount": 0.593,
+            "yield": 0.0367933972
         },
         {
-            "date": "2027-03-15",
+            "date": "2027-03-26",
             "forecasted": true
         },
         {
-            "date": "2027-06-15",
+            "date": "2027-06-28",
             "forecasted": true
         }
     ]

@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NASDAQ",
         "currency": "USD",
-        "Update": "2026-12-29 11:28:11 KST",
-        "regularMarketPrice": 26.73,
+        "Update": "2026-12-30 09:24:01 KST",
+        "regularMarketPrice": 26.34,
         "englishName": "Super Micro Computer, Inc.",
         "earningsDate": "2026-11-03",
-        "enterpriseValue": 24113520640,
-        "marketCap": 17621147648,
-        "Volume": 19385145,
-        "AvgVolume": 38124082,
+        "enterpriseValue": 23856422912,
+        "marketCap": 17364049920,
+        "Volume": 15666466,
+        "AvgVolume": 38029443,
         "sharesOutstanding": 659227367,
         "52Week": "19.48 - 51.4",
         "Yield": null,
@@ -32,7 +32,28 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 26.73,
+                "change": "down"
+            },
+            "enterpriseValue": {
+                "value": 24113520640,
+                "change": "down"
+            },
+            "marketCap": {
+                "value": 17621147648,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 19385145,
+                "change": "down"
+            },
+            "AvgVolume": {
+                "value": 38124082,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -44547,7 +44568,8 @@
             "high": 27.09,
             "low": 26.440001,
             "close": 26.73,
-            "volume": 19405300
+            "volume": 19405300,
+            "marketCap": 17364049920
         }
     ]
 }

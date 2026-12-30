@@ -9,14 +9,14 @@
         "underlying": null,
         "market": "NYSE",
         "currency": "USD",
-        "Update": "2026-12-29 11:28:11 KST",
-        "regularMarketPrice": 104.29,
+        "Update": "2026-12-30 09:24:01 KST",
+        "regularMarketPrice": 104.1,
         "englishName": "WisdomTree U.S. Value Fund",
         "earningsDate": null,
         "enterpriseValue": null,
         "marketCap": null,
-        "Volume": 136962,
-        "AvgVolume": 181132,
+        "Volume": 201241,
+        "AvgVolume": 179783,
         "sharesOutstanding": null,
         "52Week": "92.97 - 110.03",
         "Yield": null,
@@ -32,7 +32,20 @@
                 }
             ]
         },
-        "changes": {}
+        "changes": {
+            "regularMarketPrice": {
+                "value": 104.29,
+                "change": "down"
+            },
+            "Volume": {
+                "value": 136962,
+                "change": "up"
+            },
+            "AvgVolume": {
+                "value": 181132,
+                "change": "down"
+            }
+        }
     },
     "backtestData": [
         {
@@ -40685,14 +40698,16 @@
             "high": 104.419998,
             "low": 103.959999,
             "close": 104.290001,
-            "volume": 137000
+            "volume": 137000,
+            "amount": 0.606,
+            "yield": 0.0219315123
         },
         {
-            "date": "2027-03-25",
+            "date": "2027-03-26",
             "forecasted": true
         },
         {
-            "date": "2027-06-25",
+            "date": "2027-06-28",
             "forecasted": true
         }
     ]
