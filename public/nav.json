@@ -532,7 +532,7 @@
             "koName": "소파이 에이전틱 AI ETF",
             "logo": "logos/company/company-sofi.png",
             "dataPaths": ["data/nyse/agiq.json"],
-            "periods": ["6M"]
+            "periods": ["6M", "1Y"]
         },
         {
             "symbol": "AGNG",
@@ -686,7 +686,7 @@
             "koName": "디파이언스 AI 및 전력 인프라 ETF",
             "logo": "logos/company/company-defiance.png",
             "dataPaths": ["data/nyse/aipo.json"],
-            "periods": ["6M"]
+            "periods": ["6M", "1Y"]
         },
         {
             "symbol": "AIQ",
@@ -2071,7 +2071,7 @@
             "koName": "디파이언스 에어로바이런먼트 데일리 타겟 2배 ETF",
             "logo": "logos/company/company-defiance.png",
             "dataPaths": ["data/nyse/avxx.json"],
-            "periods": ["6M"]
+            "periods": ["6M", "1Y"]
         },
         {
             "symbol": "AVY",
@@ -3057,7 +3057,7 @@
             "koName": "글로벌엑스 블록체인 ETF",
             "logo": "logos/company/company-global.png",
             "dataPaths": ["data/nyse/bkch.json"],
-            "periods": ["6M", "1Y", "3Y"]
+            "periods": ["6M", "1Y", "3Y", "5Y"]
         },
         {
             "symbol": "BKIE",
@@ -4508,8 +4508,8 @@
             "koName": "캐피탈그룹 글로벌 성장주 ETF",
             "logo": "logos/company/company-capital.png",
             "dataPaths": ["data/nyse/cggo.json"],
-            "periods": ["6M", "1Y", "3Y"],
             "frequency": "매년",
+            "periods": [],
             "group": "JD"
         },
         {
@@ -12868,7 +12868,7 @@
             "currency": "USD",
             "logo": "logos/company/company-global.png",
             "dataPaths": ["data/nyse/gxpt.json"],
-            "periods": ["6M"]
+            "periods": ["6M", "1Y"]
         },
         {
             "symbol": "HACK",
@@ -13338,7 +13338,7 @@
             "koName": "디파이언스 힘스 앤 허스 헬스 데일리 타겟 2배 롱 ETF",
             "logo": "logos/company/company-defiance.png",
             "dataPaths": ["data/nyse/himz.json"],
-            "periods": ["6M"]
+            "periods": ["6M", "1Y"]
         },
         {
             "symbol": "HIPS",
@@ -13523,7 +13523,7 @@
             "koName": "디파이언스 로빈후드 데일리 2배 ETF",
             "logo": "logos/company/company-defiance.png",
             "dataPaths": ["data/nyse/hoox.json"],
-            "periods": ["6M"]
+            "periods": ["6M", "1Y"]
         },
         {
             "symbol": "HOOY",
@@ -13719,7 +13719,7 @@
             "currency": "USD",
             "logo": "logos/company/company-roundhill-investments.svg",
             "dataPaths": ["data/nasdaq/humn.json"],
-            "periods": ["6M"]
+            "periods": ["6M", "1Y"]
         },
         {
             "symbol": "HWM",
@@ -13795,7 +13795,7 @@
             "koName": "글로벌엑스 수소 ETF",
             "logo": "logos/company/company-global.png",
             "dataPaths": ["data/nyse/hydr.json"],
-            "periods": ["6M", "1Y", "3Y"]
+            "periods": ["6M", "1Y", "3Y", "5Y"]
         },
         {
             "symbol": "HYEM",
@@ -15321,7 +15321,7 @@
             "koName": "디파이언스 아이온큐 2배 롱 ETF",
             "logo": "logos/company/company-defiance.png",
             "dataPaths": ["data/nyse/ionx.json"],
-            "periods": ["6M"]
+            "periods": ["6M", "1Y"]
         },
         {
             "symbol": "IONZ",
@@ -17720,7 +17720,7 @@
             "company": "Direxion",
             "ipoDate": "2015-05-28",
             "frequency": "분기",
-            "group": "MJS",
+            "group": "MJD",
             "sharesOutstanding": false,
             "isin": "US25461H8530",
             "market": "NYSE",
@@ -18047,7 +18047,7 @@
             "koName": "디파이언스 일라이 릴리 데일리 타겟 2배 ETF",
             "logo": "logos/company/company-defiance.png",
             "dataPaths": ["data/nyse/llyx.json"],
-            "periods": ["6M"]
+            "periods": ["6M", "1Y"]
         },
         {
             "symbol": "LLYZ",
@@ -20505,7 +20505,9 @@
             "koName": "반에크 온체인 이코노미 ETF",
             "logo": "logos/company/company-vaneck.png",
             "dataPaths": ["data/nyse/node.json"],
-            "periods": ["6M", "1Y"]
+            "periods": ["6M", "1Y"],
+            "frequency": "매년",
+            "group": "D"
         },
         {
             "symbol": "NOW",
@@ -22508,8 +22510,8 @@
             "koName": "VistaShares Electrification Supercycle ETF",
             "logo": "logos/company/company-vistashares.png",
             "dataPaths": ["data/nyse/pow.json"],
-            "periods": ["6M", "1Y"],
             "frequency": "매년",
+            "periods": [],
             "group": "D"
         },
         {
@@ -22686,7 +22688,7 @@
             "company": "Principal",
             "ipoDate": "2016-09-22",
             "frequency": "분기",
-            "group": "AJO",
+            "group": "AJD",
             "sharesOutstanding": false,
             "isin": "US74255Y6077",
             "market": "NYSE",
@@ -22815,7 +22817,9 @@
             "koName": "그래닛셰어즈 팔란티어 데일리 2배 롱 ETF",
             "logo": "logos/company/company-graniteshares.png",
             "dataPaths": ["data/nyse/ptir.json"],
-            "periods": ["6M", "1Y"]
+            "periods": ["6M", "1Y"],
+            "frequency": "매년",
+            "group": "D"
         },
         {
             "symbol": "PTLC",
@@ -24261,7 +24265,7 @@
             "koName": "디파이언스 리게티 컴퓨팅 데일리 타겟 2배 롱 ETF",
             "logo": "logos/company/company-defiance.png",
             "dataPaths": ["data/nyse/rgtx.json"],
-            "periods": ["6M"]
+            "periods": ["6M", "1Y"]
         },
         {
             "symbol": "RGTZ",
@@ -24331,7 +24335,7 @@
             "koName": "디파이언스 데일리 타겟 2배 롱 라이엇 ETF",
             "logo": "logos/company/company-defiance.png",
             "dataPaths": ["data/nyse/riox.json"],
-            "periods": ["6M"]
+            "periods": ["6M", "1Y"]
         },
         {
             "symbol": "RISR",
@@ -25067,7 +25071,7 @@
             "koName": "슈왑 에리얼 ESG ETF",
             "logo": "logos/company/company-schwab.svg",
             "dataPaths": ["data/nyse/saef.json"],
-            "periods": []
+            "periods": ["5Y"]
         },
         {
             "symbol": "SBAC",
@@ -25491,7 +25495,7 @@
             "koName": "스톤포트 어드바이져스 원자재 양방향 ETF",
             "logo": null,
             "dataPaths": ["data/nyse/scls.json"],
-            "periods": ["6M"]
+            "periods": ["6M", "1Y"]
         },
         {
             "symbol": "SCMB",
@@ -26394,7 +26398,7 @@
             "koName": "디파이언스 슈퍼 마이크로 컴퓨터 2배 롱 ETF",
             "logo": "logos/company/company-defiance.png",
             "dataPaths": ["data/nyse/smcx.json"],
-            "periods": ["6M"]
+            "periods": ["6M", "1Y"]
         },
         {
             "symbol": "SMCY",
@@ -26425,7 +26429,7 @@
             "koName": "디파이언스 슈퍼 마이크로 컴퓨터 데일리 타겟 인버스 2배 ETF",
             "logo": "logos/company/company-defiance.png",
             "dataPaths": ["data/nyse/smcz.json"],
-            "periods": ["6M"]
+            "periods": ["6M", "1Y"]
         },
         {
             "symbol": "SMDV",
@@ -26824,7 +26828,7 @@
             "koName": "디파이언스 데일리 타겟 2배 롱 소파이 테크놀로지스 ETF",
             "logo": "logos/company/company-defiance.png",
             "dataPaths": ["data/nyse/sofx.json"],
-            "periods": ["6M"]
+            "periods": ["6M", "1Y"]
         },
         {
             "symbol": "SOLT",
@@ -26867,7 +26871,7 @@
             "koName": "디파이언스 사운드하운드 AI 데일리 2배 ETF",
             "logo": "logos/company/company-defiance.png",
             "dataPaths": ["data/nyse/soux.json"],
-            "periods": ["6M"]
+            "periods": ["6M", "1Y"]
         },
         {
             "symbol": "SOXL",
@@ -28934,7 +28938,7 @@
             "company": "Direxion",
             "ipoDate": "2009-04-16",
             "frequency": "분기",
-            "group": "MJS",
+            "group": "JSD",
             "sharesOutstanding": false,
             "isin": "US25460G8490",
             "market": "NYSE",
@@ -29267,7 +29271,9 @@
             "koName": "그래닛셰어즈 테슬라 데일리 2배 인버스 ETF",
             "logo": "logos/company/company-graniteshares.png",
             "dataPaths": ["data/nyse/tsdd.json"],
-            "periods": ["6M", "1Y", "3Y"]
+            "periods": ["6M", "1Y", "3Y"],
+            "frequency": "매년",
+            "group": "D"
         },
         {
             "symbol": "TSIB",
@@ -30633,7 +30639,7 @@
             "koName": "프로셰어즈 울트라 엑스알피(리플) ETF",
             "logo": "logos/company/company-roundhill-investments.svg",
             "dataPaths": ["data/nasdaq/ux.json"],
-            "periods": ["6M"]
+            "periods": ["6M", "1Y"]
         },
         {
             "symbol": "UXRP",
@@ -32918,7 +32924,7 @@
             "company": "SPDR",
             "ipoDate": "2019-04-03",
             "frequency": "분기",
-            "group": "MJS",
+            "group": "JSD",
             "sharesOutstanding": false,
             "isin": "US78470P4081",
             "market": "NYSE",
